@@ -1,0 +1,88 @@
+{
+  "seeds": [
+    20260915,
+    20260916,
+    20260917,
+    20260918,
+    20260919,
+    20260920,
+    20260921,
+    20260922,
+    20260923,
+    20260924
+  ],
+  "dynamics": {
+    "models": [
+      "dgd",
+      "no_dynamics",
+      "training_history",
+      "last_history",
+      "ewma_history"
+    ],
+    "split_days": [
+      20,
+      8,
+      12
+    ],
+    "teacher_config": {
+      "groups": 2,
+      "campaigns": 2,
+      "heads": [
+        "click",
+        "like"
+      ],
+      "components": 2,
+      "dimensions": 1,
+      "quadrature": 9,
+      "dispersion": 80.0
+    },
+    "training": {
+      "learning_rate": 0.025,
+      "regularization": 0.001,
+      "count_weight": 0.05,
+      "multi_step_weight": 0.15
+    },
+    "history": {
+      "tau": [
+        1.0,
+        10.0,
+        100.0
+      ],
+      "half_life": [
+        1.0,
+        3.0,
+        7.0
+      ]
+    }
+  },
+  "choice": {
+    "teachers": [
+      "gaussian",
+      "discrete"
+    ],
+    "models": [
+      "joint_gaussian",
+      "fixed_gaussian",
+      "point",
+      "direct_mlp"
+    ],
+    "split_markets": [
+      20,
+      8,
+      40
+    ],
+    "opportunities_per_market": 4000,
+    "products": 3,
+    "outside_option": true,
+    "gaussian": {
+      "components": 2,
+      "dimensions": 2,
+      "quadrature_per_dimension": 7
+    },
+    "training": {
+      "learning_rate": 0.03,
+      "regularization": 0.0001,
+      "clip": 10.0
+    }
+  }
+}

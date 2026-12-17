@@ -1,0 +1,94 @@
+{
+  "job": {
+    "id": "replication__kuairand_standard__bucket5__d2_discrete__20260917",
+    "suite": "replication",
+    "key": "kuairand/standard",
+    "model": "matched_discrete_d2",
+    "label": "d2_discrete",
+    "seed": 20260917,
+    "bucket": 5,
+    "dimensions": 2,
+    "components": 4
+  },
+  "selection_sha256": "c7a8e5ef3bbe3d6dcbcd68a8ddebd7a60c7abb649aaaea0ca1ce0b1ecfec6bd5",
+  "protocol_sha256": "fbb41941cfba117651bd33fec4be65c2b1102456d785d385a263758accad82e6",
+  "horizons": {
+    "1": {
+      "metrics": {
+        "joint_nll": 1.1772316275150343
+      },
+      "daily": [
+        {
+          "origin": "2022-04-29",
+          "target": "2022-04-29",
+          "horizon": 1,
+          "events": 152.0,
+          "joint_nll": 1.1431770139446897
+        },
+        {
+          "origin": "2022-04-30",
+          "target": "2022-04-30",
+          "horizon": 1,
+          "events": 226.0,
+          "joint_nll": 1.1884987353538474
+        },
+        {
+          "origin": "2022-05-01",
+          "target": "2022-05-01",
+          "horizon": 1,
+          "events": 244.0,
+          "joint_nll": 1.2510552891808928
+        },
+        {
+          "origin": "2022-05-02",
+          "target": "2022-05-02",
+          "horizon": 1,
+          "events": 242.0,
+          "joint_nll": 1.2300870551597924
+        },
+        {
+          "origin": "2022-05-03",
+          "target": "2022-05-03",
+          "horizon": 1,
+          "events": 240.0,
+          "joint_nll": 1.0626986285796562
+        },
+        {
+          "origin": "2022-05-04",
+          "target": "2022-05-04",
+          "horizon": 1,
+          "events": 237.0,
+          "joint_nll": 1.2568052355629544
+        },
+        {
+          "origin": "2022-05-05",
+          "target": "2022-05-05",
+          "horizon": 1,
+          "events": 170.0,
+          "joint_nll": 1.125320408898259
+        },
+        {
+          "origin": "2022-05-06",
+          "target": "2022-05-06",
+          "horizon": 1,
+          "events": 150.0,
+          "joint_nll": 1.1170492242207677
+        },
+        {
+          "origin": "2022-05-07",
+          "target": "2022-05-07",
+          "horizon": 1,
+          "events": 149.0,
+          "joint_nll": 1.1669633792906808
+        },
+        {
+          "origin": "2022-05-08",
+          "target": "2022-05-08",
+          "horizon": 1,
+          "events": 190.0,
+          "joint_nll": 1.176374570863319
+        }
+      ]
+    }
+  }
+}

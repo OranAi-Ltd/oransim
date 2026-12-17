@@ -1,0 +1,471 @@
+{
+  "results": [
+    {
+      "slot": "bucket2",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 2
+      },
+      "model": "d1_gaussian",
+      "n": 5,
+      "test_sd": 0.021155101657879104
+    },
+    {
+      "slot": "bucket2",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 2
+      },
+      "model": "d1_discrete",
+      "n": 5,
+      "test_sd": 0.006778330088670454
+    },
+    {
+      "slot": "bucket2",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 2
+      },
+      "model": "d2_gaussian",
+      "n": 5,
+      "test_mean": 1.175851397155635
+    },
+    {
+      "slot": "bucket2",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 2
+      },
+      "model": "d2_discrete",
+      "n": 5,
+      "test_mean": 1.1882305762780687
+    },
+    {
+      "slot": "bucket3",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 3
+      },
+      "model": "d1_gaussian",
+      "n": 5,
+      "test_sd": 0.0012425639905559378
+    },
+    {
+      "slot": "bucket3",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 3
+      },
+      "model": "d1_discrete",
+      "n": 5,
+      "test_sd": 0.0063512941427725875
+    },
+    {
+      "slot": "bucket3",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 3
+      },
+      "model": "d2_gaussian",
+      "n": 5,
+      "test_mean": 1.150157985048023
+    },
+    {
+      "slot": "bucket3",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 3
+      },
+      "model": "d2_discrete",
+      "n": 5,
+      "test_mean": 1.166247839557461
+    },
+    {
+      "slot": "bucket4",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 4
+      },
+      "model": "d1_gaussian",
+      "n": 5,
+      "test_sd": 0.005577237218269602
+    },
+    {
+      "slot": "bucket4",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 4
+      },
+      "model": "d1_discrete",
+      "n": 5,
+      "test_sd": 0.007933470234027564
+    },
+    {
+      "slot": "bucket4",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 4
+      },
+      "model": "d2_gaussian",
+      "n": 5,
+      "test_mean": 1.0989519507235337
+    },
+    {
+      "slot": "bucket4",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 4
+      },
+      "model": "d2_discrete",
+      "n": 5,
+      "test_mean": 1.103112243882557
+    },
+    {
+      "slot": "bucket5",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 5
+      },
+      "model": "d1_gaussian",
+      "n": 5,
+      "test_sd": 0.0066671522320422135
+    },
+    {
+      "slot": "bucket5",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 5
+      },
+      "model": "d1_discrete",
+      "n": 5,
+      "test_sd": 0.02543178744487897
+    },
+    {
+      "slot": "bucket5",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 5
+      },
+      "model": "d2_gaussian",
+      "n": 5,
+      "test_mean": 1.1628901344482458
+    },
+    {
+      "slot": "bucket5",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 5
+      },
+      "model": "d2_discrete",
+      "n": 5,
+      "test_mean": 1.1711421361698857
+    },
+    {
+      "slot": "bucket6",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 6
+      },
+      "model": "d1_gaussian",
+      "n": 5,
+      "test_sd": 0.004565820697078203
+    },
+    {
+      "slot": "bucket6",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 6
+      },
+      "model": "d1_discrete",
+      "n": 5,
+      "test_sd": 0.022365398934764916
+    },
+    {
+      "slot": "bucket6",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 6
+      },
+      "model": "d2_gaussian",
+      "n": 5,
+      "test_mean": 1.108260659983704
+    },
+    {
+      "slot": "bucket6",
+      "key": "kuairand/standard",
+      "extra": {
+        "bucket": 6
+      },
+      "model": "d2_discrete",
+      "n": 5,
+      "test_mean": 1.1183686123399594
+    },
+    {
+      "slot": "retail2010_shift14",
+      "key": "retail/2010",
+      "extra": {
+        "offset": 14
+      },
+      "model": "d1_gaussian",
+      "n": 5,
+      "test_sd": 0.0023732354486315993
+    },
+    {
+      "slot": "retail2010_shift14",
+      "key": "retail/2010",
+      "extra": {
+        "offset": 14
+      },
+      "model": "d1_discrete",
+      "n": 5,
+      "test_sd": 0.0028879681317122096
+    },
+    {
+      "slot": "retail2010_shift28",
+      "key": "retail/2010",
+      "extra": {
+        "offset": 28
+      },
+      "model": "d1_gaussian",
+      "n": 5,
+      "test_sd": 0.001967181741362572
+    },
+    {
+      "slot": "retail2010_shift28",
+      "key": "retail/2010",
+      "extra": {
+        "offset": 28
+      },
+      "model": "d1_discrete",
+      "n": 5,
+      "test_sd": 0.005952397633385447
+    },
+    {
+      "slot": "retail2011_shift14",
+      "key": "retail/2011",
+      "extra": {
+        "offset": 14
+      },
+      "model": "d1_gaussian",
+      "n": 5,
+      "test_sd": 0.0012023628508832085
+    },
+    {
+      "slot": "retail2011_shift14",
+      "key": "retail/2011",
+      "extra": {
+        "offset": 14
+      },
+      "model": "d1_discrete",
+      "n": 5,
+      "test_sd": 0.0019379088495815127
+    },
+    {
+      "slot": "retail2011_shift28",
+      "key": "retail/2011",
+      "extra": {
+        "offset": 28
+      },
+      "model": "d1_gaussian",
+      "n": 5,
+      "test_sd": 0.007534966719463067
+    },
+    {
+      "slot": "retail2011_shift28",
+      "key": "retail/2011",
+      "extra": {
+        "offset": 28
+      },
+      "model": "d1_discrete",
+      "n": 5,
+      "test_sd": 0.0017106583072920133
+    }
+  ],
+  "intervals": [
+    {
+      "slot": "bucket2",
+      "left": "d2_gaussian",
+      "right": "d2_discrete",
+      "metric": "joint_nll",
+      "difference": "left_minus_right",
+      "mean_difference": -0.012379179122433645,
+      "paired_seed_differences": {
+        "20260915": -0.013112082848901547,
+        "20260916": -0.024130455971916598,
+        "20260917": -0.022629127808724187,
+        "20260918": -0.01523360914113042,
+        "20260919": 0.013209380158504523
+      },
+      "n_seeds": 5,
+      "n_dates": 10,
+      "events": 1879.0,
+      "crossed_seed_calendar_95": {
+        "low": -0.023436129876141538,
+        "high": 0.0014597705003254044,
+        "degenerate": false
+      },
+      "requested_block_days": 3,
+      "effective_block_days": 3,
+      "resamples": 5000,
+      "bootstrap_seed": 20260926,
+      "single_origin": false,
+      "calendar_window_no_longer_than_block": false
+    },
+    {
+      "slot": "bucket3",
+      "left": "d2_gaussian",
+      "right": "d2_discrete",
+      "metric": "joint_nll",
+      "difference": "left_minus_right",
+      "mean_difference": -0.016089854509437923,
+      "paired_seed_differences": {
+        "20260915": -0.0235299667532279,
+        "20260916": -0.011686075864638035,
+        "20260917": -0.0018465721234985162,
+        "20260918": -0.011913155688333678,
+        "20260919": -0.03147350211749149
+      },
+      "n_seeds": 5,
+      "n_dates": 10,
+      "events": 1982.0,
+      "crossed_seed_calendar_95": {
+        "low": -0.0342207578226401,
+        "high": -0.002447698559700602,
+        "degenerate": false
+      },
+      "requested_block_days": 3,
+      "effective_block_days": 3,
+      "resamples": 5000,
+      "bootstrap_seed": 20260926,
+      "single_origin": false,
+      "calendar_window_no_longer_than_block": false
+    },
+    {
+      "slot": "bucket4",
+      "left": "d2_gaussian",
+      "right": "d2_discrete",
+      "metric": "joint_nll",
+      "difference": "left_minus_right",
+      "mean_difference": -0.0041602931590233785,
+      "paired_seed_differences": {
+        "20260915": -0.001061264847448939,
+        "20260916": -0.012007266845193692,
+        "20260917": -0.005935796858556977,
+        "20260918": -0.009528715978306675,
+        "20260919": 0.0077315787343893915
+      },
+      "n_seeds": 5,
+      "n_dates": 10,
+      "events": 2142.0,
+      "crossed_seed_calendar_95": {
+        "low": -0.010099016983938306,
+        "high": 0.00290519156870948,
+        "degenerate": false
+      },
+      "requested_block_days": 3,
+      "effective_block_days": 3,
+      "resamples": 5000,
+      "bootstrap_seed": 20260926,
+      "single_origin": false,
+      "calendar_window_no_longer_than_block": false
+    },
+    {
+      "slot": "bucket5",
+      "left": "d2_gaussian",
+      "right": "d2_discrete",
+      "metric": "joint_nll",
+      "difference": "left_minus_right",
+      "mean_difference": -0.008252001721640121,
+      "paired_seed_differences": {
+        "20260915": -0.010887761947205357,
+        "20260916": -0.007474380040551886,
+        "20260917": -0.00785264233168407,
+        "20260918": -0.008493602024554231,
+        "20260919": -0.006551622264205058
+      },
+      "n_seeds": 5,
+      "n_dates": 10,
+      "events": 2000.0,
+      "crossed_seed_calendar_95": {
+        "low": -0.013356969583931524,
+        "high": -0.002381239756277207,
+        "degenerate": false
+      },
+      "requested_block_days": 3,
+      "effective_block_days": 3,
+      "resamples": 5000,
+      "bootstrap_seed": 20260926,
+      "single_origin": false,
+      "calendar_window_no_longer_than_block": false
+    },
+    {
+      "slot": "bucket6",
+      "left": "d2_gaussian",
+      "right": "d2_discrete",
+      "metric": "joint_nll",
+      "difference": "left_minus_right",
+      "mean_difference": -0.010107952356255726,
+      "paired_seed_differences": {
+        "20260915": -0.013189984412507084,
+        "20260916": -0.011641106193844354,
+        "20260917": -0.010076886754767452,
+        "20260918": -0.0102227122799176,
+        "20260919": -0.00540907214024214
+      },
+      "n_seeds": 5,
+      "n_dates": 10,
+      "events": 2096.0,
+      "crossed_seed_calendar_95": {
+        "low": -0.01617302876866218,
+        "high": -0.004329366302811159,
+        "degenerate": false
+      },
+      "requested_block_days": 3,
+      "effective_block_days": 3,
+      "resamples": 5000,
+      "bootstrap_seed": 20260926,
+      "single_origin": false,
+      "calendar_window_no_longer_than_block": false
+    }
+  ],
+  "pooled": [
+    {
+      "kind": "bucket",
+      "left": "d2_gaussian",
+      "right": "d2_discrete",
+      "metric": "joint_nll",
+      "difference": "left_minus_right",
+      "mean_difference": -0.01019785617375807,
+      "n_buckets": 5,
+      "n_seeds_per_bucket": 5,
+      "n_dates": 10,
+      "buckets": [
+        "bucket2",
+        "bucket3",
+        "bucket4",
+        "bucket5",
+        "bucket6"
+      ],
+      "per_bucket_mean_difference": {
+        "bucket2": -0.012379179122433559,
+        "bucket3": -0.01608985450943785,
+        "bucket4": -0.004160293159023354,
+        "bucket5": -0.008252001721639956,
+        "bucket6": -0.010107952356255634
+      },
+      "crossed_seed_calendar_95": {
+        "low": -0.01567013372310345,
+        "high": -0.005057395154903717
+      },
+      "crossed_bucket_seed_calendar_95": {
+        "low": -0.018239597295966404,
+        "high": -0.004306198458716812
+      },
+      "resamples": 5000,
+      "bootstrap_seed": 20260926,
+      "block_days": 3,
+      "effective_block_days": 3,
+      "undefined_date_draws_rejected": 0
+    }
+  ]
+}

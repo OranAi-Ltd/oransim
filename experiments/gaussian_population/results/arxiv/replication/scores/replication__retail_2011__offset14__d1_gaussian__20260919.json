@@ -1,0 +1,141 @@
+{
+  "job": {
+    "id": "replication__retail_2011__offset14__d1_gaussian__20260919",
+    "suite": "replication",
+    "key": "retail/2011",
+    "model": "joint_gaussian",
+    "label": "d1_gaussian",
+    "seed": 20260919,
+    "offset": 14
+  },
+  "selection_sha256": "fcb26848d7d661e90c517ceaa51d1bd2dc7ac155451f9443cc64e1c7c79e04aa",
+  "protocol_sha256": "fbb41941cfba117651bd33fec4be65c2b1102456d785d385a263758accad82e6",
+  "horizons": {
+    "1": {
+      "metrics": {
+        "joint_nll": 1.7609541178035486
+      },
+      "daily": [
+        {
+          "origin": "2011-03-29",
+          "target": "2011-03-29",
+          "horizon": 1,
+          "events": 61.0,
+          "joint_nll": 1.9458396771276811
+        },
+        {
+          "origin": "2011-03-30",
+          "target": "2011-03-30",
+          "horizon": 1,
+          "events": 75.0,
+          "joint_nll": 1.8328543178668435
+        },
+        {
+          "origin": "2011-03-31",
+          "target": "2011-03-31",
+          "horizon": 1,
+          "events": 65.0,
+          "joint_nll": 1.80955894687918
+        },
+        {
+          "origin": "2011-04-01",
+          "target": "2011-04-01",
+          "horizon": 1,
+          "events": 74.0,
+          "joint_nll": 1.7725560212671119
+        },
+        {
+          "origin": "2011-04-02",
+          "target": "2011-04-02",
+          "horizon": 1,
+          "events": 0.0,
+          "joint_nll": -0.0
+        },
+        {
+          "origin": "2011-04-03",
+          "target": "2011-04-03",
+          "horizon": 1,
+          "events": 20.0,
+          "joint_nll": 1.990637208186887
+        },
+        {
+          "origin": "2011-04-04",
+          "target": "2011-04-04",
+          "horizon": 1,
+          "events": 56.0,
+          "joint_nll": 1.671021005490137
+        },
+        {
+          "origin": "2011-04-05",
+          "target": "2011-04-05",
+          "horizon": 1,
+          "events": 51.0,
+          "joint_nll": 1.6879124783634087
+        },
+        {
+          "origin": "2011-04-06",
+          "target": "2011-04-06",
+          "horizon": 1,
+          "events": 40.0,
+          "joint_nll": 1.9313580000142891
+        },
+        {
+          "origin": "2011-04-07",
+          "target": "2011-04-07",
+          "horizon": 1,
+          "events": 63.0,
+          "joint_nll": 1.8845556008445512
+        },
+        {
+          "origin": "2011-04-08",
+          "target": "2011-04-08",
+          "horizon": 1,
+          "events": 69.0,
+          "joint_nll": 1.470464659694941
+        },
+        {
+          "origin": "2011-04-09",
+          "target": "2011-04-09",
+          "horizon": 1,
+          "events": 0.0,
+          "joint_nll": -0.0
+        },
+        {
+          "origin": "2011-04-10",
+          "target": "2011-04-10",
+          "horizon": 1,
+          "events": 32.0,
+          "joint_nll": 1.577106160938699
+        },
+        {
+          "origin": "2011-04-11",
+          "target": "2011-04-11",
+          "horizon": 1,
+          "events": 62.0,
+          "joint_nll": 1.743438270587671
+        },
+        {
+          "origin": "2011-04-12",
+          "target": "2011-04-12",
+          "horizon": 1,
+          "events": 61.0,
+          "joint_nll": 1.8155548891989985
+        },
+        {
+          "origin": "2011-04-13",
+          "target": "2011-04-13",
+          "horizon": 1,
+          "events": 60.0,
+          "joint_nll": 1.725558686470706
+        },
+        {
+          "origin": "2011-04-14",
+          "target": "2011-04-14",
+          "horizon": 1,
+          "events": 86.0,
+          "joint_nll": 1.6991197815824006
+        }
+      ]
+    }
+  }
+}

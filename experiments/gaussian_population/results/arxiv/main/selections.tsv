@@ -1,0 +1,161 @@
+id	experiment	key	model	seed	parameters	width
+C2C4__kuairand_standard__joint_gaussian__20260915	C2C4	kuairand/standard	joint_gaussian	20260915	452	
+C2C4__kuairand_standard__joint_gaussian__20260916	C2C4	kuairand/standard	joint_gaussian	20260916	452	
+C2C4__kuairand_standard__joint_gaussian__20260917	C2C4	kuairand/standard	joint_gaussian	20260917	452	
+C2C4__kuairand_standard__joint_gaussian__20260918	C2C4	kuairand/standard	joint_gaussian	20260918	452	
+C2C4__kuairand_standard__joint_gaussian__20260919	C2C4	kuairand/standard	joint_gaussian	20260919	452	
+C2C4__kuairand_standard__joint_gaussian__20260920	C2C4	kuairand/standard	joint_gaussian	20260920	452	
+C2C4__kuairand_standard__joint_gaussian__20260921	C2C4	kuairand/standard	joint_gaussian	20260921	452	
+C2C4__kuairand_standard__joint_gaussian__20260922	C2C4	kuairand/standard	joint_gaussian	20260922	452	
+C2C4__kuairand_standard__joint_gaussian__20260923	C2C4	kuairand/standard	joint_gaussian	20260923	452	
+C2C4__kuairand_standard__joint_gaussian__20260924	C2C4	kuairand/standard	joint_gaussian	20260924	452	
+C2C4__kuairand_standard__gru__20260915	C2C4	kuairand/standard	gru	20260915	561	
+C2C4__kuairand_standard__gru__20260916	C2C4	kuairand/standard	gru	20260916	561	
+C2C4__kuairand_standard__gru__20260917	C2C4	kuairand/standard	gru	20260917	561	
+C2C4__kuairand_standard__gru__20260918	C2C4	kuairand/standard	gru	20260918	561	
+C2C4__kuairand_standard__gru__20260919	C2C4	kuairand/standard	gru	20260919	561	
+C2C4__kuairand_standard__gru__20260920	C2C4	kuairand/standard	gru	20260920	561	
+C2C4__kuairand_standard__gru__20260921	C2C4	kuairand/standard	gru	20260921	561	
+C2C4__kuairand_standard__gru__20260922	C2C4	kuairand/standard	gru	20260922	561	
+C2C4__kuairand_standard__gru__20260923	C2C4	kuairand/standard	gru	20260923	561	
+C2C4__kuairand_standard__gru__20260924	C2C4	kuairand/standard	gru	20260924	561	
+C2C4__kuairand_standard__projected_gru__20260915	C2C4	kuairand/standard	projected_gru	20260915	565	
+C2C4__kuairand_standard__projected_gru__20260916	C2C4	kuairand/standard	projected_gru	20260916	565	
+C2C4__kuairand_standard__projected_gru__20260917	C2C4	kuairand/standard	projected_gru	20260917	565	
+C2C4__kuairand_standard__projected_gru__20260918	C2C4	kuairand/standard	projected_gru	20260918	565	
+C2C4__kuairand_standard__projected_gru__20260919	C2C4	kuairand/standard	projected_gru	20260919	565	
+C2C4__kuairand_standard__projected_gru__20260920	C2C4	kuairand/standard	projected_gru	20260920	565	
+C2C4__kuairand_standard__projected_gru__20260921	C2C4	kuairand/standard	projected_gru	20260921	565	
+C2C4__kuairand_standard__projected_gru__20260922	C2C4	kuairand/standard	projected_gru	20260922	565	
+C2C4__kuairand_standard__projected_gru__20260923	C2C4	kuairand/standard	projected_gru	20260923	565	
+C2C4__kuairand_standard__projected_gru__20260924	C2C4	kuairand/standard	projected_gru	20260924	565	
+C2C4__kuairand_standard__deepar_joint__20260915	C2C4	kuairand/standard	deepar_joint	20260915	2370	8
+C2C4__kuairand_standard__deepar_joint__20260916	C2C4	kuairand/standard	deepar_joint	20260916	2370	8
+C2C4__kuairand_standard__deepar_joint__20260917	C2C4	kuairand/standard	deepar_joint	20260917	5194	16
+C2C4__kuairand_standard__deepar_joint__20260918	C2C4	kuairand/standard	deepar_joint	20260918	2370	8
+C2C4__kuairand_standard__deepar_joint__20260919	C2C4	kuairand/standard	deepar_joint	20260919	2370	8
+C2C4__kuairand_standard__deepar_joint__20260920	C2C4	kuairand/standard	deepar_joint	20260920	2370	8
+C2C4__kuairand_standard__deepar_joint__20260921	C2C4	kuairand/standard	deepar_joint	20260921	2370	8
+C2C4__kuairand_standard__deepar_joint__20260922	C2C4	kuairand/standard	deepar_joint	20260922	5194	16
+C2C4__kuairand_standard__deepar_joint__20260923	C2C4	kuairand/standard	deepar_joint	20260923	2370	8
+C2C4__kuairand_standard__deepar_joint__20260924	C2C4	kuairand/standard	deepar_joint	20260924	2370	8
+C2C4__kuairand_random__joint_gaussian__20260915	C2C4	kuairand/random	joint_gaussian	20260915	452	
+C2C4__kuairand_random__joint_gaussian__20260916	C2C4	kuairand/random	joint_gaussian	20260916	452	
+C2C4__kuairand_random__joint_gaussian__20260917	C2C4	kuairand/random	joint_gaussian	20260917	452	
+C2C4__kuairand_random__joint_gaussian__20260918	C2C4	kuairand/random	joint_gaussian	20260918	452	
+C2C4__kuairand_random__joint_gaussian__20260919	C2C4	kuairand/random	joint_gaussian	20260919	452	
+C2C4__kuairand_random__joint_gaussian__20260920	C2C4	kuairand/random	joint_gaussian	20260920	452	
+C2C4__kuairand_random__joint_gaussian__20260921	C2C4	kuairand/random	joint_gaussian	20260921	452	
+C2C4__kuairand_random__joint_gaussian__20260922	C2C4	kuairand/random	joint_gaussian	20260922	452	
+C2C4__kuairand_random__joint_gaussian__20260923	C2C4	kuairand/random	joint_gaussian	20260923	452	
+C2C4__kuairand_random__joint_gaussian__20260924	C2C4	kuairand/random	joint_gaussian	20260924	452	
+C2C4__kuairand_random__gru__20260915	C2C4	kuairand/random	gru	20260915	561	
+C2C4__kuairand_random__gru__20260916	C2C4	kuairand/random	gru	20260916	561	
+C2C4__kuairand_random__gru__20260917	C2C4	kuairand/random	gru	20260917	561	
+C2C4__kuairand_random__gru__20260918	C2C4	kuairand/random	gru	20260918	561	
+C2C4__kuairand_random__gru__20260919	C2C4	kuairand/random	gru	20260919	561	
+C2C4__kuairand_random__gru__20260920	C2C4	kuairand/random	gru	20260920	561	
+C2C4__kuairand_random__gru__20260921	C2C4	kuairand/random	gru	20260921	561	
+C2C4__kuairand_random__gru__20260922	C2C4	kuairand/random	gru	20260922	561	
+C2C4__kuairand_random__gru__20260923	C2C4	kuairand/random	gru	20260923	561	
+C2C4__kuairand_random__gru__20260924	C2C4	kuairand/random	gru	20260924	561	
+C2C4__kuairand_random__projected_gru__20260915	C2C4	kuairand/random	projected_gru	20260915	565	
+C2C4__kuairand_random__projected_gru__20260916	C2C4	kuairand/random	projected_gru	20260916	565	
+C2C4__kuairand_random__projected_gru__20260917	C2C4	kuairand/random	projected_gru	20260917	565	
+C2C4__kuairand_random__projected_gru__20260918	C2C4	kuairand/random	projected_gru	20260918	565	
+C2C4__kuairand_random__projected_gru__20260919	C2C4	kuairand/random	projected_gru	20260919	565	
+C2C4__kuairand_random__projected_gru__20260920	C2C4	kuairand/random	projected_gru	20260920	565	
+C2C4__kuairand_random__projected_gru__20260921	C2C4	kuairand/random	projected_gru	20260921	565	
+C2C4__kuairand_random__projected_gru__20260922	C2C4	kuairand/random	projected_gru	20260922	565	
+C2C4__kuairand_random__projected_gru__20260923	C2C4	kuairand/random	projected_gru	20260923	565	
+C2C4__kuairand_random__projected_gru__20260924	C2C4	kuairand/random	projected_gru	20260924	565	
+C2C4__kuairand_random__deepar_joint__20260915	C2C4	kuairand/random	deepar_joint	20260915	12378	32
+C2C4__kuairand_random__deepar_joint__20260916	C2C4	kuairand/random	deepar_joint	20260916	2370	8
+C2C4__kuairand_random__deepar_joint__20260917	C2C4	kuairand/random	deepar_joint	20260917	2370	8
+C2C4__kuairand_random__deepar_joint__20260918	C2C4	kuairand/random	deepar_joint	20260918	5194	16
+C2C4__kuairand_random__deepar_joint__20260919	C2C4	kuairand/random	deepar_joint	20260919	2370	8
+C2C4__kuairand_random__deepar_joint__20260920	C2C4	kuairand/random	deepar_joint	20260920	2370	8
+C2C4__kuairand_random__deepar_joint__20260921	C2C4	kuairand/random	deepar_joint	20260921	2370	8
+C2C4__kuairand_random__deepar_joint__20260922	C2C4	kuairand/random	deepar_joint	20260922	5194	16
+C2C4__kuairand_random__deepar_joint__20260923	C2C4	kuairand/random	deepar_joint	20260923	2370	8
+C2C4__kuairand_random__deepar_joint__20260924	C2C4	kuairand/random	deepar_joint	20260924	2370	8
+C2C4__retail_2010__joint_gaussian__20260915	C2C4	retail/2010	joint_gaussian	20260915	148	
+C2C4__retail_2010__joint_gaussian__20260916	C2C4	retail/2010	joint_gaussian	20260916	148	
+C2C4__retail_2010__joint_gaussian__20260917	C2C4	retail/2010	joint_gaussian	20260917	148	
+C2C4__retail_2010__joint_gaussian__20260918	C2C4	retail/2010	joint_gaussian	20260918	148	
+C2C4__retail_2010__joint_gaussian__20260919	C2C4	retail/2010	joint_gaussian	20260919	148	
+C2C4__retail_2010__joint_gaussian__20260920	C2C4	retail/2010	joint_gaussian	20260920	148	
+C2C4__retail_2010__joint_gaussian__20260921	C2C4	retail/2010	joint_gaussian	20260921	148	
+C2C4__retail_2010__joint_gaussian__20260922	C2C4	retail/2010	joint_gaussian	20260922	148	
+C2C4__retail_2010__joint_gaussian__20260923	C2C4	retail/2010	joint_gaussian	20260923	148	
+C2C4__retail_2010__joint_gaussian__20260924	C2C4	retail/2010	joint_gaussian	20260924	148	
+C2C4__retail_2010__gru__20260915	C2C4	retail/2010	gru	20260915	276	
+C2C4__retail_2010__gru__20260916	C2C4	retail/2010	gru	20260916	276	
+C2C4__retail_2010__gru__20260917	C2C4	retail/2010	gru	20260917	276	
+C2C4__retail_2010__gru__20260918	C2C4	retail/2010	gru	20260918	276	
+C2C4__retail_2010__gru__20260919	C2C4	retail/2010	gru	20260919	276	
+C2C4__retail_2010__gru__20260920	C2C4	retail/2010	gru	20260920	276	
+C2C4__retail_2010__gru__20260921	C2C4	retail/2010	gru	20260921	276	
+C2C4__retail_2010__gru__20260922	C2C4	retail/2010	gru	20260922	276	
+C2C4__retail_2010__gru__20260923	C2C4	retail/2010	gru	20260923	276	
+C2C4__retail_2010__gru__20260924	C2C4	retail/2010	gru	20260924	276	
+C2C4__retail_2010__projected_gru__20260915	C2C4	retail/2010	projected_gru	20260915	280	
+C2C4__retail_2010__projected_gru__20260916	C2C4	retail/2010	projected_gru	20260916	280	
+C2C4__retail_2010__projected_gru__20260917	C2C4	retail/2010	projected_gru	20260917	280	
+C2C4__retail_2010__projected_gru__20260918	C2C4	retail/2010	projected_gru	20260918	280	
+C2C4__retail_2010__projected_gru__20260919	C2C4	retail/2010	projected_gru	20260919	280	
+C2C4__retail_2010__projected_gru__20260920	C2C4	retail/2010	projected_gru	20260920	280	
+C2C4__retail_2010__projected_gru__20260921	C2C4	retail/2010	projected_gru	20260921	280	
+C2C4__retail_2010__projected_gru__20260922	C2C4	retail/2010	projected_gru	20260922	280	
+C2C4__retail_2010__projected_gru__20260923	C2C4	retail/2010	projected_gru	20260923	280	
+C2C4__retail_2010__projected_gru__20260924	C2C4	retail/2010	projected_gru	20260924	280	
+C2C4__retail_2010__deepar_joint__20260915	C2C4	retail/2010	deepar_joint	20260915	950	8
+C2C4__retail_2010__deepar_joint__20260916	C2C4	retail/2010	deepar_joint	20260916	950	8
+C2C4__retail_2010__deepar_joint__20260917	C2C4	retail/2010	deepar_joint	20260917	950	8
+C2C4__retail_2010__deepar_joint__20260918	C2C4	retail/2010	deepar_joint	20260918	950	8
+C2C4__retail_2010__deepar_joint__20260919	C2C4	retail/2010	deepar_joint	20260919	950	8
+C2C4__retail_2010__deepar_joint__20260920	C2C4	retail/2010	deepar_joint	20260920	950	8
+C2C4__retail_2010__deepar_joint__20260921	C2C4	retail/2010	deepar_joint	20260921	950	8
+C2C4__retail_2010__deepar_joint__20260922	C2C4	retail/2010	deepar_joint	20260922	950	8
+C2C4__retail_2010__deepar_joint__20260923	C2C4	retail/2010	deepar_joint	20260923	950	8
+C2C4__retail_2010__deepar_joint__20260924	C2C4	retail/2010	deepar_joint	20260924	950	8
+C2C4__retail_2011__joint_gaussian__20260915	C2C4	retail/2011	joint_gaussian	20260915	148	
+C2C4__retail_2011__joint_gaussian__20260916	C2C4	retail/2011	joint_gaussian	20260916	148	
+C2C4__retail_2011__joint_gaussian__20260917	C2C4	retail/2011	joint_gaussian	20260917	148	
+C2C4__retail_2011__joint_gaussian__20260918	C2C4	retail/2011	joint_gaussian	20260918	148	
+C2C4__retail_2011__joint_gaussian__20260919	C2C4	retail/2011	joint_gaussian	20260919	148	
+C2C4__retail_2011__joint_gaussian__20260920	C2C4	retail/2011	joint_gaussian	20260920	148	
+C2C4__retail_2011__joint_gaussian__20260921	C2C4	retail/2011	joint_gaussian	20260921	148	
+C2C4__retail_2011__joint_gaussian__20260922	C2C4	retail/2011	joint_gaussian	20260922	148	
+C2C4__retail_2011__joint_gaussian__20260923	C2C4	retail/2011	joint_gaussian	20260923	148	
+C2C4__retail_2011__joint_gaussian__20260924	C2C4	retail/2011	joint_gaussian	20260924	148	
+C2C4__retail_2011__gru__20260915	C2C4	retail/2011	gru	20260915	276	
+C2C4__retail_2011__gru__20260916	C2C4	retail/2011	gru	20260916	276	
+C2C4__retail_2011__gru__20260917	C2C4	retail/2011	gru	20260917	276	
+C2C4__retail_2011__gru__20260918	C2C4	retail/2011	gru	20260918	276	
+C2C4__retail_2011__gru__20260919	C2C4	retail/2011	gru	20260919	276	
+C2C4__retail_2011__gru__20260920	C2C4	retail/2011	gru	20260920	276	
+C2C4__retail_2011__gru__20260921	C2C4	retail/2011	gru	20260921	276	
+C2C4__retail_2011__gru__20260922	C2C4	retail/2011	gru	20260922	276	
+C2C4__retail_2011__gru__20260923	C2C4	retail/2011	gru	20260923	276	
+C2C4__retail_2011__gru__20260924	C2C4	retail/2011	gru	20260924	276	
+C2C4__retail_2011__projected_gru__20260915	C2C4	retail/2011	projected_gru	20260915	280	
+C2C4__retail_2011__projected_gru__20260916	C2C4	retail/2011	projected_gru	20260916	280	
+C2C4__retail_2011__projected_gru__20260917	C2C4	retail/2011	projected_gru	20260917	280	
+C2C4__retail_2011__projected_gru__20260918	C2C4	retail/2011	projected_gru	20260918	280	
+C2C4__retail_2011__projected_gru__20260919	C2C4	retail/2011	projected_gru	20260919	280	
+C2C4__retail_2011__projected_gru__20260920	C2C4	retail/2011	projected_gru	20260920	280	
+C2C4__retail_2011__projected_gru__20260921	C2C4	retail/2011	projected_gru	20260921	280	
+C2C4__retail_2011__projected_gru__20260922	C2C4	retail/2011	projected_gru	20260922	280	
+C2C4__retail_2011__projected_gru__20260923	C2C4	retail/2011	projected_gru	20260923	280	
+C2C4__retail_2011__projected_gru__20260924	C2C4	retail/2011	projected_gru	20260924	280	
+C2C4__retail_2011__deepar_joint__20260915	C2C4	retail/2011	deepar_joint	20260915	950	8
+C2C4__retail_2011__deepar_joint__20260916	C2C4	retail/2011	deepar_joint	20260916	950	8
+C2C4__retail_2011__deepar_joint__20260917	C2C4	retail/2011	deepar_joint	20260917	950	8
+C2C4__retail_2011__deepar_joint__20260918	C2C4	retail/2011	deepar_joint	20260918	950	8
+C2C4__retail_2011__deepar_joint__20260919	C2C4	retail/2011	deepar_joint	20260919	950	8
+C2C4__retail_2011__deepar_joint__20260920	C2C4	retail/2011	deepar_joint	20260920	2398	16
+C2C4__retail_2011__deepar_joint__20260921	C2C4	retail/2011	deepar_joint	20260921	950	8
+C2C4__retail_2011__deepar_joint__20260922	C2C4	retail/2011	deepar_joint	20260922	2398	16
+C2C4__retail_2011__deepar_joint__20260923	C2C4	retail/2011	deepar_joint	20260923	950	8
+C2C4__retail_2011__deepar_joint__20260924	C2C4	retail/2011	deepar_joint	20260924	950	8

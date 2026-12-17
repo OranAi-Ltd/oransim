@@ -1,0 +1,20 @@
+{
+  "training_history": {
+    "selected": {
+      "tau": 10.0,
+      "half_life": null
+    }
+  },
+  "last_history": {
+    "selected": {
+      "tau": 100.0,
+      "half_life": null
+    }
+  },
+  "ewma_history": {
+    "selected": {
+      "tau": 1.0,
+      "half_life": 7.0
+    }
+  }
+}

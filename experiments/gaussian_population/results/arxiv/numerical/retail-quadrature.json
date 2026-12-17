@@ -1,0 +1,110 @@
+[
+  {
+    "window": "2010",
+    "model": "20260915-fixed_gaussian",
+    "high_order_test_nll": 1.7505821119556586,
+    "delta": -1.2009113259381365e-08
+  },
+  {
+    "window": "2010",
+    "model": "20260915-joint_gaussian",
+    "high_order_test_nll": 1.7358682539783834,
+    "delta": 1.6191471670534696e-05
+  },
+  {
+    "window": "2010",
+    "model": "20260915-no_dynamics",
+    "high_order_test_nll": 1.7335947453836524,
+    "delta": -1.2776207967357678e-05
+  },
+  {
+    "window": "2010",
+    "model": "20260916-fixed_gaussian",
+    "high_order_test_nll": 1.7480923530916797,
+    "delta": -1.6775421496362242e-08
+  },
+  {
+    "window": "2010",
+    "model": "20260916-joint_gaussian",
+    "high_order_test_nll": 1.734454260997513,
+    "delta": -3.3180790350861855e-06
+  },
+  {
+    "window": "2010",
+    "model": "20260916-no_dynamics",
+    "high_order_test_nll": 1.730958424969132,
+    "delta": -2.4563384430908997e-06
+  },
+  {
+    "window": "2010",
+    "model": "20260917-fixed_gaussian",
+    "high_order_test_nll": 1.7544415872375623,
+    "delta": -9.235527897999418e-10
+  },
+  {
+    "window": "2010",
+    "model": "20260917-joint_gaussian",
+    "high_order_test_nll": 1.736828933553297,
+    "delta": 3.2402043470547426e-07
+  },
+  {
+    "window": "2010",
+    "model": "20260917-no_dynamics",
+    "high_order_test_nll": 1.7376425595695963,
+    "delta": 4.279926677952517e-06
+  },
+  {
+    "window": "2011",
+    "model": "20260915-fixed_gaussian",
+    "high_order_test_nll": 1.7537978010700928,
+    "delta": -4.3528003423887185e-10
+  },
+  {
+    "window": "2011",
+    "model": "20260915-joint_gaussian",
+    "high_order_test_nll": 1.7554712984711331,
+    "delta": -3.6000917966738655e-06
+  },
+  {
+    "window": "2011",
+    "model": "20260915-no_dynamics",
+    "high_order_test_nll": 1.755817435315257,
+    "delta": -2.017447302549158e-07
+  },
+  {
+    "window": "2011",
+    "model": "20260916-fixed_gaussian",
+    "high_order_test_nll": 1.7539152632093344,
+    "delta": 1.6687735637788137e-09
+  },
+  {
+    "window": "2011",
+    "model": "20260916-joint_gaussian",
+    "high_order_test_nll": 1.7547039419354713,
+    "delta": 7.937682844350036e-07
+  },
+  {
+    "window": "2011",
+    "model": "20260916-no_dynamics",
+    "high_order_test_nll": 1.7551439002804268,
+    "delta": 8.238541038263492e-07
+  },
+  {
+    "window": "2011",
+    "model": "20260917-fixed_gaussian",
+    "high_order_test_nll": 1.7554762777072204,
+    "delta": 5.915739009765275e-10
+  },
+  {
+    "window": "2011",
+    "model": "20260917-joint_gaussian",
+    "high_order_test_nll": 1.7562680959167436,
+    "delta": -2.1662410312206504e-06
+  },
+  {
+    "window": "2011",
+    "model": "20260917-no_dynamics",
+    "high_order_test_nll": 1.7565290657085835,
+    "delta": -3.79284454510298e-07
+  }
+]

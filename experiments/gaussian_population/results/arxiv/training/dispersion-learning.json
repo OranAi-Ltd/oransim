@@ -1,0 +1,307 @@
+{
+  "count": 36,
+  "by_window_alpha": [
+    {
+      "key": "kuairand/random",
+      "alpha": 0.05,
+      "n": 3,
+      "dispersion_min": 49.685297796727916,
+      "dispersion_max": 49.8923495686047
+    },
+    {
+      "key": "kuairand/random",
+      "alpha": 0.2,
+      "n": 3,
+      "dispersion_min": 49.72750689617889,
+      "dispersion_max": 49.88286917552181
+    },
+    {
+      "key": "kuairand/random",
+      "alpha": 1.0,
+      "n": 3,
+      "dispersion_min": 49.97500011016264,
+      "dispersion_max": 49.975000110604675
+    },
+    {
+      "key": "kuairand/standard",
+      "alpha": 0.05,
+      "n": 3,
+      "dispersion_min": 48.12903542754838,
+      "dispersion_max": 48.532127411065176
+    },
+    {
+      "key": "kuairand/standard",
+      "alpha": 0.2,
+      "n": 3,
+      "dispersion_min": 48.59501991203954,
+      "dispersion_max": 48.81035820221924
+    },
+    {
+      "key": "kuairand/standard",
+      "alpha": 1.0,
+      "n": 3,
+      "dispersion_min": 48.59392889232233,
+      "dispersion_max": 48.72032238954086
+    },
+    {
+      "key": "retail/2010",
+      "alpha": 0.05,
+      "n": 3,
+      "dispersion_min": 49.20714483658196,
+      "dispersion_max": 49.25589707820769
+    },
+    {
+      "key": "retail/2010",
+      "alpha": 0.2,
+      "n": 3,
+      "dispersion_min": 49.185451265258976,
+      "dispersion_max": 49.24611037293327
+    },
+    {
+      "key": "retail/2010",
+      "alpha": 1.0,
+      "n": 3,
+      "dispersion_min": 48.703341313021284,
+      "dispersion_max": 49.107783851718644
+    },
+    {
+      "key": "retail/2011",
+      "alpha": 0.05,
+      "n": 3,
+      "dispersion_min": 49.10724915771064,
+      "dispersion_max": 49.139461132200445
+    },
+    {
+      "key": "retail/2011",
+      "alpha": 0.2,
+      "n": 3,
+      "dispersion_min": 48.68543554704767,
+      "dispersion_max": 48.77833923093312
+    },
+    {
+      "key": "retail/2011",
+      "alpha": 1.0,
+      "n": 3,
+      "dispersion_min": 47.90484589176893,
+      "dispersion_max": 48.01289760011482
+    }
+  ],
+  "rows": [
+    {
+      "key": "kuairand/random",
+      "seed": 20260915,
+      "alpha": 0.05,
+      "dispersion": 49.8923495686047
+    },
+    {
+      "key": "kuairand/random",
+      "seed": 20260915,
+      "alpha": 0.2,
+      "dispersion": 49.764834676869526
+    },
+    {
+      "key": "kuairand/random",
+      "seed": 20260915,
+      "alpha": 1.0,
+      "dispersion": 49.9750001101989
+    },
+    {
+      "key": "kuairand/random",
+      "seed": 20260916,
+      "alpha": 0.05,
+      "dispersion": 49.79929396951544
+    },
+    {
+      "key": "kuairand/random",
+      "seed": 20260916,
+      "alpha": 0.2,
+      "dispersion": 49.72750689617889
+    },
+    {
+      "key": "kuairand/random",
+      "seed": 20260916,
+      "alpha": 1.0,
+      "dispersion": 49.975000110604675
+    },
+    {
+      "key": "kuairand/random",
+      "seed": 20260917,
+      "alpha": 0.05,
+      "dispersion": 49.685297796727916
+    },
+    {
+      "key": "kuairand/random",
+      "seed": 20260917,
+      "alpha": 0.2,
+      "dispersion": 49.88286917552181
+    },
+    {
+      "key": "kuairand/random",
+      "seed": 20260917,
+      "alpha": 1.0,
+      "dispersion": 49.97500011016264
+    },
+    {
+      "key": "kuairand/standard",
+      "seed": 20260915,
+      "alpha": 0.05,
+      "dispersion": 48.401972117541355
+    },
+    {
+      "key": "kuairand/standard",
+      "seed": 20260915,
+      "alpha": 0.2,
+      "dispersion": 48.59501991203954
+    },
+    {
+      "key": "kuairand/standard",
+      "seed": 20260915,
+      "alpha": 1.0,
+      "dispersion": 48.59392889232233
+    },
+    {
+      "key": "kuairand/standard",
+      "seed": 20260916,
+      "alpha": 0.05,
+      "dispersion": 48.532127411065176
+    },
+    {
+      "key": "kuairand/standard",
+      "seed": 20260916,
+      "alpha": 0.2,
+      "dispersion": 48.81035820221924
+    },
+    {
+      "key": "kuairand/standard",
+      "seed": 20260916,
+      "alpha": 1.0,
+      "dispersion": 48.67646052617782
+    },
+    {
+      "key": "kuairand/standard",
+      "seed": 20260917,
+      "alpha": 0.05,
+      "dispersion": 48.12903542754838
+    },
+    {
+      "key": "kuairand/standard",
+      "seed": 20260917,
+      "alpha": 0.2,
+      "dispersion": 48.804103829581486
+    },
+    {
+      "key": "kuairand/standard",
+      "seed": 20260917,
+      "alpha": 1.0,
+      "dispersion": 48.72032238954086
+    },
+    {
+      "key": "retail/2010",
+      "seed": 20260915,
+      "alpha": 0.05,
+      "dispersion": 49.25563321744785
+    },
+    {
+      "key": "retail/2010",
+      "seed": 20260915,
+      "alpha": 0.2,
+      "dispersion": 49.185451265258976
+    },
+    {
+      "key": "retail/2010",
+      "seed": 20260915,
+      "alpha": 1.0,
+      "dispersion": 48.703341313021284
+    },
+    {
+      "key": "retail/2010",
+      "seed": 20260916,
+      "alpha": 0.05,
+      "dispersion": 49.25589707820769
+    },
+    {
+      "key": "retail/2010",
+      "seed": 20260916,
+      "alpha": 0.2,
+      "dispersion": 49.24611037293327
+    },
+    {
+      "key": "retail/2010",
+      "seed": 20260916,
+      "alpha": 1.0,
+      "dispersion": 48.7045092719357
+    },
+    {
+      "key": "retail/2010",
+      "seed": 20260917,
+      "alpha": 0.05,
+      "dispersion": 49.20714483658196
+    },
+    {
+      "key": "retail/2010",
+      "seed": 20260917,
+      "alpha": 0.2,
+      "dispersion": 49.18641146353154
+    },
+    {
+      "key": "retail/2010",
+      "seed": 20260917,
+      "alpha": 1.0,
+      "dispersion": 49.107783851718644
+    },
+    {
+      "key": "retail/2011",
+      "seed": 20260915,
+      "alpha": 0.05,
+      "dispersion": 49.126874184807846
+    },
+    {
+      "key": "retail/2011",
+      "seed": 20260915,
+      "alpha": 0.2,
+      "dispersion": 48.68543554704767
+    },
+    {
+      "key": "retail/2011",
+      "seed": 20260915,
+      "alpha": 1.0,
+      "dispersion": 47.94111809846929
+    },
+    {
+      "key": "retail/2011",
+      "seed": 20260916,
+      "alpha": 0.05,
+      "dispersion": 49.139461132200445
+    },
+    {
+      "key": "retail/2011",
+      "seed": 20260916,
+      "alpha": 0.2,
+      "dispersion": 48.70285703332133
+    },
+    {
+      "key": "retail/2011",
+      "seed": 20260916,
+      "alpha": 1.0,
+      "dispersion": 48.01289760011482
+    },
+    {
+      "key": "retail/2011",
+      "seed": 20260917,
+      "alpha": 0.05,
+      "dispersion": 49.10724915771064
+    },
+    {
+      "key": "retail/2011",
+      "seed": 20260917,
+      "alpha": 0.2,
+      "dispersion": 48.77833923093312
+    },
+    {
+      "key": "retail/2011",
+      "seed": 20260917,
+      "alpha": 1.0,
+      "dispersion": 47.90484589176893
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "job": {
+    "id": "A4-discrete__kuairand_random__matched_discrete_d2__20260916__dimensions-2__components-4",
+    "suite": "A4-discrete",
+    "key": "kuairand/random",
+    "model": "matched_discrete_d2",
+    "seed": 20260916,
+    "dimensions": 2,
+    "components": 4
+  },
+  "selection_sha256": "3353e34caf44428c6f25d50e6643970cd44840681d0195ed12599c6be0ff6ade",
+  "protocol_sha256": "6c82ca926030909dde0c1951837d802e24abe7b9f654d858ff945bf9d68b8684",
+  "horizons": {
+    "1": {
+      "metrics": {
+        "joint_nll": 0.7328784155716971
+      },
+      "daily": [
+        {
+          "origin": "2022-05-02",
+          "target": "2022-05-02",
+          "horizon": 1,
+          "events": 1071.0,
+          "joint_nll": 0.699035074495596
+        },
+        {
+          "origin": "2022-05-03",
+          "target": "2022-05-03",
+          "horizon": 1,
+          "events": 1411.0,
+          "joint_nll": 0.6307645208924333
+        },
+        {
+          "origin": "2022-05-04",
+          "target": "2022-05-04",
+          "horizon": 1,
+          "events": 1381.0,
+          "joint_nll": 0.6481759833154082
+        },
+        {
+          "origin": "2022-05-05",
+          "target": "2022-05-05",
+          "horizon": 1,
+          "events": 1205.0,
+          "joint_nll": 0.6618676507126091
+        },
+        {
+          "origin": "2022-05-06",
+          "target": "2022-05-06",
+          "horizon": 1,
+          "events": 1389.0,
+          "joint_nll": 0.8212148352857026
+        },
+        {
+          "origin": "2022-05-07",
+          "target": "2022-05-07",
+          "horizon": 1,
+          "events": 1214.0,
+          "joint_nll": 0.8267567932730614
+        },
+        {
+          "origin": "2022-05-08",
+          "target": "2022-05-08",
+          "horizon": 1,
+          "events": 1430.0,
+          "joint_nll": 0.8351184972317468
+        }
+      ]
+    }
+  }
+}

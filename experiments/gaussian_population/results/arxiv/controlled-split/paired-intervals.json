@@ -1,0 +1,38 @@
+{
+  "remove_response_state_minus_dgd": {
+    "joint_kl": {
+      "metric": "joint_kl",
+      "difference": "remove_response_state_minus_dgd",
+      "mean_difference": 0.1982090342372116,
+      "paired_seed_differences": {
+        "20260915": 0.1473111898745292,
+        "20260916": 0.2354794965852233,
+        "20260917": 0.32889541207342243,
+        "20260918": 0.23315471519127542,
+        "20260919": 0.23234435145404375,
+        "20260920": 0.3297777094369007,
+        "20260921": 0.05883697737745325,
+        "20260922": 0.11460737341002675,
+        "20260923": 0.235635506594124,
+        "20260924": 0.06604761037511707
+      },
+      "n_seeds": 10,
+      "n_dates": 12,
+      "events": 12.0,
+      "crossed_seed_calendar_95": {
+        "low": 0.1358167959228848,
+        "high": 0.25854190369930424,
+        "degenerate": false
+      },
+      "requested_block_days": 3,
+      "effective_block_days": 3,
+      "resamples": 5000,
+      "bootstrap_seed": 20260926,
+      "single_origin": false,
+      "calendar_window_no_longer_than_block": false,
+      "left_wins": 0,
+      "right_wins": 10,
+      "ties": 0
+    }
+  }
+}

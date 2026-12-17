@@ -1,0 +1,25 @@
+id	key	model	operation	median_seconds	peak_rss_mib	allocated_trainable	fit_epochs	fit_selected_epoch	days	cells	heads	components	latent_dimensions	actual_nodes_per_component
+C1/real/kuairand/random/deepar_joint/fit	kuairand/random	deepar_joint	fit	2.2614291231147945	661.2421875	5194	160	12	4	45	7			
+C1/real/kuairand/random/joint_gaussian/fit	kuairand/random	joint_gaussian	fit	24.05534224002622	758.0859375	452	160	92	4	45	7	2	1	7
+C1/real/kuairand/random/projected_gru/fit	kuairand/random	projected_gru	fit	5.587996665155515	663.4921875	565	160	1	4	45	7	1	4	1
+C1/real/kuairand/standard/deepar_joint/fit	kuairand/standard	deepar_joint	fit	3.5033040849957615	679.07421875	5194	160	62	9	45	7			
+C1/real/kuairand/standard/joint_gaussian/fit	kuairand/standard	joint_gaussian	fit	67.62813298706897	888.26953125	452	194	134	9	45	7	2	1	7
+C1/real/kuairand/standard/projected_gru/fit	kuairand/standard	projected_gru	fit	20.449467441998422	678.83984375	565	269	209	9	45	7	1	4	1
+C1/real/retail/2010/deepar_joint/fit	retail/2010	deepar_joint	fit	2.201588955009356	649.72265625	2398	160	63	59	4	3			
+C1/real/retail/2010/joint_gaussian/fit	retail/2010	joint_gaussian	fit	49.36700462200679	668.88671875	148	160	56	59	4	3	2	1	7
+C1/real/retail/2010/projected_gru/fit	retail/2010	projected_gru	fit	54.950305701000616	662.15234375	280	216	156	59	4	3	1	4	1
+C1/real/retail/2011/deepar_joint/fit	retail/2011	deepar_joint	fit	2.811181578086689	649.625	2398	224	164	59	4	3			
+C1/real/retail/2011/joint_gaussian/fit	retail/2011	joint_gaussian	fit	48.410254365066066	668.84375	148	160	90	59	4	3	2	1	7
+C1/real/retail/2011/projected_gru/fit	retail/2011	projected_gru	fit	86.06831520004198	662.08203125	280	318	258	59	4	3	1	4	1
+C1/synthetic/h-2-q-7/forward_backward	synthetic	joint_gaussian	forward_backward	0.02684535807929933	523.33203125	457			7	45	2	2	1	7
+C1/synthetic/h-3-q-7/forward_backward	synthetic	joint_gaussian	forward_backward	0.030669915955513716	523.33203125	522			7	45	3	2	1	7
+C1/synthetic/h-4-q-7/forward_backward	synthetic	joint_gaussian	forward_backward	0.03530966606922448	523.33203125	591			7	45	4	2	1	7
+C1/synthetic/h-5-q-7/forward_backward	synthetic	joint_gaussian	forward_backward	0.05354910995811224	530.85546875	664			7	45	5	2	1	7
+C1/synthetic/h-6-q-7/forward_backward	synthetic	joint_gaussian	forward_backward	0.10639091907069087	566.30078125	741			7	45	6	2	1	7
+C1/synthetic/h-7-q-11/forward_backward	synthetic	joint_gaussian	forward_backward	0.3049206130672246	739.12890625	822			7	45	7	2	1	11
+C1/synthetic/h-7-q-17/forward_backward	synthetic	joint_gaussian	forward_backward	0.5398363128770143	856.50390625	822			7	45	7	2	1	17
+C1/synthetic/h-7-q-25/forward_backward	synthetic	joint_gaussian	forward_backward	0.6758102690801024	1036.1484375	822			7	45	7	2	1	25
+C1/synthetic/h-7-q-3/forward_backward	synthetic	joint_gaussian	forward_backward	0.11204832303337753	568.5625	822			7	45	7	2	1	3
+C1/synthetic/h-7-q-5/forward_backward	synthetic	joint_gaussian	forward_backward	0.1779445840511471	607.734375	822			7	45	7	2	1	5
+C1/synthetic/h-7-q-7/forward_backward	synthetic	joint_gaussian	forward_backward	0.18475913885049522	653.89453125	822			7	45	7	2	1	7
+C1/synthetic/h-8-q-7/forward_backward	synthetic	joint_gaussian	forward_backward	0.3590465490706265	820.7578125	907			7	45	8	2	1	7

@@ -1,0 +1,366 @@
+{
+  "job": {
+    "id": "A4-discrete__kuairand_standard__matched_discrete_d2__20260918__dimensions-2__components-4",
+    "suite": "A4-discrete",
+    "key": "kuairand/standard",
+    "model": "matched_discrete_d2",
+    "seed": 20260918,
+    "dimensions": 2,
+    "components": 4
+  },
+  "selection_sha256": "7021c0f4d76b9acf93423405368f15d3cbfb463194b330421433e641d0384bd2",
+  "protocol_sha256": "95f2b310424f04156607219720f1890da8168bbf19bda6c923a2c352f415002e",
+  "horizons": {
+    "1": {
+      "metrics": {
+        "joint_nll": 1.119654438066089,
+        "brier_macro": 0.06772026284871925,
+        "group_rate_mae_pp": 4.017509813230042,
+        "pair_rate_mae_pp": 0.37903093732031123
+      },
+      "daily": [
+        {
+          "origin": "2022-04-29",
+          "target": "2022-04-29",
+          "horizon": 1,
+          "events": 187.0,
+          "joint_nll": 0.9745480790403046,
+          "brier_macro": 0.06577556657503122,
+          "brier_numerator": 12.30003094953084,
+          "group_rate_mae_pp_each": [
+            3.8724999399491367,
+            0.7309980584475213,
+            6.933653141319219,
+            2.6508992061865566,
+            2.351658760492819,
+            7.178448133276922,
+            4.828447924926636,
+            2.6194245607919715,
+            2.946218659970278
+          ],
+          "group_rate_valid": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pair_rate_mae_pp": 0.5287788305973208,
+          "rate_valid": true
+        },
+        {
+          "origin": "2022-04-30",
+          "target": "2022-04-30",
+          "horizon": 1,
+          "events": 262.0,
+          "joint_nll": 1.110247889021969,
+          "brier_macro": 0.06487635588782828,
+          "brier_numerator": 16.99760524261101,
+          "group_rate_mae_pp_each": [
+            4.252161948745886,
+            1.0366482034839468,
+            3.061377902917397,
+            3.0661158039052756,
+            9.121087428276375,
+            3.27083444579673,
+            2.750077330350331,
+            2.527266975575616,
+            1.835462424150612
+          ],
+          "group_rate_valid": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pair_rate_mae_pp": 0.40117769381912766,
+          "rate_valid": true
+        },
+        {
+          "origin": "2022-05-01",
+          "target": "2022-05-01",
+          "horizon": 1,
+          "events": 194.0,
+          "joint_nll": 0.9881051697468101,
+          "brier_macro": 0.06071685991484765,
+          "brier_numerator": 11.779070823480444,
+          "group_rate_mae_pp_each": [
+            1.8031919101144438,
+            1.7719188715631538,
+            7.978424111582069,
+            1.4678009337059927,
+            2.4973674572885103,
+            6.458883710137628,
+            3.6126878961285334,
+            1.1499485068246553,
+            1.4630621559448944
+          ],
+          "group_rate_valid": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pair_rate_mae_pp": 0.44781468117933665,
+          "rate_valid": true
+        },
+        {
+          "origin": "2022-05-02",
+          "target": "2022-05-02",
+          "horizon": 1,
+          "events": 185.0,
+          "joint_nll": 1.0819046751750019,
+          "brier_macro": 0.06936494891751327,
+          "brier_numerator": 12.832515549739956,
+          "group_rate_mae_pp_each": [
+            3.698951379174744,
+            3.3930406805785105,
+            2.746763958028951,
+            2.895640588596868,
+            3.890926351204854,
+            1.9404409099917894,
+            2.607462653538049,
+            2.2512028700726696,
+            3.293947066664701
+          ],
+          "group_rate_valid": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pair_rate_mae_pp": 0.2945473108418219,
+          "rate_valid": true
+        },
+        {
+          "origin": "2022-05-03",
+          "target": "2022-05-03",
+          "horizon": 1,
+          "events": 184.0,
+          "joint_nll": 1.1163167884512217,
+          "brier_macro": 0.06519884976368576,
+          "brier_numerator": 11.99658835651818,
+          "group_rate_mae_pp_each": [
+            3.7555331185705696,
+            1.5760417043528503,
+            2.9733302660778342,
+            3.534064364391545,
+            3.8561301578465845,
+            6.536884462019174,
+            4.324655084047159,
+            1.6246025794987937,
+            0.5005415690257033
+          ],
+          "group_rate_valid": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pair_rate_mae_pp": 0.14862984114353697,
+          "rate_valid": true
+        },
+        {
+          "origin": "2022-05-04",
+          "target": "2022-05-04",
+          "horizon": 1,
+          "events": 170.0,
+          "joint_nll": 1.2663795253990624,
+          "brier_macro": 0.07027990312963786,
+          "brier_numerator": 11.947583532038436,
+          "group_rate_mae_pp_each": [
+            7.914346174727833,
+            0.9981062550315561,
+            2.99251044331372,
+            2.8395371182579625,
+            4.54610098050471,
+            7.782125170304832,
+            3.007070275254098,
+            3.3366421593408733,
+            1.3672658229266548
+          ],
+          "group_rate_valid": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pair_rate_mae_pp": 0.17296112973880853,
+          "rate_valid": true
+        },
+        {
+          "origin": "2022-05-05",
+          "target": "2022-05-05",
+          "horizon": 1,
+          "events": 147.0,
+          "joint_nll": 1.0902806938494025,
+          "brier_macro": 0.07018261897264162,
+          "brier_numerator": 10.316844988978318,
+          "group_rate_mae_pp_each": [
+            7.207504361145759,
+            1.0497924197485473,
+            4.638439410231697,
+            3.4278457909976083,
+            9.102864818000358,
+            2.8225412161050354,
+            12.05600324799165,
+            5.063431305202503,
+            0.5568771912965971
+          ],
+          "group_rate_valid": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pair_rate_mae_pp": 0.2256064051437109,
+          "rate_valid": true
+        },
+        {
+          "origin": "2022-05-06",
+          "target": "2022-05-06",
+          "horizon": 1,
+          "events": 156.0,
+          "joint_nll": 1.02102398695508,
+          "brier_macro": 0.06367934238594196,
+          "brier_numerator": 9.933977412206945,
+          "group_rate_mae_pp_each": [
+            3.84133368027612,
+            5.40042392552185,
+            3.638216216598591,
+            2.0101549324498307,
+            3.5192915241627607,
+            2.121622573926051,
+            6.707894866614961,
+            4.223610002773988,
+            1.9523574452906982
+          ],
+          "group_rate_valid": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pair_rate_mae_pp": 0.5406540637889594,
+          "rate_valid": true
+        },
+        {
+          "origin": "2022-05-07",
+          "target": "2022-05-07",
+          "horizon": 1,
+          "events": 200.0,
+          "joint_nll": 1.2038238133397972,
+          "brier_macro": 0.0736600683417751,
+          "brier_numerator": 14.73201366835502,
+          "group_rate_mae_pp_each": [
+            13.055437379696102,
+            1.9580569928324012,
+            2.4854266502972533,
+            4.030903303556721,
+            3.920777605544532,
+            2.7169493754984764,
+            16.506778179264305,
+            6.6967941214534275,
+            7.4409203563220645
+          ],
+          "group_rate_valid": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pair_rate_mae_pp": 0.6501262145285632,
+          "rate_valid": true
+        },
+        {
+          "origin": "2022-05-08",
+          "target": "2022-05-08",
+          "horizon": 1,
+          "events": 196.0,
+          "joint_nll": 1.3270266195820661,
+          "brier_macro": 0.07421216272949904,
+          "brier_numerator": 14.545583894981812,
+          "group_rate_mae_pp_each": [
+            6.075695044094355,
+            1.2614793236682451,
+            2.7470951555098373,
+            1.8068415968206157,
+            6.497559983676766,
+            2.2234712287390996,
+            9.769200087369638,
+            6.622748047185432,
+            2.999113265643125
+          ],
+          "group_rate_valid": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pair_rate_mae_pp": 0.3800132024219263,
+          "rate_valid": true
+        }
+      ],
+      "group_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  }
+}

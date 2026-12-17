@@ -1,0 +1,71 @@
+{
+  "job": {
+    "id": "A4__kuairand_random__joint_gaussian__20260915__dimensions-2__quadrature-7",
+    "suite": "A4",
+    "key": "kuairand/random",
+    "model": "joint_gaussian",
+    "seed": 20260915,
+    "dimensions": 2,
+    "quadrature": 7
+  },
+  "selection_sha256": "896fe8216e843562bc376b1f98d56c88c6d03f7e2f20bd4d79b94f40f89a0a5d",
+  "protocol_sha256": "6c82ca926030909dde0c1951837d802e24abe7b9f654d858ff945bf9d68b8684",
+  "horizons": {
+    "1": {
+      "metrics": {
+        "joint_nll": 0.6689403393892466
+      },
+      "daily": [
+        {
+          "origin": "2022-05-02",
+          "target": "2022-05-02",
+          "horizon": 1,
+          "events": 1071.0,
+          "joint_nll": 0.6584943145071022
+        },
+        {
+          "origin": "2022-05-03",
+          "target": "2022-05-03",
+          "horizon": 1,
+          "events": 1411.0,
+          "joint_nll": 0.5926401801274506
+        },
+        {
+          "origin": "2022-05-04",
+          "target": "2022-05-04",
+          "horizon": 1,
+          "events": 1381.0,
+          "joint_nll": 0.6236868277779276
+        },
+        {
+          "origin": "2022-05-05",
+          "target": "2022-05-05",
+          "horizon": 1,
+          "events": 1205.0,
+          "joint_nll": 0.6259936202442861
+        },
+        {
+          "origin": "2022-05-06",
+          "target": "2022-05-06",
+          "horizon": 1,
+          "events": 1389.0,
+          "joint_nll": 0.727291970239708
+        },
+        {
+          "origin": "2022-05-07",
+          "target": "2022-05-07",
+          "horizon": 1,
+          "events": 1214.0,
+          "joint_nll": 0.735958895901611
+        },
+        {
+          "origin": "2022-05-08",
+          "target": "2022-05-08",
+          "horizon": 1,
+          "events": 1430.0,
+          "joint_nll": 0.718368430728253
+        }
+      ]
+    }
+  }
+}

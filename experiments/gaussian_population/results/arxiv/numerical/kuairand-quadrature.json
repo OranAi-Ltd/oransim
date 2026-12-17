@@ -1,0 +1,212 @@
+[
+  {
+    "policy": "standard",
+    "regime": "aggregate",
+    "model": "20260917-joint_gaussian",
+    "high_order_test_nll": 1.1234577909775711,
+    "delta": 2.0007686622802723e-05
+  },
+  {
+    "policy": "standard",
+    "regime": "aggregate",
+    "model": "20260917-fixed_gaussian",
+    "high_order_test_nll": 1.2480918804553436,
+    "delta": 1.4323533803484167e-07
+  },
+  {
+    "policy": "standard",
+    "regime": "aggregate",
+    "model": "20260917-separated",
+    "high_order_test_nll": 1.1285111419989893,
+    "delta": -0.0017462800869856299
+  },
+  {
+    "policy": "standard",
+    "regime": "aggregate",
+    "model": "20260917-no_dynamics",
+    "high_order_test_nll": 1.1220454669743694,
+    "delta": -5.585795222984302e-05
+  },
+  {
+    "policy": "standard",
+    "regime": "aggregate",
+    "model": "20260916-joint_gaussian",
+    "high_order_test_nll": 1.122379962100193,
+    "delta": -0.000250699373977481
+  },
+  {
+    "policy": "standard",
+    "regime": "aggregate",
+    "model": "20260916-fixed_gaussian",
+    "high_order_test_nll": 1.2571162851269269,
+    "delta": 2.3946842286903802e-08
+  },
+  {
+    "policy": "standard",
+    "regime": "aggregate",
+    "model": "20260916-separated",
+    "high_order_test_nll": 1.142996519096525,
+    "delta": -0.00010810426715535115
+  },
+  {
+    "policy": "standard",
+    "regime": "aggregate",
+    "model": "20260916-no_dynamics",
+    "high_order_test_nll": 1.1213674688454123,
+    "delta": -0.00010465571912043892
+  },
+  {
+    "policy": "standard",
+    "regime": "aggregate",
+    "model": "20260915-joint_gaussian",
+    "high_order_test_nll": 1.1237213251616185,
+    "delta": 0.0002222131112343817
+  },
+  {
+    "policy": "standard",
+    "regime": "aggregate",
+    "model": "20260915-fixed_gaussian",
+    "high_order_test_nll": 1.2731356296159284,
+    "delta": -8.261222470551388e-07
+  },
+  {
+    "policy": "standard",
+    "regime": "aggregate",
+    "model": "20260915-separated",
+    "high_order_test_nll": 1.163526309176654,
+    "delta": -0.0004157775854571888
+  },
+  {
+    "policy": "standard",
+    "regime": "aggregate",
+    "model": "20260915-no_dynamics",
+    "high_order_test_nll": 1.1241002946839285,
+    "delta": -0.0001052904713321201
+  },
+  {
+    "policy": "standard",
+    "regime": "event",
+    "model": "20260916-joint_gaussian",
+    "high_order_test_nll": 1.1253314398326821,
+    "delta": -8.874834041394664e-05
+  },
+  {
+    "policy": "standard",
+    "regime": "event",
+    "model": "20260915-joint_gaussian",
+    "high_order_test_nll": 1.1441799742900804,
+    "delta": 0.0003572112465177746
+  },
+  {
+    "policy": "standard",
+    "regime": "event",
+    "model": "20260917-joint_gaussian",
+    "high_order_test_nll": 1.103238686933396,
+    "delta": -0.00017012975358499105
+  },
+  {
+    "policy": "random",
+    "regime": "aggregate",
+    "model": "20260915-joint_gaussian",
+    "high_order_test_nll": 0.8069003378967652,
+    "delta": -6.2513882959081e-11
+  },
+  {
+    "policy": "random",
+    "regime": "aggregate",
+    "model": "20260915-fixed_gaussian",
+    "high_order_test_nll": 0.8076057430385212,
+    "delta": -7.785250222269724e-11
+  },
+  {
+    "policy": "random",
+    "regime": "aggregate",
+    "model": "20260915-separated",
+    "high_order_test_nll": 0.8068002308156998,
+    "delta": -6.407252506335226e-11
+  },
+  {
+    "policy": "random",
+    "regime": "aggregate",
+    "model": "20260915-no_dynamics",
+    "high_order_test_nll": 0.6644381797572494,
+    "delta": 5.861444201360477e-05
+  },
+  {
+    "policy": "random",
+    "regime": "aggregate",
+    "model": "20260916-joint_gaussian",
+    "high_order_test_nll": 0.7991057764693201,
+    "delta": -5.475309095004377e-11
+  },
+  {
+    "policy": "random",
+    "regime": "aggregate",
+    "model": "20260916-fixed_gaussian",
+    "high_order_test_nll": 0.7996679676570728,
+    "delta": -6.616307501872143e-11
+  },
+  {
+    "policy": "random",
+    "regime": "aggregate",
+    "model": "20260916-separated",
+    "high_order_test_nll": 0.7981974116881096,
+    "delta": -6.143174857697886e-11
+  },
+  {
+    "policy": "random",
+    "regime": "aggregate",
+    "model": "20260916-no_dynamics",
+    "high_order_test_nll": 0.6625101515327617,
+    "delta": 0.00011111296811094906
+  },
+  {
+    "policy": "random",
+    "regime": "aggregate",
+    "model": "20260917-joint_gaussian",
+    "high_order_test_nll": 0.6712446158565036,
+    "delta": 2.7695843881847537e-05
+  },
+  {
+    "policy": "random",
+    "regime": "aggregate",
+    "model": "20260917-fixed_gaussian",
+    "high_order_test_nll": 0.7861377202257985,
+    "delta": 5.900291366600641e-11
+  },
+  {
+    "policy": "random",
+    "regime": "aggregate",
+    "model": "20260917-separated",
+    "high_order_test_nll": 0.6680331748993671,
+    "delta": 1.915634163229818e-05
+  },
+  {
+    "policy": "random",
+    "regime": "aggregate",
+    "model": "20260917-no_dynamics",
+    "high_order_test_nll": 0.6591286943645877,
+    "delta": 8.802459936951834e-05
+  },
+  {
+    "policy": "random",
+    "regime": "event",
+    "model": "20260916-joint_gaussian",
+    "high_order_test_nll": 0.6612780452940055,
+    "delta": 1.2179781473387052e-06
+  },
+  {
+    "policy": "random",
+    "regime": "event",
+    "model": "20260915-joint_gaussian",
+    "high_order_test_nll": 0.6733560784139373,
+    "delta": 9.234553455250705e-09
+  },
+  {
+    "policy": "random",
+    "regime": "event",
+    "model": "20260917-joint_gaussian",
+    "high_order_test_nll": 0.6586008992367649,
+    "delta": 6.5947443367297964e-06
+  }
+]

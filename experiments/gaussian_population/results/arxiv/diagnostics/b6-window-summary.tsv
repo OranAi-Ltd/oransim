@@ -1,0 +1,5 @@
+family	key	seeds	within_abs_share_mean	tv_full_mean
+gaussian	kuairand/standard	10	0.37219194177751846	0.3851183100827343
+gaussian	kuairand/random	10	0.26039765665483516	0.04225548072817566
+gaussian	retail/2010	10	0.28209145751624043	
+gaussian	retail/2011	10	0.31251756772870143	

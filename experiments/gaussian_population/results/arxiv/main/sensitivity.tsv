@@ -1,0 +1,39 @@
+experiment	key	model	components	quadrature	order	horizon	metric	mean	sd	n
+C6	kuairand/random	joint_gaussian	2	7	[2, 4, 0, 5, 1, 3, 6]	1	joint_nll	0.6595111429191948	0.0027784891088175946	3
+C6	kuairand/random	joint_gaussian	2	7	[2, 6, 0, 1, 4, 5, 3]	1	joint_nll	0.66280296696118	0.004372942954095714	3
+C6	kuairand/random	joint_gaussian	2	7	[3, 4, 0, 5, 1, 2, 6]	1	joint_nll	0.6597380682048349	0.0025225543198896055	3
+C6	kuairand/random	joint_gaussian	2	7	[3, 4, 6, 5, 2, 1, 0]	1	joint_nll	0.6652985403995927	0.01858304864026904	3
+C6	kuairand/random	joint_gaussian	2	7	[4, 3, 6, 2, 5, 1, 0]	1	joint_nll	0.658467979513578	0.0060055149671763295	3
+C6	kuairand/standard	joint_gaussian	2	7	[2, 4, 0, 5, 1, 3, 6]	1	joint_nll	1.1307188673683222	0.01604900485683415	3
+C6	kuairand/standard	joint_gaussian	2	7	[2, 6, 0, 1, 4, 5, 3]	1	joint_nll	1.152031477343438	0.017054157567223952	3
+C6	kuairand/standard	joint_gaussian	2	7	[3, 4, 0, 5, 1, 2, 6]	1	joint_nll	1.1275449575984842	0.010034165117776392	3
+C6	kuairand/standard	joint_gaussian	2	7	[3, 4, 6, 5, 2, 1, 0]	1	joint_nll	1.1388079126198027	0.028840886549064117	3
+C6	kuairand/standard	joint_gaussian	2	7	[4, 3, 6, 2, 5, 1, 0]	1	joint_nll	1.1329688070876385	0.02306538269742603	3
+C6	retail/2010	joint_gaussian	2	7	[0, 1, 2]	1	joint_nll	1.7357127503720413	0.0011916384767799802	3
+C6	retail/2010	joint_gaussian	2	7	[0, 2, 1]	1	joint_nll	1.7375806618487928	0.0015046437234350646	3
+C6	retail/2010	joint_gaussian	2	7	[1, 0, 2]	1	joint_nll	1.73828057058716	0.0004278956776213127	3
+C6	retail/2010	joint_gaussian	2	7	[1, 2, 0]	1	joint_nll	1.7400718897779115	0.0014333653270547767	3
+C6	retail/2010	joint_gaussian	2	7	[2, 0, 1]	1	joint_nll	1.7459015666548314	0.003438704978224315	3
+C6	retail/2010	joint_gaussian	2	7	[2, 1, 0]	1	joint_nll	1.7438490440023464	0.0012274860595786975	3
+C6	retail/2011	joint_gaussian	2	7	[0, 1, 2]	1	joint_nll	1.7554827696292972	0.000783586644946457	3
+C6	retail/2011	joint_gaussian	2	7	[0, 2, 1]	1	joint_nll	1.7555923260362356	0.0006255994390494164	3
+C6	retail/2011	joint_gaussian	2	7	[1, 0, 2]	1	joint_nll	1.761917006790542	0.00025326405525252945	3
+C6	retail/2011	joint_gaussian	2	7	[1, 2, 0]	1	joint_nll	1.762452895925934	0.00025868793953268035	3
+C6	retail/2011	joint_gaussian	2	7	[2, 0, 1]	1	joint_nll	1.7732699469586226	0.002286797914746438	3
+C6	retail/2011	joint_gaussian	2	7	[2, 1, 0]	1	joint_nll	1.775720272778021	0.0023220441171475535	3
+C7	kuairand/standard	joint_gaussian	1	11		1	joint_nll	1.2312628044511449	0.022547216426006652	3
+C7	kuairand/standard	joint_gaussian	1	5		1	joint_nll	1.3230055420979832	0.10440507816254849	3
+C7	kuairand/standard	joint_gaussian	1	7		1	joint_nll	1.2564933571102046	0.021972373592966336	3
+C7	kuairand/standard	joint_gaussian	2	11		1	joint_nll	1.1233725927640519	0.0005681047272347926	3
+C7	kuairand/standard	joint_gaussian	2	5		1	joint_nll	1.1235828714752454	0.0007816806540510638	3
+C7	kuairand/standard	joint_gaussian	2	7		1	joint_nll	1.1231891856051677	0.000484667110358272	3
+C7	kuairand/standard	joint_gaussian	3	11		1	joint_nll	1.125298773807853	0.00578605958920889	3
+C7	kuairand/standard	joint_gaussian	3	5		1	joint_nll	1.1256332629302115	0.006457978584204798	3
+C7	kuairand/standard	joint_gaussian	3	7		1	joint_nll	1.1250677520498593	0.005184117359964048	3
+C7	kuairand/standard	joint_gaussian	4	11		1	joint_nll	1.1241033205792554	0.006413525494987961	3
+C7	kuairand/standard	joint_gaussian	4	5		1	joint_nll	1.1246707819130564	0.006853730733364565	3
+C7	kuairand/standard	joint_gaussian	4	7		1	joint_nll	1.1236473115684962	0.005617873771987726	3
+C6_reference	kuairand/random	joint_gaussian				1	joint_nll	0.6729940559501925	0.0045132399733256575	3
+C6_reference	kuairand/standard	joint_gaussian				1	joint_nll	1.1231891856051677	0.000484667110358272	3
+C6_reference	retail/2010	joint_gaussian				1	joint_nll	1.7357127503720413	0.0011916384767799802	3
+C6_reference	retail/2011	joint_gaussian				1	joint_nll	1.7554827696292972	0.000783586644946457	3

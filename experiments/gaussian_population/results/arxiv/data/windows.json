@@ -1,0 +1,102 @@
+{
+  "kuairand": {
+    "standard": {
+      "policy": "standard",
+      "warmup_end": "2022-04-12",
+      "train_end": "2022-04-21",
+      "validation_end": "2022-04-28",
+      "test_end": "2022-05-08",
+      "days": {
+        "train": 9,
+        "validation": 7,
+        "test": 10
+      },
+      "events": {
+        "train": 4655,
+        "validation": 1251,
+        "test": 1881
+      },
+      "population_total": 354
+    },
+    "random": {
+      "policy": "random",
+      "warmup_end": "2022-04-24",
+      "train_end": "2022-04-28",
+      "validation_end": "2022-05-01",
+      "test_end": "2022-05-08",
+      "days": {
+        "train": 4,
+        "validation": 3,
+        "test": 7
+      },
+      "events": {
+        "train": 2256,
+        "validation": 2033,
+        "test": 9101
+      },
+      "population_total": 381
+    }
+  },
+  "retail": {
+    "2010": {
+      "warmup_start": "2009-12-01",
+      "warmup_end": "2009-12-31",
+      "train_end": "2010-02-28",
+      "validation_end": "2010-03-14",
+      "test_end": "2010-03-31",
+      "window": "2010",
+      "warmup_invoices": 1665,
+      "population_anchors": [
+        671.0,
+        140.0,
+        140.0,
+        1.0
+      ],
+      "mark_thresholds": {
+        "value": 294.52000000000004,
+        "quantity": 135.0,
+        "skus": 14.0
+      },
+      "days": {
+        "train": 59,
+        "validation": 14,
+        "test": 17
+      },
+      "invoices": {
+        "train": 2237,
+        "validation": 682,
+        "test": 960
+      }
+    },
+    "2011": {
+      "warmup_start": "2010-12-01",
+      "warmup_end": "2010-12-31",
+      "train_end": "2011-02-28",
+      "validation_end": "2011-03-14",
+      "test_end": "2011-03-31",
+      "window": "2011",
+      "warmup_invoices": 1549,
+      "population_anchors": [
+        622.0,
+        131.0,
+        131.0,
+        1.0
+      ],
+      "mark_thresholds": {
+        "value": 254.39999999999998,
+        "quantity": 110.0,
+        "skus": 13.0
+      },
+      "days": {
+        "train": 59,
+        "validation": 14,
+        "test": 17
+      },
+      "invoices": {
+        "train": 2159,
+        "validation": 565,
+        "test": 869
+      }
+    }
+  }
+}

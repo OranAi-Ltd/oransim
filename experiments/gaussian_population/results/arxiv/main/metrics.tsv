@@ -1,0 +1,301 @@
+experiment	key	model	components	quadrature	order	horizon	metric	mean	sd	n	deterministic
+C2C4	kuairand/random	deepar_joint	2	7		1	joint_nll	0.7894624886135749	0.01712056418604754	10	
+C2C4	kuairand/random	deepar_joint	2	7		1	brier_macro	0.03319268278963977	0.0005803302389695813	10	
+C2C4	kuairand/random	deepar_joint	2	7		1	group_rate_mae_pp	1.7395600965850058	0.2605497040244827	10	
+C2C4	kuairand/random	deepar_joint	2	7		1	action_mae	29.584548990631504	4.3353439882629505	10	
+C2C4	kuairand/random	deepar_joint	2	7		1	arrival_mae	681.5939656363369	80.16832998829035	10	
+C2C4	kuairand/random	deepar_joint	2	7		3	joint_nll	0.8116144285098349	0.016754068824908423	10	
+C2C4	kuairand/random	deepar_joint	2	7		3	action_mae	34.04526265215843	3.822980095160941	10	
+C2C4	kuairand/random	deepar_joint	2	7		3	arrival_mae	731.3801914936614	80.46651793732529	10	
+C2C4	kuairand/random	deepar_nb	2	7		1	arrival_mae	741.3070963246714	39.35623512465479	10	
+C2C4	kuairand/random	direct	2	7		1	joint_nll	0.7458881176842102	0.013542477422696892	10	
+C2C4	kuairand/random	direct	2	7		1	action_mae	21.307926361471882	2.079047746128814	10	
+C2C4	kuairand/random	direct	2	7		1	arrival_mae	226.89252964983112	8.791729665947235	10	
+C2C4	kuairand/random	fixed_gaussian	2	7		1	joint_nll	0.6984115602824464	0.004772076665262525	10	
+C2C4	kuairand/random	fixed_gaussian	2	7		1	action_mae	19.176230616040815	0.8673902771926043	10	
+C2C4	kuairand/random	fixed_gaussian	2	7		1	arrival_mae	217.27784634082528	11.973426404569963	10	
+C2C4	kuairand/random	gru	2	7		1	joint_nll	0.8032096729529614	0.006522742973626321	10	
+C2C4	kuairand/random	gru	2	7		1	brier_macro	0.03284503436661025	0.0002885022266983109	10	
+C2C4	kuairand/random	gru	2	7		1	group_rate_mae_pp	1.5608565521732456	0.15020648283361476	10	
+C2C4	kuairand/random	gru	2	7		1	action_mae	32.90778338683696	4.1129945647377015	10	
+C2C4	kuairand/random	gru	2	7		1	arrival_mae	755.6578896840671	18.567051178612157	10	
+C2C4	kuairand/random	gru	2	7		3	joint_nll	0.8160897456878514	0.004459888003029302	10	
+C2C4	kuairand/random	gru	2	7		3	action_mae	35.5368304748025	3.1479339217269366	10	
+C2C4	kuairand/random	gru	2	7		3	arrival_mae	795.3181947335522	18.07666687846074	10	
+C2C4	kuairand/random	joint_discrete	2	7		1	joint_nll	0.676492501355273	0.002915238839368724	10	
+C2C4	kuairand/random	joint_discrete	2	7		1	action_mae	14.41119252460627	1.262510315889594	10	
+C2C4	kuairand/random	joint_discrete	2	7		1	arrival_mae	234.83969549501484	15.43521059259914	10	
+C2C4	kuairand/random	joint_gaussian	2	7		1	joint_nll	0.6737519168818199	0.009606680529856007	10	
+C2C4	kuairand/random	joint_gaussian	2	7		1	brier_macro	0.03272640585141495	0.00020690904329845585	10	
+C2C4	kuairand/random	joint_gaussian	2	7		1	group_rate_mae_pp	1.5678511173687641	0.1125102470907101	10	
+C2C4	kuairand/random	joint_gaussian	2	7		1	action_mae	17.023024171679808	2.618227802028309	10	
+C2C4	kuairand/random	joint_gaussian	2	7		1	arrival_mae	204.94771359861915	8.18611648442377	10	
+C2C4	kuairand/random	joint_gaussian	2	7		3	joint_nll	0.6861332857541667	0.007892415656587248	10	
+C2C4	kuairand/random	joint_gaussian	2	7		3	action_mae	23.833797831506555	2.431996368504073	10	
+C2C4	kuairand/random	joint_gaussian	2	7		3	arrival_mae	309.3041167703668	2.5012121296360688	10	
+C2C4	kuairand/random	no_dynamics	2	7		1	joint_nll	0.6607909579435935	0.0027620570643036536	10	
+C2C4	kuairand/random	no_dynamics	2	7		1	action_mae	33.81315815181719	0.3757613966489243	10	
+C2C4	kuairand/random	no_dynamics	2	7		1	arrival_mae	781.6551236090229	3.2349020732452383	10	
+C2C4	kuairand/random	no_dynamics	2	7		3	joint_nll	0.6776279285266451	0.0026579340355486264	10	
+C2C4	kuairand/random	no_dynamics	2	7		3	action_mae	38.08910183117517	0.3288650653455218	10	
+C2C4	kuairand/random	no_dynamics	2	7		3	arrival_mae	835.1757762178125	3.709308697480215	10	
+C2C4	kuairand/random	projected_gru	2	7		1	joint_nll	0.8005466584213107	0.008764730330131396	10	
+C2C4	kuairand/random	projected_gru	2	7		1	brier_macro	0.03271812937640174	0.0002745866379362815	10	
+C2C4	kuairand/random	projected_gru	2	7		1	group_rate_mae_pp	1.5031603358254642	0.16007560801056508	10	
+C2C4	kuairand/random	projected_gru	2	7		1	action_mae	33.53405059542458	3.0448295743225966	10	
+C2C4	kuairand/random	projected_gru	2	7		1	arrival_mae	758.5721730416847	16.73462539013882	10	
+C2C4	kuairand/random	projected_gru	2	7		3	joint_nll	0.8147295615099555	0.005026768208777336	10	
+C2C4	kuairand/random	projected_gru	2	7		3	action_mae	36.10216916237671	2.431661758822267	10	
+C2C4	kuairand/random	projected_gru	2	7		3	arrival_mae	797.9306719554825	18.216332208077723	10	
+C2C4	kuairand/random	separated	2	7		1	joint_nll	0.6716284848660694	0.009022169812072937	10	
+C2C4	kuairand/random	separated	2	7		1	action_mae	17.31890044062335	2.278537371623021	10	
+C2C4	kuairand/random	separated	2	7		1	arrival_mae	193.31904979633973	2.50208983876939	10	
+C2C4	kuairand/standard	deepar_joint	2	7		1	joint_nll	1.3449747822424243	0.02733600575470028	10	
+C2C4	kuairand/standard	deepar_joint	2	7		1	brier_macro	0.07175173082455281	0.001292632957674697	10	
+C2C4	kuairand/standard	deepar_joint	2	7		1	group_rate_mae_pp	5.119882498513229	0.32638097443672254	10	
+C2C4	kuairand/standard	deepar_joint	2	7		1	action_mae	9.186127883292903	1.808994577216529	10	
+C2C4	kuairand/standard	deepar_joint	2	7		1	arrival_mae	57.56203037065292	25.03398038731807	10	
+C2C4	kuairand/standard	deepar_joint	2	7		3	joint_nll	1.3661630321641	0.0306236239950905	10	
+C2C4	kuairand/standard	deepar_joint	2	7		3	action_mae	9.290125981322214	1.742778122837362	10	
+C2C4	kuairand/standard	deepar_joint	2	7		3	arrival_mae	59.09919660811671	24.238668362438766	10	
+C2C4	kuairand/standard	deepar_nb	2	7		1	arrival_mae	64.27235860429265	18.982422497802425	10	
+C2C4	kuairand/standard	direct	2	7		1	joint_nll	1.2470617376554274	0.0046878195497446935	10	
+C2C4	kuairand/standard	direct	2	7		1	brier_macro	0.07347729287939096	0.0002719250937869524	10	
+C2C4	kuairand/standard	direct	2	7		1	group_rate_mae_pp	5.762747462711537	0.07868807896848788	10	
+C2C4	kuairand/standard	direct	2	7		1	pair_rate_mae_pp	0.979622107171822	0.023476439303428544	10	
+C2C4	kuairand/standard	direct	2	7		1	action_mae	9.249229787725806	0.27489976349357753	10	
+C2C4	kuairand/standard	direct	2	7		1	arrival_mae	44.03522340019229	0.15772061581887675	10	
+C2C4	kuairand/standard	fixed_gaussian	2	7		1	joint_nll	1.2591114458365678	0.017104817473269814	10	
+C2C4	kuairand/standard	fixed_gaussian	2	7		1	brier_macro	0.07609387176249904	0.001063125767264756	10	
+C2C4	kuairand/standard	fixed_gaussian	2	7		1	group_rate_mae_pp	6.301589675539472	0.22314785637294934	10	
+C2C4	kuairand/standard	fixed_gaussian	2	7		1	pair_rate_mae_pp	0.8385487651756861	0.11378054087581774	10	
+C2C4	kuairand/standard	fixed_gaussian	2	7		1	action_mae	8.011497987990225	0.6914768999725504	10	
+C2C4	kuairand/standard	fixed_gaussian	2	7		1	arrival_mae	39.33698452623981	2.0640738330757133	10	
+C2C4	kuairand/standard	gru	2	7		1	joint_nll	1.2216238188297686	0.01995862569202455	10	
+C2C4	kuairand/standard	gru	2	7		1	brier_macro	0.07209713175722401	0.0013792376756805638	10	
+C2C4	kuairand/standard	gru	2	7		1	group_rate_mae_pp	5.389788191633622	0.33789863910051193	10	
+C2C4	kuairand/standard	gru	2	7		1	action_mae	22.31886939090393	5.825621502017144	10	
+C2C4	kuairand/standard	gru	2	7		1	arrival_mae	131.17878019913184	39.73904757582154	10	
+C2C4	kuairand/standard	gru	2	7		3	joint_nll	1.2246402893393733	0.022230638873599412	10	
+C2C4	kuairand/standard	gru	2	7		3	action_mae	22.291938778388023	4.900773367806149	10	
+C2C4	kuairand/standard	gru	2	7		3	arrival_mae	129.3521061058908	26.136649579573387	10	
+C2C4	kuairand/standard	joint_discrete	2	7		1	joint_nll	1.1421737517148665	0.0394154019286262	10	
+C2C4	kuairand/standard	joint_discrete	2	7		1	brier_macro	0.06887017518455457	0.0013756016450618782	10	
+C2C4	kuairand/standard	joint_discrete	2	7		1	group_rate_mae_pp	4.2943488429463565	0.242591673970887	10	
+C2C4	kuairand/standard	joint_discrete	2	7		1	pair_rate_mae_pp	0.4207822413038499	0.07333582626742657	10	
+C2C4	kuairand/standard	joint_discrete	2	7		1	action_mae	6.526106373100892	0.3177998731782471	10	
+C2C4	kuairand/standard	joint_discrete	2	7		1	arrival_mae	37.912507878297475	2.013334507745872	10	
+C2C4	kuairand/standard	joint_gaussian	2	7		1	joint_nll	1.1309158930073568	0.016972167698269237	10	
+C2C4	kuairand/standard	joint_gaussian	2	7		1	brier_macro	0.0687972588914045	0.0007310274158448804	10	
+C2C4	kuairand/standard	joint_gaussian	2	7		1	group_rate_mae_pp	4.342861206749917	0.2084721814099415	10	
+C2C4	kuairand/standard	joint_gaussian	2	7		1	pair_rate_mae_pp	0.43585608386805264	0.06244155376990303	10	
+C2C4	kuairand/standard	joint_gaussian	2	7		1	action_mae	6.240747786539543	0.4798895865959166	10	
+C2C4	kuairand/standard	joint_gaussian	2	7		1	arrival_mae	36.76635825492209	2.829234508793166	10	
+C2C4	kuairand/standard	joint_gaussian	2	7		3	joint_nll	1.1378623131156405	0.019304654085447265	10	
+C2C4	kuairand/standard	joint_gaussian	2	7		3	action_mae	7.472873982413634	0.604984390447476	10	
+C2C4	kuairand/standard	joint_gaussian	2	7		3	arrival_mae	49.54276084919968	3.893780978812471	10	
+C2C4	kuairand/standard	no_dynamics	2	7		1	joint_nll	1.121085209387647	0.005418173091145518	10	
+C2C4	kuairand/standard	no_dynamics	2	7		1	action_mae	6.996203561672742	0.2982796499508262	10	
+C2C4	kuairand/standard	no_dynamics	2	7		1	arrival_mae	36.35174713581866	1.9767495392110108	10	
+C2C4	kuairand/standard	no_dynamics	2	7		3	joint_nll	1.129714118183637	0.003405512653094174	10	
+C2C4	kuairand/standard	no_dynamics	2	7		3	action_mae	6.602466518935621	0.5507969003418683	10	
+C2C4	kuairand/standard	no_dynamics	2	7		3	arrival_mae	34.91584149061883	1.4997097085518256	10	
+C2C4	kuairand/standard	projected_gru	2	7		1	joint_nll	1.224849048803338	0.011818423512785982	10	
+C2C4	kuairand/standard	projected_gru	2	7		1	brier_macro	0.07220730485499022	0.0010458709498364972	10	
+C2C4	kuairand/standard	projected_gru	2	7		1	group_rate_mae_pp	5.4410479932098	0.239679965271453	10	
+C2C4	kuairand/standard	projected_gru	2	7		1	action_mae	22.902436106307483	5.296102025714886	10	
+C2C4	kuairand/standard	projected_gru	2	7		1	arrival_mae	134.0172988923204	48.14614712623459	10	
+C2C4	kuairand/standard	projected_gru	2	7		3	joint_nll	1.2186037327275485	0.010988047736914157	10	
+C2C4	kuairand/standard	projected_gru	2	7		3	action_mae	22.187360862511436	3.6313141540367493	10	
+C2C4	kuairand/standard	projected_gru	2	7		3	arrival_mae	129.10694219005666	25.887433743165655	10	
+C2C4	kuairand/standard	separated	2	7		1	joint_nll	1.14259423036374	0.016156122020671265	10	
+C2C4	kuairand/standard	separated	2	7		1	brier_macro	0.0695339930561982	0.0010255667986928836	10	
+C2C4	kuairand/standard	separated	2	7		1	group_rate_mae_pp	4.470223653172359	0.30989950799171884	10	
+C2C4	kuairand/standard	separated	2	7		1	pair_rate_mae_pp	0.5380828715853438	0.10300103236926601	10	
+C2C4	kuairand/standard	separated	2	7		1	action_mae	6.050833112738743	0.3579976199862879	10	
+C2C4	kuairand/standard	separated	2	7		1	arrival_mae	35.60562850097524	0.5898404371821898	10	
+C2C4	retail/2010	deepar_joint	2	7		1	joint_nll	1.879597594566841	0.018980814965842415	10	
+C2C4	retail/2010	deepar_joint	2	7		1	brier_macro	0.2555852398839117	0.004896719847236525	10	
+C2C4	retail/2010	deepar_joint	2	7		1	group_rate_mae_pp	14.814886733795936	1.5928172048848879	10	
+C2C4	retail/2010	deepar_joint	2	7		1	action_mae	6.59227100998684	1.1707013752658346	10	
+C2C4	retail/2010	deepar_joint	2	7		1	arrival_mae	13.795703525015536	1.8451145383422594	10	
+C2C4	retail/2010	deepar_joint	2	7		3	joint_nll	1.8754231413636997	0.01537775129800558	10	
+C2C4	retail/2010	deepar_joint	2	7		3	action_mae	6.480950864979988	0.8990638877100939	10	
+C2C4	retail/2010	deepar_joint	2	7		3	arrival_mae	14.382218352082589	1.660900646185814	10	
+C2C4	retail/2010	deepar_nb	2	7		1	arrival_mae	12.487532441106882	0.916432130135446	10	
+C2C4	retail/2010	direct	2	7		1	joint_nll	1.7416252194554527	0.0012428964866540576	10	
+C2C4	retail/2010	direct	2	7		1	action_mae	4.405273335950666	0.16998750918466526	10	
+C2C4	retail/2010	direct	2	7		1	arrival_mae	8.955755669568818	0.4780367257019467	10	
+C2C4	retail/2010	fixed_gaussian	2	7		1	joint_nll	1.7405837473208412	0.004921637623588787	10	
+C2C4	retail/2010	fixed_gaussian	2	7		1	action_mae	4.338429347621117	0.16611352497628257	10	
+C2C4	retail/2010	fixed_gaussian	2	7		1	arrival_mae	8.137528142758473	0.11959150152540485	10	
+C2C4	retail/2010	gru	2	7		1	joint_nll	1.7513161132334694	0.00815071060093709	10	
+C2C4	retail/2010	gru	2	7		1	brier_macro	0.24936032227986643	0.0010719588467401728	10	
+C2C4	retail/2010	gru	2	7		1	group_rate_mae_pp	12.74417249098033	0.2861677028043552	10	
+C2C4	retail/2010	gru	2	7		1	action_mae	5.331037422007436	0.40977221088912064	10	
+C2C4	retail/2010	gru	2	7		1	arrival_mae	11.126205103968813	1.4394560675636587	10	
+C2C4	retail/2010	gru	2	7		3	joint_nll	1.7533670911326538	0.007258602223561273	10	
+C2C4	retail/2010	gru	2	7		3	action_mae	5.9212214215832155	0.5014985308268807	10	
+C2C4	retail/2010	gru	2	7		3	arrival_mae	12.495527579837246	1.9192939972271952	10	
+C2C4	retail/2010	joint_discrete	2	7		1	joint_nll	1.7356441401194644	0.002013608661780601	10	
+C2C4	retail/2010	joint_discrete	2	7		1	action_mae	4.756318849534781	0.05417306971693379	10	
+C2C4	retail/2010	joint_discrete	2	7		1	arrival_mae	9.753586282569911	0.2829986543737517	10	
+C2C4	retail/2010	joint_gaussian	2	7		1	joint_nll	1.735501602868554	0.001272107690366947	10	
+C2C4	retail/2010	joint_gaussian	2	7		1	brier_macro	0.2481055384032364	0.0001361220591585726	10	
+C2C4	retail/2010	joint_gaussian	2	7		1	group_rate_mae_pp	12.812021028055195	0.06856326400693495	10	
+C2C4	retail/2010	joint_gaussian	2	7		1	action_mae	4.711997047734718	0.021146011371420474	10	
+C2C4	retail/2010	joint_gaussian	2	7		1	arrival_mae	9.49224014578079	0.12127737162369431	10	
+C2C4	retail/2010	joint_gaussian	2	7		3	joint_nll	1.7352646590224459	0.0013496798522360685	10	
+C2C4	retail/2010	joint_gaussian	2	7		3	action_mae	7.921373738933111	0.21456990015136093	10	
+C2C4	retail/2010	joint_gaussian	2	7		3	arrival_mae	14.908911405413857	0.3118796685143118	10	
+C2C4	retail/2010	no_dynamics	2	7		1	joint_nll	1.732709619531032	0.002247225468908451	10	
+C2C4	retail/2010	no_dynamics	2	7		1	action_mae	5.388425003059209	0.15729750772905118	10	
+C2C4	retail/2010	no_dynamics	2	7		1	arrival_mae	12.879367639224128	0.3922742018872339	10	
+C2C4	retail/2010	no_dynamics	2	7		3	joint_nll	1.7338064134103361	0.002289559994224191	10	
+C2C4	retail/2010	no_dynamics	2	7		3	action_mae	5.840734000218656	0.14669861381008567	10	
+C2C4	retail/2010	no_dynamics	2	7		3	arrival_mae	14.480009931888404	0.3798315001944859	10	
+C2C4	retail/2010	projected_gru	2	7		1	joint_nll	1.7527422360777263	0.010353617371313836	10	
+C2C4	retail/2010	projected_gru	2	7		1	brier_macro	0.24978328069242378	0.0014734385624557771	10	
+C2C4	retail/2010	projected_gru	2	7		1	group_rate_mae_pp	12.873214163360808	0.3297495171143122	10	
+C2C4	retail/2010	projected_gru	2	7		1	action_mae	5.437546493541161	0.5087168007139821	10	
+C2C4	retail/2010	projected_gru	2	7		1	arrival_mae	11.542354747473492	1.0958703695672372	10	
+C2C4	retail/2010	projected_gru	2	7		3	joint_nll	1.7536504578116656	0.008083488100971752	10	
+C2C4	retail/2010	projected_gru	2	7		3	action_mae	5.916347878231718	0.5544430811095542	10	
+C2C4	retail/2010	projected_gru	2	7		3	arrival_mae	12.544937273834522	1.4839417247177364	10	
+C2C4	retail/2011	deepar_joint	2	7		1	joint_nll	1.8500261444378563	0.02913954638937611	10	
+C2C4	retail/2011	deepar_joint	2	7		1	brier_macro	0.24860651423582328	0.0037823924018101428	10	
+C2C4	retail/2011	deepar_joint	2	7		1	group_rate_mae_pp	17.36593015854468	1.1816033994629511	10	
+C2C4	retail/2011	deepar_joint	2	7		1	action_mae	6.50035864684912	0.8691455516326159	10	
+C2C4	retail/2011	deepar_joint	2	7		1	arrival_mae	9.589211407807799	1.0213569375985285	10	
+C2C4	retail/2011	deepar_joint	2	7		3	joint_nll	1.8538479476953118	0.02546781350597675	10	
+C2C4	retail/2011	deepar_joint	2	7		3	action_mae	6.935210117367747	1.2642610793350755	10	
+C2C4	retail/2011	deepar_joint	2	7		3	arrival_mae	11.211246290510093	1.8271061748625619	10	
+C2C4	retail/2011	deepar_nb	2	7		1	arrival_mae	8.86785496917672	1.2804884186597205	10	
+C2C4	retail/2011	direct	2	7		1	joint_nll	1.7634506291346992	0.0027634173224811574	10	
+C2C4	retail/2011	direct	2	7		1	action_mae	5.381352761156629	0.4135956904054324	10	
+C2C4	retail/2011	direct	2	7		1	arrival_mae	8.396319142284087	0.6971907414142897	10	
+C2C4	retail/2011	fixed_gaussian	2	7		1	joint_nll	1.7595506887287684	0.002570087827675825	10	
+C2C4	retail/2011	fixed_gaussian	2	7		1	action_mae	5.4414565552614	0.6523557115497656	10	
+C2C4	retail/2011	fixed_gaussian	2	7		1	arrival_mae	7.955734921947136	0.5916059017468174	10	
+C2C4	retail/2011	gru	2	7		1	joint_nll	1.7657842767920773	0.007549894689559944	10	
+C2C4	retail/2011	gru	2	7		1	brier_macro	0.24207111943929577	0.0013792499219906613	10	
+C2C4	retail/2011	gru	2	7		1	group_rate_mae_pp	15.678166757747272	0.48044726745260746	10	
+C2C4	retail/2011	gru	2	7		1	action_mae	5.623499690863456	0.56333088211932	10	
+C2C4	retail/2011	gru	2	7		1	arrival_mae	7.989351433247441	0.649527894143767	10	
+C2C4	retail/2011	gru	2	7		3	joint_nll	1.7778374305541351	0.008020909998708196	10	
+C2C4	retail/2011	gru	2	7		3	action_mae	6.274110389791792	0.8164223630892539	10	
+C2C4	retail/2011	gru	2	7		3	arrival_mae	10.521264346038553	1.0833933867190684	10	
+C2C4	retail/2011	joint_discrete	2	7		1	joint_nll	1.7536326696775517	0.00217686670434992	10	
+C2C4	retail/2011	joint_discrete	2	7		1	action_mae	5.435920284819511	0.052493681410142705	10	
+C2C4	retail/2011	joint_discrete	2	7		1	arrival_mae	9.574381319165422	0.08083902149042456	10	
+C2C4	retail/2011	joint_gaussian	2	7		1	joint_nll	1.755162400622797	0.000630477216834609	10	
+C2C4	retail/2011	joint_gaussian	2	7		1	brier_macro	0.23951217448225592	0.0001362601606065775	10	
+C2C4	retail/2011	joint_gaussian	2	7		1	group_rate_mae_pp	14.803071563852882	0.03315540637065968	10	
+C2C4	retail/2011	joint_gaussian	2	7		1	action_mae	5.425247004774908	0.05283092639542532	10	
+C2C4	retail/2011	joint_gaussian	2	7		1	arrival_mae	9.393033759193816	0.14011442257283988	10	
+C2C4	retail/2011	joint_gaussian	2	7		3	joint_nll	1.7664860637271154	0.001073660779003209	10	
+C2C4	retail/2011	joint_gaussian	2	7		3	action_mae	5.810747288966525	0.25342761753935134	10	
+C2C4	retail/2011	joint_gaussian	2	7		3	arrival_mae	10.851749170199895	0.560793792321018	10	
+C2C4	retail/2011	no_dynamics	2	7		1	joint_nll	1.755756663185697	0.0009304955546295368	10	
+C2C4	retail/2011	no_dynamics	2	7		1	action_mae	4.942261363318005	0.05919855582275585	10	
+C2C4	retail/2011	no_dynamics	2	7		1	arrival_mae	7.730545405562127	0.22272124005509383	10	
+C2C4	retail/2011	no_dynamics	2	7		3	joint_nll	1.765037745778109	0.0009903332024519822	10	
+C2C4	retail/2011	no_dynamics	2	7		3	action_mae	5.5584875866526415	0.1162936796740527	10	
+C2C4	retail/2011	no_dynamics	2	7		3	arrival_mae	8.915175160103784	0.2213814385322763	10	
+C2C4	retail/2011	projected_gru	2	7		1	joint_nll	1.7649656961400058	0.004934870129052698	10	
+C2C4	retail/2011	projected_gru	2	7		1	brier_macro	0.24227039472272724	0.0010519976331405047	10	
+C2C4	retail/2011	projected_gru	2	7		1	group_rate_mae_pp	15.82100435947379	0.32035913217292544	10	
+C2C4	retail/2011	projected_gru	2	7		1	action_mae	5.855462878676388	0.23748315926410854	10	
+C2C4	retail/2011	projected_gru	2	7		1	arrival_mae	8.202304531154919	0.39218843930662883	10	
+C2C4	retail/2011	projected_gru	2	7		3	joint_nll	1.7761268177497738	0.006450049197690999	10	
+C2C4	retail/2011	projected_gru	2	7		3	action_mae	6.549995673918042	0.5517310015211722	10	
+C2C4	retail/2011	projected_gru	2	7		3	arrival_mae	10.44793489781954	0.6718554495643259	10	
+C5	controlled/choice/discrete	direct_mlp				0	joint_kl	0.03704210170187484	0.020067487211001545	10	
+C5	controlled/choice/discrete	fixed_gaussian				0	joint_kl	0.002219433115039262	0.0007450996004518518	10	
+C5	controlled/choice/discrete	joint_gaussian				0	joint_kl	0.00047129097145037925	0.0003245981921044203	10	
+C5	controlled/choice/discrete	point				0	joint_kl	0.06429343099165594	0.020057080324985627	10	
+C5	controlled/choice/gaussian	direct_mlp				0	joint_kl	0.034455323416021	0.02378587957396769	10	
+C5	controlled/choice/gaussian	fixed_gaussian				0	joint_kl	0.0010984820353455705	0.00024064458497054632	10	
+C5	controlled/choice/gaussian	joint_gaussian				0	joint_kl	0.00037135891745547267	0.00037107089743861326	10	
+C5	controlled/choice/gaussian	point				0	joint_kl	0.06242869761340886	0.01629897546928472	10	
+C5	controlled/dynamics/dynamic	ewma_history				0	joint_kl	0.07179162117376434	0.024452224302282534	10	
+C5	controlled/dynamics/dynamic	ewma_history				0	marginal_probability_mae	0.0741420280389286	0.012220922223855528	10	
+C5	controlled/dynamics/dynamic	ewma_history				0	oracle_arrival_mae	69.81084897713637	11.856036228003076	10	
+C5	controlled/dynamics/dynamic	last_history				0	joint_kl	0.11744239120674929	0.04282170208002116	10	
+C5	controlled/dynamics/dynamic	last_history				0	marginal_probability_mae	0.09680978507514638	0.016888920875085183	10	
+C5	controlled/dynamics/dynamic	last_history				0	oracle_arrival_mae	89.5265777421175	11.991545997952185	10	
+C5	controlled/dynamics/dynamic	training_history				0	joint_kl	0.3103714831141987	0.07847861908534874	10	
+C5	controlled/dynamics/dynamic	training_history				0	marginal_probability_mae	0.19660720461637082	0.03444943102347473	10	
+C5	controlled/dynamics/dynamic	training_history				0	oracle_arrival_mae	125.00427999974923	15.971997062479225	10	
+history	kuairand/random	training_history				1	joint_nll	0.6268138573630946	0.0	1	True
+history	kuairand/random	training_history				1	action_mae	32.01020146561056	0.0	1	True
+history	kuairand/random	training_history				1	arrival_mae	736.1428571428571	0.0	1	True
+history	kuairand/random	training_history				3	joint_nll	0.6382454759723842	0.0	1	True
+history	kuairand/random	training_history				3	action_mae	34.51646628868123	0.0	1	True
+history	kuairand/random	training_history				3	arrival_mae	759.8	0.0	1	True
+history	kuairand/random	last_history				1	joint_nll	0.6305405971307059	0.0	1	True
+history	kuairand/random	last_history				1	action_mae	12.673535146368948	0.0	1	True
+history	kuairand/random	last_history				1	arrival_mae	209.14285714285714	0.0	1	True
+history	kuairand/random	last_history				3	joint_nll	0.6418665552817366	0.0	1	True
+history	kuairand/random	last_history				3	action_mae	15.554803677779807	0.0	1	True
+history	kuairand/random	last_history				3	arrival_mae	240.2	0.0	1	True
+history	kuairand/random	ewma_history				1	joint_nll	0.6176343902151689	0.0	1	True
+history	kuairand/random	ewma_history				1	action_mae	18.19142303461138	0.0	1	True
+history	kuairand/random	ewma_history				1	arrival_mae	386.1426585316916	0.0	1	True
+history	kuairand/random	ewma_history				3	joint_nll	0.6311280345634955	0.0	1	True
+history	kuairand/random	ewma_history				3	action_mae	24.097701657253427	0.0	1	True
+history	kuairand/random	ewma_history				3	arrival_mae	486.5398499902102	0.0	1	True
+history	kuairand/standard	training_history				1	joint_nll	1.083785495964435	0.0	1	True
+history	kuairand/standard	training_history				1	action_mae	43.448901879778035	0.0	1	True
+history	kuairand/standard	training_history				1	arrival_mae	329.12222222222215	0.0	1	True
+history	kuairand/standard	training_history				3	joint_nll	1.1028869235144196	0.0	1	True
+history	kuairand/standard	training_history				3	action_mae	44.39560050460832	0.0	1	True
+history	kuairand/standard	training_history				3	arrival_mae	338.2222222222222	0.0	1	True
+history	kuairand/standard	last_history				1	joint_nll	1.1066407462845964	0.0	1	True
+history	kuairand/standard	last_history				1	action_mae	4.654097907710126	0.0	1	True
+history	kuairand/standard	last_history				1	arrival_mae	27.2	0.0	1	True
+history	kuairand/standard	last_history				3	joint_nll	1.120507642025791	0.0	1	True
+history	kuairand/standard	last_history				3	action_mae	4.815056622042464	0.0	1	True
+history	kuairand/standard	last_history				3	arrival_mae	35.125	0.0	1	True
+history	kuairand/standard	ewma_history				1	joint_nll	1.0759342356865498	0.0	1	True
+history	kuairand/standard	ewma_history				1	action_mae	4.579245692078547	0.0	1	True
+history	kuairand/standard	ewma_history				1	arrival_mae	32.851969223138255	0.0	1	True
+history	kuairand/standard	ewma_history				3	joint_nll	1.0942352000490532	0.0	1	True
+history	kuairand/standard	ewma_history				3	action_mae	4.876399144263232	0.0	1	True
+history	kuairand/standard	ewma_history				3	arrival_mae	35.007576839219006	0.0	1	True
+history	retail/2010	training_history				1	joint_nll	1.7234434496488675	0.0	1	True
+history	retail/2010	training_history				1	action_mae	13.527510408761396	0.0	1	True
+history	retail/2010	training_history				1	arrival_mae	27.476570289132606	0.0	1	True
+history	retail/2010	training_history				3	joint_nll	1.7283056393684417	0.0	1	True
+history	retail/2010	training_history				3	action_mae	14.218689468914775	0.0	1	True
+history	retail/2010	training_history				3	arrival_mae	29.46214689265537	0.0	1	True
+history	retail/2010	last_history				1	joint_nll	1.7434429257357607	0.0	1	True
+history	retail/2010	last_history				1	action_mae	12.357232572554539	0.0	1	True
+history	retail/2010	last_history				1	arrival_mae	25.11764705882353	0.0	1	True
+history	retail/2010	last_history				3	joint_nll	1.7501352520555007	0.0	1	True
+history	retail/2010	last_history				3	action_mae	15.457016684355628	0.0	1	True
+history	retail/2010	last_history				3	arrival_mae	29.8	0.0	1	True
+history	retail/2010	ewma_history				1	joint_nll	1.7311934663772894	0.0	1	True
+history	retail/2010	ewma_history				1	action_mae	10.377832954680457	0.0	1	True
+history	retail/2010	ewma_history				1	arrival_mae	20.332735050304706	0.0	1	True
+history	retail/2010	ewma_history				3	joint_nll	1.7357709817511662	0.0	1	True
+history	retail/2010	ewma_history				3	action_mae	11.03232463652563	0.0	1	True
+history	retail/2010	ewma_history				3	arrival_mae	22.43680291827676	0.0	1	True
+history	retail/2011	training_history				1	joint_nll	1.7351456248653145	0.0	1	True
+history	retail/2011	training_history				1	action_mae	14.34376509498756	0.0	1	True
+history	retail/2011	training_history				1	arrival_mae	23.674975074775674	0.0	1	True
+history	retail/2011	training_history				3	joint_nll	1.7398544648621717	0.0	1	True
+history	retail/2011	training_history				3	action_mae	15.052097330503615	0.0	1	True
+history	retail/2011	training_history				3	arrival_mae	24.844067796610172	0.0	1	True
+history	retail/2011	last_history				1	joint_nll	1.770205470239374	0.0	1	True
+history	retail/2011	last_history				1	action_mae	11.826006850895643	0.0	1	True
+history	retail/2011	last_history				1	arrival_mae	18.058823529411764	0.0	1	True
+history	retail/2011	last_history				3	joint_nll	1.7568066364772503	0.0	1	True
+history	retail/2011	last_history				3	action_mae	16.838850312910754	0.0	1	True
+history	retail/2011	last_history				3	arrival_mae	24.533333333333335	0.0	1	True
+history	retail/2011	ewma_history				1	joint_nll	1.7495849461867903	0.0	1	True
+history	retail/2011	ewma_history				1	action_mae	12.294406881779876	0.0	1	True
+history	retail/2011	ewma_history				1	arrival_mae	19.625853766577613	0.0	1	True
+history	retail/2011	ewma_history				3	joint_nll	1.7405049796242085	0.0	1	True
+history	retail/2011	ewma_history				3	action_mae	13.563149247346594	0.0	1	True
+history	retail/2011	ewma_history				3	arrival_mae	21.34031194708789	0.0	1	True
