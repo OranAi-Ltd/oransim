@@ -737,4 +737,7 @@ Built with ☕ in Shenzhen by <a href="https://oran.cn">OranAI</a>. If Oransim h
 
 ## Research code and model checkpoints
 
-Public experiments for the OranSim pre-launch evaluation and differentiable Gaussian collective-dynamics studies are available in [experiments/](experiments/README.md), including trained checkpoints, aggregate inputs, frozen results and reproduction commands.
+The website (`frontend/` and `index.html`) and the Quickstart API run the demo edition with synthetic data and a demo LightGBM model. The paper experiments use scripts in `backend/scripts/` and research modules in `backend/oransim/`. See the [experiment index](experiments/README.md) for commands and frozen results.
+
+- [OranSim: Simulating Consumer Response to Social Media Campaigns Before Launch](https://arxiv.org/abs/2609.28388)
+- *Learning Collective Dynamics with Differentiable Gaussian Representations*

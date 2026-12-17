@@ -735,4 +735,7 @@ Apache License 2.0 —— 详见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。
 
 ## 研究代码与模型权重
 
-OranSim 投放前评估与可微高斯集体动力学研究的公开实验位于 [experiments/](experiments/README.md)，包含模型权重、聚合输入、冻结结果及复现命令。
+网页（`frontend/` 和 `index.html`）与快速开始中的 API 运行体验版，使用合成数据和体验版 LightGBM 模型。论文实验的脚本在 `backend/scripts/`，研究模块在 `backend/oransim/`。复现命令、冻结结果和模型权重见 [实验索引](experiments/README.md)。
+
+- [OranSim: Simulating Consumer Response to Social Media Campaigns Before Launch](https://arxiv.org/abs/2609.28388)
+- *Learning Collective Dynamics with Differentiable Gaussian Representations*

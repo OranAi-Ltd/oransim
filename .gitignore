@@ -77,3 +77,8 @@ CLAUDE.md
 paper/
 api_keys.json
 credentials.json
+
+# Public datasets acquired for the arXiv experiments
+data/kuairand/KuaiRand-Pure/
+data/retail/
+data/open_bandit/

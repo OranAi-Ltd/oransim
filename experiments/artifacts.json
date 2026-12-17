@@ -1506,6 +1506,1260 @@
       "kind": "result",
       "bytes": 32045,
       "sha256": "c6ea038a9c55b93c49742516180339ee4d07b06ec739aa166597d68e5fdc3ae1"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/controlled-split/paired-intervals.json",
+      "kind": "result",
+      "bytes": 1126,
+      "sha256": "01266ae6884b96360070393055c992ac6a58234f787344cb73286d8fd763993b"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/controlled-split/summary.json",
+      "kind": "result",
+      "bytes": 7040,
+      "sha256": "86f6c62d39ef6ebef9dcaa5e4127c6b6daa6d749a60556373fd5bb699be2a772"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/data/retail-counts.json",
+      "kind": "result",
+      "bytes": 45,
+      "sha256": "0c727b044c82952596c5760257be95ff8ff64c7787681e7ccab73fd8791f918d"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/data/windows.json",
+      "kind": "result",
+      "bytes": 2162,
+      "sha256": "8665d0d6cc69ec628f21a88a267a4f86fe3daedede5a8c2978de0929cd8b9829"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/diagnostics/b2-d2/summary.tsv",
+      "kind": "result",
+      "bytes": 771,
+      "sha256": "db69a71a055a4b6e544b13947bbc02f6b303ca09d3fe17e3fc009f417daa1677"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/diagnostics/b2-d2/window-summary.tsv",
+      "kind": "result",
+      "bytes": 212,
+      "sha256": "7050fdf65b689baed8c91422d935f82a273a3ff6fd383dc41e13ff328c2092a0"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/diagnostics/b2-summary.tsv",
+      "kind": "result",
+      "bytes": 2294,
+      "sha256": "de5c778ff9119cb37e0a679316d4572462703a40741c488f8b26040f41dc8bc9"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/diagnostics/b3-clipping.tsv",
+      "kind": "result",
+      "bytes": 5033,
+      "sha256": "d31bac77d3fe189c16827b1213bb9d8986f8042c8e6d7c9b49e71fe1076644e2"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/diagnostics/b3-tilting.tsv",
+      "kind": "result",
+      "bytes": 4267,
+      "sha256": "90f1e140e5503996ab7efb771482bda7a3c90704d8373f78464d1dd6f99d30f9"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/diagnostics/b4-local-summary.tsv",
+      "kind": "result",
+      "bytes": 3881,
+      "sha256": "4be1843884224c73ddb2bf84616736b60792eb5d7bfa337277bb207704b7e297"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/diagnostics/b4-recursion-constants.json",
+      "kind": "result",
+      "bytes": 52,
+      "sha256": "0411462e07ccedf255df585ea9af27eaf211554b2e8b8f0a0dc5aca41cc0d4f7"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/diagnostics/b4-recursion.tsv",
+      "kind": "result",
+      "bytes": 782,
+      "sha256": "f87872cd37796685b1e9b0365f728b2f330a018a848c13d970f5a4f785c50d35"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/diagnostics/b5-scaling.tsv",
+      "kind": "result",
+      "bytes": 629,
+      "sha256": "cb7139143849c124156c065f4ac9faa5d99a9ef70175ccd4692a05b44115ef51"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/diagnostics/b6-gaussian-mean-shifts.tsv",
+      "kind": "result",
+      "bytes": 26269,
+      "sha256": "f673e7413185fc979d1ddeefbd695851f97fdded3cffba14819d0bfb1734647e"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/diagnostics/b6-seed-cohort-summary.tsv",
+      "kind": "result",
+      "bytes": 17991,
+      "sha256": "c30b83232c5da16238e88063e2b108c55bc751df41b77a8454d2456ea6572e9a"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/diagnostics/b6-window-summary.tsv",
+      "kind": "result",
+      "bytes": 279,
+      "sha256": "cea78b37593c3144fa9a54808345f3c88bacae23b66900b383a77efbd5590a63"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/diagnostics/b7/feedback-hessian.tsv",
+      "kind": "result",
+      "bytes": 1185,
+      "sha256": "578dbfe05fc13a9d6039c22f38d927b33ff105cfe84ba9212989baa71c821540"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/diagnostics/b7/recovery.tsv",
+      "kind": "result",
+      "bytes": 3201,
+      "sha256": "1f4a9c3444a2b12dfc3e548c41e74d8cc42e29310e9aab57d15d9b696db71e48"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/diagnostics/b7/summary.tsv",
+      "kind": "result",
+      "bytes": 655,
+      "sha256": "199668d1ab046e42dc78394df4673d76ab14432b3de638a6ad1e3e671e5fb9ba"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4-discrete__kuairand_random__matched_discrete_d2__20260918__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 1865,
+      "sha256": "a9324776aa6b46ab43b155a810c20e8474ec911a407cf56cd29c52f94157af97"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4-discrete__kuairand_random__matched_discrete_d2__20260919__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 1863,
+      "sha256": "8f3cc28bea4e2b03cbe27e93c58edf500c92170ef57f38f55534b8245a3473f9"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4-discrete__kuairand_random__matched_discrete_d2__20260920__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 1867,
+      "sha256": "745ac74dea37afe90d3a7a34759ed6b145079a852100554ce04c7857e390544e"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4-discrete__kuairand_random__matched_discrete_d2__20260921__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 1866,
+      "sha256": "a02fd213a3d337f2ca7161f677da946a719592414a269d4bdf68cd38b90219f3"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4-discrete__kuairand_random__matched_discrete_d2__20260922__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 1866,
+      "sha256": "82049ed6d8d27251bf28d1b4de451e4e8d186f0bec172930d63e0fb0bb0db8fa"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4-discrete__kuairand_random__matched_discrete_d2__20260923__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 1866,
+      "sha256": "b181ac332521d8db1487879292f8911535fdd8bdf71c1a2db463e01267b49a12"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4-discrete__kuairand_random__matched_discrete_d2__20260924__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 1865,
+      "sha256": "f7b965c1cf7d61a4d08fd00224749e9064126931b83797b74f1cb5ae5035a5b7"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4-discrete__kuairand_standard__matched_discrete_d2__20260918__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 9812,
+      "sha256": "b6ddfd32fc0b19c02acb04e3e8ebecd588c28cb2772437b76d4c4e7daf6ce877"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4-discrete__kuairand_standard__matched_discrete_d2__20260919__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 9811,
+      "sha256": "179d062760e4a70b207b3478db845e823b21b45c4b6cde69470c6be35f358527"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4-discrete__kuairand_standard__matched_discrete_d2__20260920__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 9820,
+      "sha256": "c85c6ffe7de9be67bf239a20348ab777d5207656893276279669017be6849252"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4-discrete__kuairand_standard__matched_discrete_d2__20260921__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 9817,
+      "sha256": "3e5c059b04b98177339c97fab322595fcabcce5dfff44d2dce43d51b04d0129a"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4-discrete__kuairand_standard__matched_discrete_d2__20260922__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 9816,
+      "sha256": "4f0c68cd09c626ce615489514573aac07765b96397c2b06384740f452b4aab27"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4-discrete__kuairand_standard__matched_discrete_d2__20260923__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 9820,
+      "sha256": "4d16cae493b7b6b351c77abe50716f3a1e239f809bfe5e5f1f1c99084ab790c3"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4-discrete__kuairand_standard__matched_discrete_d2__20260924__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 9817,
+      "sha256": "7b724e6b3527b6878f5822f12cf02d551322fe4013b416c7c5001697ca7c08c6"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4__kuairand_random__joint_gaussian__20260918__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 1839,
+      "sha256": "225170c25132ebb107191aaca2b36d08ccd0abf576f8ffb6cbbd2c4eb42878d0"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4__kuairand_random__joint_gaussian__20260919__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 1838,
+      "sha256": "006081439fb6398bd4cfa096e30650870cb76327e3f12cb8ccdef248eb5209fd"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4__kuairand_random__joint_gaussian__20260920__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 1839,
+      "sha256": "a9c6c757a385532d0bd37c3afa876d045f079bc1c72c9bb5d87e00baf5420fbf"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4__kuairand_random__joint_gaussian__20260921__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 1838,
+      "sha256": "732dd1ca8d3412746516429bbed2b4faeba701ff1082b88f753e0edda4ee7e77"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4__kuairand_random__joint_gaussian__20260922__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 1837,
+      "sha256": "316220a2ad0962ced8c6e987035501ea9fcd55904344bd37cb23138260b57584"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4__kuairand_random__joint_gaussian__20260923__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 1839,
+      "sha256": "efd782180a889e044b13b359fb7ed80068ddbf4ef5942e83dd48a7b43ee7320c"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4__kuairand_random__joint_gaussian__20260924__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 1837,
+      "sha256": "588ca6e20300bb239cda8ff0ccb932215c3a8c7229c926ccea5e20c002671298"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4__kuairand_standard__joint_gaussian__20260918__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 9783,
+      "sha256": "abc374af12da733bbe0fcea77c7bb5ee869baf3c87e4a616d5e4d0007257fd20"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4__kuairand_standard__joint_gaussian__20260919__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 9782,
+      "sha256": "916dcda12743abf91580d6eb8944f1960809c18190d26e89166fc4abeeb3c465"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4__kuairand_standard__joint_gaussian__20260920__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 9780,
+      "sha256": "ee2b8ce5dd42774ece2c31e062070fdfb19b5b11769132afa62ac0ed7a10a43f"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4__kuairand_standard__joint_gaussian__20260921__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 9784,
+      "sha256": "b14a1de039fcf6ef8ea9a43731b77558377a87aa1492176dc66683922cbfefce"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4__kuairand_standard__joint_gaussian__20260922__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 9784,
+      "sha256": "c400645c65570fbfa0a129d8d786d76612791bcfafb6cd368e8cd721f511fbc9"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4__kuairand_standard__joint_gaussian__20260923__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 9778,
+      "sha256": "6f4b024540c46e837b8978c800e846f21aa39c33ca9f95fe1c474f1ef343a2cb"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/scores/A4__kuairand_standard__joint_gaussian__20260924__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 9786,
+      "sha256": "7fcda811cd6af5dbd8ef6eabaa7a7c96e290edf1daf0d048c9a94a19838ee3d9"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/dimensions/summary.json",
+      "kind": "result",
+      "bytes": 3912,
+      "sha256": "7274bb4e14f54cea59cde668987dcefe4b08a6ed8fec6c9bb4019fe993377659"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/figures/experiment-data.json",
+      "kind": "result",
+      "bytes": 39165,
+      "sha256": "06947d03650eb91d3463dd5213a0af14b71c880fe66dcad8cbad725f8e44c9fd"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/main/controlled-settings.json",
+      "kind": "result",
+      "bytes": 1425,
+      "sha256": "2eade88b2d53a3bfcbab85451160163c06501a0c6bf25a938aab68f18f2694d2"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/main/controlled-summary.tsv",
+      "kind": "result",
+      "bytes": 1795,
+      "sha256": "925d8c65d0b7b69b1697e0bf80dd348c5bd400aaf0dd040c8c3ca157ec92e587"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/main/history-selections/retail_2010.json",
+      "kind": "result",
+      "bytes": 282,
+      "sha256": "3a6ba2d434d4972833e63c6dbf2410c06987931b78f0e5bab0f223e8660f575d"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/main/history-selections/retail_2011.json",
+      "kind": "result",
+      "bytes": 283,
+      "sha256": "b5d39442f375b1b5e716f44a4363ecfc470705ff7aef44a3286d28ca589031d9"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/main/metrics.tsv",
+      "kind": "result",
+      "bytes": 27335,
+      "sha256": "5c29667bf3a9d9c42cd56173aba5189669857a0d5807e8bccb55695dc1a1c907"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/main/paired-intervals.tsv",
+      "kind": "result",
+      "bytes": 16157,
+      "sha256": "015e4666924f1bbc3c9800b1d7b75af3ccd7b45df5b1f2530a92a8a00b445cc9"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/main/resources.tsv",
+      "kind": "result",
+      "bytes": 3279,
+      "sha256": "4454d19023234f58459d8198b62a8cb13cb824bd0aaffc29ea088dd7f52c6607"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/main/selections.tsv",
+      "kind": "result",
+      "bytes": 14196,
+      "sha256": "78a2ef3c12b20f74b6da0ff5eb7ce4a7ad323bd02eb7bb1d82f0a34ac424085b"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/main/sensitivity.tsv",
+      "kind": "result",
+      "bytes": 3945,
+      "sha256": "e03207d49ed8d05e97512b2ce4bfdcf3d25b54cfa79261b631cbb1a9e80f6a37"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/numerical/aggregation.json",
+      "kind": "result",
+      "bytes": 106,
+      "sha256": "0595948fd53d19cfa7f31089e126471514828b5ab456d33805cab2d23762c302"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/numerical/kuairand-quadrature.json",
+      "kind": "result",
+      "bytes": 5440,
+      "sha256": "6baec691d2b15e324da3f96f5a0a188b1dd2f4b75209beef3a918dd25746e134"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/numerical/retail-quadrature.json",
+      "kind": "result",
+      "bytes": 2756,
+      "sha256": "aa1991d51a452bc1e44a37e74c69bcd1086c9432c8f801f8e30060236549f97d"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/numerical/tilting.json",
+      "kind": "result",
+      "bytes": 4866,
+      "sha256": "f4806df297debd561cdc8355ab1eb7451b36cb144606e9537846d06f81a5e063"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket2__d1_discrete__20260918.json",
+      "kind": "result",
+      "bytes": 2380,
+      "sha256": "ddce16ba1614e59f2a42254032229353d78e42cb15f6dc00dc2e03c9d359570b"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket2__d1_discrete__20260919.json",
+      "kind": "result",
+      "bytes": 2378,
+      "sha256": "d52cf5b367a83a0f3ff56c8b012964555d580977b0181bf92ee611f92a46b0ca"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket2__d1_gaussian__20260918.json",
+      "kind": "result",
+      "bytes": 2378,
+      "sha256": "ce4fb82497d05c6de39ac53a1880f831d39b3141d4f0e2ab0f6ab4c2aca35081"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket2__d1_gaussian__20260919.json",
+      "kind": "result",
+      "bytes": 2377,
+      "sha256": "5144d6012bc31fddbade5de63413aa3bcbb3482bed7200a8a346bbbd923d93a4"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket2__d2_discrete__20260915.json",
+      "kind": "result",
+      "bytes": 2428,
+      "sha256": "c37b3da669e5eb9aad15bf528f55c171fa5d7e58a877ce99c92d6fed25761f14"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket2__d2_discrete__20260916.json",
+      "kind": "result",
+      "bytes": 2428,
+      "sha256": "6b45947053f3cfa66e1ea021b13b1db9f60d35796a6dc05bb9dd424c970ec96e"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket2__d2_discrete__20260917.json",
+      "kind": "result",
+      "bytes": 2426,
+      "sha256": "e442dc1d5570bb66335d2c5444fbf72de0d7298fcedc0bdc4c594eb2f2541e90"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket2__d2_discrete__20260918.json",
+      "kind": "result",
+      "bytes": 2424,
+      "sha256": "1eae35eb98ec94f35c63c2c4c52db3b89a26a1a607076d59b6659ebd43329bb5"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket2__d2_discrete__20260919.json",
+      "kind": "result",
+      "bytes": 2425,
+      "sha256": "9b0c7f52098d0b3f6c085049a2029511afeb1adca909cbf1f102ce897fd596fa"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket2__d2_gaussian__20260915.json",
+      "kind": "result",
+      "bytes": 2418,
+      "sha256": "16131ffe3174d60b24cbf058353bca0506db70d587b02932e2a2d3d7391e7184"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket2__d2_gaussian__20260916.json",
+      "kind": "result",
+      "bytes": 2422,
+      "sha256": "6675dbf2f77ea50d5424d8eabe84bd96af4557928b68df8381c3f92195fddd40"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket2__d2_gaussian__20260917.json",
+      "kind": "result",
+      "bytes": 2417,
+      "sha256": "ccfa61f725c36a172e60e886002e8c532be504cd56d99ae6a38cde9030065b6e"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket2__d2_gaussian__20260918.json",
+      "kind": "result",
+      "bytes": 2422,
+      "sha256": "34ffd9b27deff230f4f1ab7f47d8aba2c98a75bfab0a5b4a8a4ef07a75c71b57"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket2__d2_gaussian__20260919.json",
+      "kind": "result",
+      "bytes": 2421,
+      "sha256": "7e2907760236aaacebfac63644a387d531dc9c579a6edd970bcc5b1ce56a3539"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket3__d1_discrete__20260918.json",
+      "kind": "result",
+      "bytes": 2376,
+      "sha256": "4161a04ed6b56a358257b13ebd7fc984379ce3912fa2510944fd32176cc1131a"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket3__d1_discrete__20260919.json",
+      "kind": "result",
+      "bytes": 2377,
+      "sha256": "aafa8cc4e19192e126ef2614ead70e375c2af5e1dad6146dc145b5265b363170"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket3__d1_gaussian__20260918.json",
+      "kind": "result",
+      "bytes": 2380,
+      "sha256": "0369fa44ed6f09304ad68d1611a771e77d80d827be925a7940df178237814f11"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket3__d1_gaussian__20260919.json",
+      "kind": "result",
+      "bytes": 2381,
+      "sha256": "162f4d67827320a093b01b5d3b324bc9d874c0ef6ce6f857725ccba76a23da1a"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket3__d2_discrete__20260915.json",
+      "kind": "result",
+      "bytes": 2428,
+      "sha256": "6bc0eb2aa9cf99397a8e6ac501470d0582ae033f0b9a1a1ea338d729c917c96b"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket3__d2_discrete__20260916.json",
+      "kind": "result",
+      "bytes": 2427,
+      "sha256": "e036545b35069e54e9085fb3d9c037ceada7028f62bc4d6745afd02688d928d8"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket3__d2_discrete__20260917.json",
+      "kind": "result",
+      "bytes": 2424,
+      "sha256": "f6cd10a546f782f96576f4efdebcfe3e7e90fda07e472307030212f480de204b"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket3__d2_discrete__20260918.json",
+      "kind": "result",
+      "bytes": 2425,
+      "sha256": "4470c9f25d36f6020f86450c05e8b5740d315ae8f646cd4b01441578eb10b0ee"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket3__d2_discrete__20260919.json",
+      "kind": "result",
+      "bytes": 2424,
+      "sha256": "0023450c5e97d88170c752c202d594683f6e7c0efc7e4fc7e740c432100a2479"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket3__d2_gaussian__20260915.json",
+      "kind": "result",
+      "bytes": 2420,
+      "sha256": "1be1b8799da3052ff5ccaae2d8192afed8f19615022c3162d27e11fec21e2909"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket3__d2_gaussian__20260916.json",
+      "kind": "result",
+      "bytes": 2421,
+      "sha256": "f9050d94ebc499749150e67ad312b6b5f58ca0b3e651ebf87ca882c3e9a270f2"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket3__d2_gaussian__20260917.json",
+      "kind": "result",
+      "bytes": 2421,
+      "sha256": "8d18c814cb0d982b64b3623f4f187c4438236e4574d1778bfea323d32bd4983b"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket3__d2_gaussian__20260918.json",
+      "kind": "result",
+      "bytes": 2422,
+      "sha256": "6affed375cce57d337b1c2308f53aef67dfa0bfc931fc7682fa315277e301d51"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket3__d2_gaussian__20260919.json",
+      "kind": "result",
+      "bytes": 2421,
+      "sha256": "9323528a7dc62d83fe906cbf7136570a85223458f245062622a5b9ef19364a89"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket4__d1_discrete__20260918.json",
+      "kind": "result",
+      "bytes": 2381,
+      "sha256": "54ba827ae4a0923b3c677e1b4ea110aa7acc6e93835610fe9b714b6809b338be"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket4__d1_discrete__20260919.json",
+      "kind": "result",
+      "bytes": 2379,
+      "sha256": "461b80c965d88d9122b81d8fac0d982ca5de327ebc6f9af21bb76362351e0baa"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket4__d1_gaussian__20260918.json",
+      "kind": "result",
+      "bytes": 2381,
+      "sha256": "cac3ae2d87836c20265e2052076f4d7df08c323db5f435427ec82537bbbb15aa"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket4__d1_gaussian__20260919.json",
+      "kind": "result",
+      "bytes": 2380,
+      "sha256": "ca3d11c9bb7747d2418e7c7a2f51f68656103ba459a16ba16b9261b8fc39084e"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket4__d2_discrete__20260915.json",
+      "kind": "result",
+      "bytes": 2422,
+      "sha256": "9cedb72dce3631e68d10646743dd0dc1967b60eb2f857940614b60a0a2def9dc"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket4__d2_discrete__20260916.json",
+      "kind": "result",
+      "bytes": 2425,
+      "sha256": "0ddb6cb695a47378b7f16472f3b55d54eb7907bdb66d408196e40dfbc20c88d0"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket4__d2_discrete__20260917.json",
+      "kind": "result",
+      "bytes": 2425,
+      "sha256": "35acc6135d551557f9e8f2a2c41ca5d7cb12c89e5bd50d88c8cedf7a00bfa568"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket4__d2_discrete__20260918.json",
+      "kind": "result",
+      "bytes": 2426,
+      "sha256": "bb06d4b74b80054bf3e59c861a8c01aefb6cb1f4cb1912b939d02eba348618ec"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket4__d2_discrete__20260919.json",
+      "kind": "result",
+      "bytes": 2425,
+      "sha256": "69ac2236389f1aca0135e18c76acd1a6efbe62f65175cb0bc32142946c61ccae"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket4__d2_gaussian__20260915.json",
+      "kind": "result",
+      "bytes": 2422,
+      "sha256": "88135de98fecfe83bc3ec61c48b2ddad0b9279821aa5033fe0875fb05a3e0975"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket4__d2_gaussian__20260916.json",
+      "kind": "result",
+      "bytes": 2423,
+      "sha256": "3471901ce0e8a0215afc11bdeb214be5be90d8e29a8d02f8d4f2d27b2e9fd212"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket4__d2_gaussian__20260917.json",
+      "kind": "result",
+      "bytes": 2418,
+      "sha256": "7e78927c605b5fa25535c60331e92f1e4da7189db269495efc6319eb4763cd2a"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket4__d2_gaussian__20260918.json",
+      "kind": "result",
+      "bytes": 2423,
+      "sha256": "bdbbc856bfc0db798ee817d165cbffb3a5f79db6786a8f038735d87c12f7a696"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket4__d2_gaussian__20260919.json",
+      "kind": "result",
+      "bytes": 2421,
+      "sha256": "9fa2ec8f1e4af2ab16e2170e9d36fde2b424b92485b6ff63353a8210567c6f4a"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket5__d1_discrete__20260918.json",
+      "kind": "result",
+      "bytes": 2378,
+      "sha256": "8cd922e9fbc563052480dc1ccca70341b77e988c0017dfceca80ca78231db413"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket5__d1_discrete__20260919.json",
+      "kind": "result",
+      "bytes": 2380,
+      "sha256": "a3e144b8ff6818fe62df8baeafbbdecc4eea7e58cfdb2e68555b27667e085410"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket5__d1_gaussian__20260918.json",
+      "kind": "result",
+      "bytes": 2377,
+      "sha256": "b3d9a81bd4191b3fb83b654580d2d22f04929925c420e687ff920bdadba2c369"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket5__d1_gaussian__20260919.json",
+      "kind": "result",
+      "bytes": 2380,
+      "sha256": "1a483e28b10df39804d8ceb96adbb64f520e50a8496da9125d33d0c18f442065"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket5__d2_discrete__20260915.json",
+      "kind": "result",
+      "bytes": 2427,
+      "sha256": "74cb066aa97a2d77ef0ce7cc700aed3fcc7be1aced9263ce2b4859d1eaf15b7a"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket5__d2_discrete__20260916.json",
+      "kind": "result",
+      "bytes": 2423,
+      "sha256": "5d322e41f784e143237a197ca73bd132cc60e739f567ff1e0c6296ff4f4440b7"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket5__d2_discrete__20260917.json",
+      "kind": "result",
+      "bytes": 2426,
+      "sha256": "2003ce775b0a258d3fe7d9788a348223cee55f711dd5a950a175e7531dedd0b0"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket5__d2_discrete__20260918.json",
+      "kind": "result",
+      "bytes": 2426,
+      "sha256": "ac48e7a3139350bbcc6e73ad990bad6f475aa0697a1d9aa039d34f4944cf257b"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket5__d2_discrete__20260919.json",
+      "kind": "result",
+      "bytes": 2424,
+      "sha256": "57e3989fa8e30a968961a7f4cb3aa06a8074f7f6bcc7cdfeb910b232e51bec1a"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket5__d2_gaussian__20260915.json",
+      "kind": "result",
+      "bytes": 2420,
+      "sha256": "c7113c331d6d913c9949c8d106a9ac153db7e37e2164daf013f083d4899d4a5d"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket5__d2_gaussian__20260916.json",
+      "kind": "result",
+      "bytes": 2422,
+      "sha256": "75d2b27bff3dd58b34a6857b37f446e5bff5dade2b026315528451158a1ea5d4"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket5__d2_gaussian__20260917.json",
+      "kind": "result",
+      "bytes": 2420,
+      "sha256": "c9da074ca956658fcab1d21aaed7c2d9883c8889efe81ba8478363bea4aea481"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket5__d2_gaussian__20260918.json",
+      "kind": "result",
+      "bytes": 2420,
+      "sha256": "34a95942e8b301d95bf0785dd115f0df03e47f0bcdd3beb6aa9136d2b9cf408e"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket5__d2_gaussian__20260919.json",
+      "kind": "result",
+      "bytes": 2417,
+      "sha256": "1356fd202dc6b692d5a2eb5e7f2f362e8ef37777be7919524e55700118322359"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket6__d1_discrete__20260918.json",
+      "kind": "result",
+      "bytes": 2377,
+      "sha256": "3ce2d541d1f58e077403c4be5de9b470a8e998b1582d60490ccc0cd949b52639"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket6__d1_discrete__20260919.json",
+      "kind": "result",
+      "bytes": 2380,
+      "sha256": "1d8ec4aa9f1750d5330e270b871875bbf3f9bdb318bef3a5cd506a0c8024ac30"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket6__d1_gaussian__20260918.json",
+      "kind": "result",
+      "bytes": 2378,
+      "sha256": "9e9e18a26d990c3d2f5a2fb117f35ca146c4ec3df8505325eee1469b2c38cf0c"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket6__d1_gaussian__20260919.json",
+      "kind": "result",
+      "bytes": 2377,
+      "sha256": "bb783c648b8e5df733afb5ad8efe0a7c937f930bd65f82d8dac7c3bdd97fe170"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket6__d2_discrete__20260915.json",
+      "kind": "result",
+      "bytes": 2425,
+      "sha256": "c5603e541fa4e17f0f09ae75657db4c6c737635565751d71374fc53c0f0c9912"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket6__d2_discrete__20260916.json",
+      "kind": "result",
+      "bytes": 2427,
+      "sha256": "f197f1f41da0a690b379e28092b352dd1786f79ca6be81d4013f5c114929f1a9"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket6__d2_discrete__20260917.json",
+      "kind": "result",
+      "bytes": 2426,
+      "sha256": "ff7e513c6d4c3d674a4ced4e90a9120525051502dc7edd17c926c55f3933d026"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket6__d2_discrete__20260918.json",
+      "kind": "result",
+      "bytes": 2427,
+      "sha256": "dcedf253f7e8d068084fa705c2e1a0ab52932c47d0ee5d5ac6c4162e6f5b403d"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket6__d2_discrete__20260919.json",
+      "kind": "result",
+      "bytes": 2424,
+      "sha256": "efb4160475d88f292bc8da7119794ffaf3de67385cd97c319d0532b85887852e"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket6__d2_gaussian__20260915.json",
+      "kind": "result",
+      "bytes": 2417,
+      "sha256": "020a84a6915d8221677ea8fac3ffa07d71b329845ce8b79ef8805d5b350d2512"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket6__d2_gaussian__20260916.json",
+      "kind": "result",
+      "bytes": 2423,
+      "sha256": "3987737a42c2aa2444f0d181e86229854bf7a375754f60fbdc6f29012309f521"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket6__d2_gaussian__20260917.json",
+      "kind": "result",
+      "bytes": 2419,
+      "sha256": "28bdb73b95b302a99c23a94999c875b0652bab33c138f55b8d1c1df5d3ad40a7"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket6__d2_gaussian__20260918.json",
+      "kind": "result",
+      "bytes": 2420,
+      "sha256": "8c78897a2f292f1558eda66c6bc082eb49e5b5e28d7de63d1a239f18da8005d9"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__kuairand_standard__bucket6__d2_gaussian__20260919.json",
+      "kind": "result",
+      "bytes": 2421,
+      "sha256": "e3e9bdd853547dc26b70ebaf5d2c20da87246e195727fc867af54596ce30ee35"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2010__offset14__d1_discrete__20260918.json",
+      "kind": "result",
+      "bytes": 3550,
+      "sha256": "f826e79396e0f0ab898e4b46496dd9635f625c1a9150d8dbe2c4691730318140"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2010__offset14__d1_discrete__20260919.json",
+      "kind": "result",
+      "bytes": 3552,
+      "sha256": "9ea6fef4f28c3e893e222a229f437059db3f59c8f7ee47cee11342df97a23ba6"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2010__offset14__d1_gaussian__20260918.json",
+      "kind": "result",
+      "bytes": 3548,
+      "sha256": "8d7897bc43451bab37937f5767778e8c82fbed3a76a79e76ad0325f873c27434"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2010__offset14__d1_gaussian__20260919.json",
+      "kind": "result",
+      "bytes": 3552,
+      "sha256": "56b30b68c97a307436f7b56899cf9f4081e9b1e342d3a9b210801d60d2827449"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2010__offset28__d1_discrete__20260918.json",
+      "kind": "result",
+      "bytes": 3594,
+      "sha256": "395d7e4f5c0c4a50de725ef64ae245a95fb3af4e7f0bdd6956df3abfbe2179bf"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2010__offset28__d1_discrete__20260919.json",
+      "kind": "result",
+      "bytes": 3592,
+      "sha256": "3e585019d76c1dd6ceb6e0662bbf4bdce12ac6481e313786ce8f93e3e8c24269"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2010__offset28__d1_gaussian__20260918.json",
+      "kind": "result",
+      "bytes": 3592,
+      "sha256": "bdffb36c30b614b45d9740be83e2e1c01b86525838d64d6ee3de06060ec9d3b0"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2010__offset28__d1_gaussian__20260919.json",
+      "kind": "result",
+      "bytes": 3594,
+      "sha256": "51904303b889dcd12564f2f706e47fa5682618f8bfd03f8b5d3edaa11bdf2d5d"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2011__offset14__d1_discrete__20260918.json",
+      "kind": "result",
+      "bytes": 3591,
+      "sha256": "85caf2aeaab964281f8c603e0f6df5ce85ba0f885c3cb36a01a074422fa28626"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2011__offset14__d1_discrete__20260919.json",
+      "kind": "result",
+      "bytes": 3596,
+      "sha256": "c4cb86af2416f8c1fc0b4f5539f59aedb5a1a08aeada5080dabde7cc0d365807"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2011__offset14__d1_gaussian__20260918.json",
+      "kind": "result",
+      "bytes": 3594,
+      "sha256": "0eee238fc0f476e1860ff36620a768d727f4d60e334a7c9aed5afe77dfd36d8e"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2011__offset14__d1_gaussian__20260919.json",
+      "kind": "result",
+      "bytes": 3590,
+      "sha256": "bc6351f7e8cf57131734411843c1df6e15e476c8116f8a518adbd570a24867cf"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2011__offset28__d1_discrete__20260918.json",
+      "kind": "result",
+      "bytes": 3548,
+      "sha256": "4760fc7f01472fc3519212b7c6866f06fa466e1949a1aec354f0d8ca93af1b8d"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2011__offset28__d1_discrete__20260919.json",
+      "kind": "result",
+      "bytes": 3549,
+      "sha256": "90adf2dbb80b3ee28ac4453e216089a20772b858cc26662d1f380d15513351c1"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2011__offset28__d1_gaussian__20260918.json",
+      "kind": "result",
+      "bytes": 3550,
+      "sha256": "077737e57013a4b6b75710b0d3986e0b3916927b90acb4694e5d2955cf1241e5"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/scores/replication__retail_2011__offset28__d1_gaussian__20260919.json",
+      "kind": "result",
+      "bytes": 3549,
+      "sha256": "3429bf927c215998c2369987dbaeaaa0e42d8d6ded61b9fea1bbafafe760a66b"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/replication/summary.json",
+      "kind": "result",
+      "bytes": 11236,
+      "sha256": "72d1a5ea1073ca4e1df49259f64570d7ffef6c6833c32310a751f4fd934e5be5"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/A5-dispersion-profile-extended/optima.tsv",
+      "kind": "result",
+      "bytes": 4400,
+      "sha256": "fb8b3373a199b3ca82dea38c1aa23d5f7167d79901a90ca38e67f3a0150f17ad"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/A5-dispersion-profile-extended/profiles.tsv",
+      "kind": "result",
+      "bytes": 48506,
+      "sha256": "c91480bfdbcf71e7a7c93f84c50a042321acd79820ee5a04814812669cfc2c1a"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/A5-dispersion-profile-extended/summary.tsv",
+      "kind": "result",
+      "bytes": 2872,
+      "sha256": "998667960c19bb95a6ac33b2e9edb26e87b203c646e4e6c92fb21979a4467ddd"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/A5-dispersion-profile/optima.tsv",
+      "kind": "result",
+      "bytes": 4412,
+      "sha256": "2c59cb04a892c1383de4275bda651c9d33c2e5d2c0d50c287a3643af49b95ff4"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/A5-dispersion-profile/profiles.tsv",
+      "kind": "result",
+      "bytes": 34090,
+      "sha256": "98ed814e79d5d01f4ed80e35a1fae0751d7e84ee62ae117eaafe8af47bb8a3ed"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/A5-dispersion-profile/summary.tsv",
+      "kind": "result",
+      "bytes": 2024,
+      "sha256": "2177619e31b2835b5d607e0cf20e37371a2b94cefd25c11792db91d67e112f0f"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/bucket-intervals.tsv",
+      "kind": "result",
+      "bytes": 4143,
+      "sha256": "957bdd6caf4b3e1eaf81ba5e90a1880556a37f1f9d12b995dedc3353df716b9d"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/dispersion-learning.json",
+      "kind": "result",
+      "bytes": 6559,
+      "sha256": "128575342a40cdb8f0f4169cd3f388f41a37d13c9cc677b30fbfaa9860f0335f"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/metrics.tsv",
+      "kind": "result",
+      "bytes": 118041,
+      "sha256": "48514dbccbb8ddd7fcc7401ee8f014d95eefbd94909b0e925f7578351a88b732"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/paired-intervals.tsv",
+      "kind": "result",
+      "bytes": 86983,
+      "sha256": "f5af593e34b9461918cfff3adcb9f05d34da8f9d6e25f77aaf6d301323845fcd"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/scores/A4-discrete__kuairand_random__matched_discrete_d2__20260915__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 1867,
+      "sha256": "3d835d3288504ac42083ffe4ee9c214395d684de201f0c9a914382e34f2f01e4"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/scores/A4-discrete__kuairand_random__matched_discrete_d2__20260916__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 1866,
+      "sha256": "f9bce0fab0eb4c74b7390b8456a0881dcd3ff59f94cc26c2399601ab542248c2"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/scores/A4-discrete__kuairand_random__matched_discrete_d2__20260917__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 1866,
+      "sha256": "6848270b9893d37a3916b21dc9abe6c16dbd03ecccfad4fe5be37d797e54a4a3"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/scores/A4-discrete__kuairand_standard__matched_discrete_d2__20260915__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 9812,
+      "sha256": "e20c8b070c317fe7beda30019abd9a7264f051b81f162632cbecb9f6b3c9511b"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/scores/A4-discrete__kuairand_standard__matched_discrete_d2__20260916__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 9812,
+      "sha256": "23c7d3abccf513d5bafa2a3b3b08b8eebd5bdfb7ef3beb79007f47cb9785b1dd"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/scores/A4-discrete__kuairand_standard__matched_discrete_d2__20260917__dimensions-2__components-4.json",
+      "kind": "result",
+      "bytes": 9811,
+      "sha256": "d71e7f4dfc2bf825b4084897598cb9586263c76637cfc0254cbe4ef5ef7408e3"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/scores/A4__kuairand_random__joint_gaussian__20260915__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 1836,
+      "sha256": "eb059f8b5293ab241e989a5fc8780f61e4154b6813f6c38932bbea7e9e869294"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/scores/A4__kuairand_random__joint_gaussian__20260916__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 1838,
+      "sha256": "8d4b886be1ac276981d67b1c062e5adbe893ffc419151239b0882a5b9cc220da"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/scores/A4__kuairand_random__joint_gaussian__20260917__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 1836,
+      "sha256": "421dd29331b4254f0a74688451d08d9dff9cd317d036640ad66e75abb6889ee7"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/scores/A4__kuairand_standard__joint_gaussian__20260915__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 9776,
+      "sha256": "562d9095e0dce81e0db31050b5e13c7bef23e793a459c915ecb2d10330e88cd5"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/scores/A4__kuairand_standard__joint_gaussian__20260916__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 9778,
+      "sha256": "21ff979d79432a771311aff70005c2da5d3000b4004a6a0aa026a3464edaf4b3"
+    },
+    {
+      "path": "experiments/gaussian_population/results/arxiv/training/scores/A4__kuairand_standard__joint_gaussian__20260917__dimensions-2__quadrature-7.json",
+      "kind": "result",
+      "bytes": 9784,
+      "sha256": "341d37b27c44f43c648c3338b4a7de9aa386b2272f8a3723f60cef43d4be1fa9"
+    },
+    {
+      "path": "experiments/prelaunch/campaign_spec.json",
+      "kind": "input",
+      "bytes": 2287,
+      "sha256": "c6775538b5271c1ad42d875c8cabc887ba1d50fd53936bf5c381b7436f8afa2e"
+    },
+    {
+      "path": "experiments/prelaunch/results/campaign/campaign-plot-data.json",
+      "kind": "result",
+      "bytes": 3597,
+      "sha256": "fc6f014d211a15c5f4ebad021ab1f1e3c25ea58c3c988f33f259dd4c8c21f773"
+    },
+    {
+      "path": "experiments/prelaunch/results/campaign/note_predictions.json",
+      "kind": "result",
+      "bytes": 1166,
+      "sha256": "ac86d805315f5b9bc4fe40a391677c0f589b6e54517d07b27be3747faebab1b8"
+    },
+    {
+      "path": "experiments/prelaunch/results/campaign/scenario_kpis.csv",
+      "kind": "result",
+      "bytes": 1176,
+      "sha256": "3df3e12f8f117939989ec73e577b460052f3cef86d5820c781f29d09c791f613"
+    },
+    {
+      "path": "experiments/prelaunch/results/campaign/scenario_manifest.json",
+      "kind": "result",
+      "bytes": 1475,
+      "sha256": "b75796b16d5da21648cf609877065ca4cdfcacb9f387d7837a7d4394501d2abb"
+    },
+    {
+      "path": "experiments/prelaunch/results/campaign/scenario_results.json",
+      "kind": "result",
+      "bytes": 73152,
+      "sha256": "dd7d5ad249dae178fe7cda4a04bb2054035728908b5af368623ce1458456323f"
+    },
+    {
+      "path": "experiments/prelaunch/results/campaign/scenario_trajectories.csv",
+      "kind": "result",
+      "bytes": 99888,
+      "sha256": "ebb90f18f12c274922246594ea33d768b132c7344e516c3ab906349c53ad3587"
+    },
+    {
+      "path": "experiments/prelaunch/results/kuairand-response/calibration_bins.csv",
+      "kind": "result",
+      "bytes": 14127,
+      "sha256": "5a74bbc0dc295b58b46711c131cddb187f6eca04324d5485a8ecd97aaea8a88f"
+    },
+    {
+      "path": "experiments/prelaunch/results/kuairand-response/coefficients.csv",
+      "kind": "result",
+      "bytes": 2868,
+      "sha256": "bdc08bc1b6ee8ef6c6ded3bacaeb8d73bbc9169186849faa7a4c59717fa58d4f"
+    },
+    {
+      "path": "experiments/prelaunch/results/kuairand-response/cold_start_metrics.csv",
+      "kind": "result",
+      "bytes": 2993,
+      "sha256": "a1b09fb0233d2f7c2b227111dc1f91f24b8168a344bf76758423790be0fac519"
+    },
+    {
+      "path": "experiments/prelaunch/results/kuairand-response/metrics.csv",
+      "kind": "result",
+      "bytes": 3876,
+      "sha256": "d5acffcd5f2e0be4552131247cbba15dabb00d32d2caf193253077ed3cc2a4c6"
+    },
+    {
+      "path": "experiments/prelaunch/results/kuairand-response/protocol.json",
+      "kind": "result",
+      "bytes": 7589,
+      "sha256": "6015875ff98a4be178ac077bb95e44e8f250a6cbbd1aad338f3c366c4da9d80b"
+    },
+    {
+      "path": "experiments/prelaunch/results/kuairand-response/splits.json",
+      "kind": "result",
+      "bytes": 1502,
+      "sha256": "c31d13688c81ebe38c1efa5efd2015cdac5764df3c2ab798368fdd07f6bd0f08"
+    },
+    {
+      "path": "experiments/prelaunch/results/mechanisms/mechanism_means.csv",
+      "kind": "result",
+      "bytes": 12571,
+      "sha256": "cf8af871515c8d339faa75e3fa4eb2969a72ffb734253713c44de1432640d39a"
+    },
+    {
+      "path": "experiments/prelaunch/results/mechanisms/mechanism_paired_contrasts.csv",
+      "kind": "result",
+      "bytes": 25896,
+      "sha256": "117e5cfe8386cb7ae51083b4a0ee181da3210aefa17dfd7d1f6715a3c1e6e6bd"
+    },
+    {
+      "path": "experiments/prelaunch/results/mechanisms/propagation_means.csv",
+      "kind": "result",
+      "bytes": 2708,
+      "sha256": "4332945c28ef239cafab26ae8d5855d378e8fe4051ac5a5dcc4d2a8678a7f96f"
+    },
+    {
+      "path": "experiments/prelaunch/results/mechanisms/propagation_metrics.csv",
+      "kind": "result",
+      "bytes": 69748,
+      "sha256": "9b6d651d17ef8ecb1043d36ef7205eefe7292c5e8713af4710a897b6883ccf4d"
+    },
+    {
+      "path": "experiments/prelaunch/results/mechanisms/rollouts.csv",
+      "kind": "result",
+      "bytes": 334814,
+      "sha256": "681beac7a20c3274ebcd14c06936da4af1a108dc1661a94a8528dad5d22f5272"
+    },
+    {
+      "path": "experiments/prelaunch/results/mechanisms/run_summary.json",
+      "kind": "result",
+      "bytes": 575,
+      "sha256": "074fcda0dc77ad6937f258f20b7e8b30fc6e1eaa4a44c8649a0000a21b2ba282"
+    },
+    {
+      "path": "experiments/prelaunch/results/mechanisms/segment_daily_share_means.csv",
+      "kind": "result",
+      "bytes": 733413,
+      "sha256": "77302fbf7a319a57add79d746ff5b1d81fe0395354b205efd6eff5e7459cdacb"
+    },
+    {
+      "path": "experiments/prelaunch/results/mechanisms/segment_trajectories.npz",
+      "kind": "result",
+      "bytes": 7988971,
+      "sha256": "5fcfdeb803484820362208cb6972f94003d502deaa75c8964291a3a8e4242b6d"
+    },
+    {
+      "path": "experiments/prelaunch/results/mechanisms/sensitivity_means.csv",
+      "kind": "result",
+      "bytes": 10038,
+      "sha256": "61d2edf8c5e2e04a94e06e28f2c006cfb08c428cce3f58ae4ea2b3794716c1f6"
+    },
+    {
+      "path": "experiments/prelaunch/results/mechanisms/sensitivity_rankings.csv",
+      "kind": "result",
+      "bytes": 1576,
+      "sha256": "6593fc85ba56dc6e4782b0a25fb16ac173818af60f3eba3209432d660b1d1602"
+    },
+    {
+      "path": "experiments/prelaunch/results/mechanisms/sensitivity_rollouts.csv",
+      "kind": "result",
+      "bytes": 235992,
+      "sha256": "868aade37775ccf8956324e5c92f7b7105bfc7105ccc905927cb02ea555cd6b3"
+    },
+    {
+      "path": "experiments/prelaunch/results/ope/kuairand_pool.json",
+      "kind": "result",
+      "bytes": 5669,
+      "sha256": "8c725e4aea589bf66265c1e441126fffae94902eb331de049bbc6f691066c299"
+    },
+    {
+      "path": "experiments/prelaunch/results/ope/summary.csv",
+      "kind": "result",
+      "bytes": 7203,
+      "sha256": "0ad69d94cbabd2e78397bc6e14f521aaad57d524362f4ae3a221057d068b76f6"
+    },
+    {
+      "path": "experiments/prelaunch/results/paid-campaign/evaluation.json",
+      "kind": "result",
+      "bytes": 19961,
+      "sha256": "3a9ff4bf639cc9ac1a36eb87027a9e04394d7d06d9ae8dd6b92c2db58ceb8cbc"
+    },
+    {
+      "path": "experiments/prelaunch/results/paid-campaign/paired_errors.json",
+      "kind": "result",
+      "bytes": 4315,
+      "sha256": "b5f55cd5efab449b3338a7dcafda3b61b06a0f792417b79656e7bb40156f3f6e"
+    },
+    {
+      "path": "experiments/prelaunch/results/simulator-baselines/baseline_errors.csv",
+      "kind": "result",
+      "bytes": 4559,
+      "sha256": "24a16a2901629b56fb6a6af5be30025bef3068f6a716bf8b71a4fada16e31640"
+    },
+    {
+      "path": "experiments/prelaunch/results/simulator-baselines/rankings.csv",
+      "kind": "result",
+      "bytes": 1256,
+      "sha256": "fc329c1acfcf49c404616f30699d7ae80baec4d19fff75dc834ae66455b76413"
+    },
+    {
+      "path": "experiments/prelaunch/results/simulator-baselines/segment_daily_means.csv",
+      "kind": "result",
+      "bytes": 661511,
+      "sha256": "3134fa299670e0be5d3b4894d62bca23fc0888e302b34197d6fa0b5ddbfa7bc5"
+    },
+    {
+      "path": "experiments/prelaunch/results/simulator-baselines/segment_distributions.csv",
+      "kind": "result",
+      "bytes": 52679,
+      "sha256": "28267a0265ca23d64e768ed73067be21bc5f9220894b2aedd8ef6231cadbc356"
+    },
+    {
+      "path": "experiments/prelaunch/results/simulator-baselines/segment_tv_summary.csv",
+      "kind": "result",
+      "bytes": 3576,
+      "sha256": "af6c8dc311f54e25f7a06a90654e4ee3c758bb145d8f4f43b28f0a9e523a7b47"
+    },
+    {
+      "path": "experiments/prelaunch/results/simulator-baselines/simulator_per_seed.csv",
+      "kind": "result",
+      "bytes": 56526,
+      "sha256": "bfe706b552ed88cb7710aa34651c8160e4776e7985ff1c63e21ecc6db9652b3a"
+    },
+    {
+      "path": "experiments/prelaunch/results/simulator-baselines/synthetic_marginals.csv",
+      "kind": "result",
+      "bytes": 6752,
+      "sha256": "91f2c6a21dd7805434adb05fe3579b5913f99f4c520e7db63dcfa9788c3074d9"
+    },
+    {
+      "path": "experiments/prelaunch/results/simulator-baselines/timing_summary.csv",
+      "kind": "result",
+      "bytes": 2078,
+      "sha256": "409b70e8ae5a39204a19041f8c92e5f868cded4a15094ca10318a96da88ef5e8"
+    },
+    {
+      "path": "experiments/prelaunch/results/snapshot/scenarios.jsonl",
+      "kind": "result",
+      "bytes": 1958268,
+      "sha256": "7d1f2943d4908a3a820abdea734372424c2622322de648b890b83b6593d837fa"
+    },
+    {
+      "path": "experiments/prelaunch/results/snapshot/summary.json",
+      "kind": "result",
+      "bytes": 316,
+      "sha256": "c7df4cca14c5f55075063be4d1df8f9956e33e8055876de85813d8e2eeb019f2"
     }
   ]
 }
