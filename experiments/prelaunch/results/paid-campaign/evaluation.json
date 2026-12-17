@@ -1,0 +1,778 @@
+{
+  "sample": {
+    "training_rows": 985,
+    "training_creatives": 457,
+    "test_rows": 530,
+    "test_creatives": 313,
+    "test_adgroup_days": 76,
+    "test_positive_spend_market_combinations": 1,
+    "bootstrap_replicates": 2000
+  },
+  "C1": [
+    {
+      "target": "engaged_view",
+      "model": "L0",
+      "level": "creative",
+      "groups": 313,
+      "actual_total": 89521.0,
+      "predicted_total": 183736.33918246732,
+      "mae": 301.4138076568359,
+      "mae_ci95": [
+        208.3948936634298,
+        411.374187821026
+      ],
+      "relative_absolute_error": 1.0538591145830547,
+      "relative_absolute_error_ci95": [
+        0.8710634189716308,
+        1.2831825383331839
+      ],
+      "total_ratio": 2.0524384131373345,
+      "total_ratio_ci95": [
+        1.8703170525043524,
+        2.2814727725959756
+      ],
+      "spearman": 0.9822250891946802,
+      "spearman_ci95": [
+        0.9747450826605532,
+        0.9866796013408705
+      ]
+    },
+    {
+      "target": "engaged_view",
+      "model": "L0",
+      "level": "adgroup_day",
+      "groups": 76,
+      "actual_total": 89521.0,
+      "predicted_total": 183736.33918246735,
+      "mae": 1240.8860418745699,
+      "mae_ci95": [
+        1025.3950180878392,
+        2119.35851716744
+      ],
+      "relative_absolute_error": 1.0534661049638332,
+      "relative_absolute_error_ci95": [
+        0.871641961481745,
+        1.2824445425590822
+      ],
+      "total_ratio": 2.0524384131373345,
+      "total_ratio_ci95": [
+        1.8703170525043524,
+        2.281472772595976
+      ]
+    },
+    {
+      "target": "engaged_view",
+      "model": "L1",
+      "level": "creative",
+      "groups": 313,
+      "actual_total": 89521.0,
+      "predicted_total": 97476.63194098294,
+      "mae": 70.54257616086616,
+      "mae_ci95": [
+        44.3914993153811,
+        104.80248418401358
+      ],
+      "relative_absolute_error": 0.24664409846126728,
+      "relative_absolute_error_ci95": [
+        0.18328144248051373,
+        0.3307706842192193
+      ],
+      "total_ratio": 1.0888688904389243,
+      "total_ratio_ci95": [
+        0.9922490442070789,
+        1.2103772325454765
+      ],
+      "spearman": 0.9822222579619906,
+      "spearman_ci95": [
+        0.9747719465958197,
+        0.9866626979178815
+      ]
+    },
+    {
+      "target": "engaged_view",
+      "model": "L1",
+      "level": "adgroup_day",
+      "groups": 76,
+      "actual_total": 89521.0,
+      "predicted_total": 97476.63194098296,
+      "mae": 235.98575468678678,
+      "mae_ci95": [
+        171.20897193321926,
+        481.54694016325357
+      ],
+      "relative_absolute_error": 0.20034313017276165,
+      "relative_absolute_error_ci95": [
+        0.13974293613300562,
+        0.30117471316629074
+      ],
+      "total_ratio": 1.0888688904389245,
+      "total_ratio_ci95": [
+        0.9922490442070789,
+        1.2103772325454762
+      ]
+    },
+    {
+      "target": "engaged_view",
+      "model": "P",
+      "level": "creative",
+      "groups": 313,
+      "actual_total": 89521.0,
+      "predicted_total": 112974.20162486637,
+      "mae": 96.2328957449335,
+      "mae_ci95": [
+        61.925530700676205,
+        139.13353032727665
+      ],
+      "relative_absolute_error": 0.33646738048239166,
+      "relative_absolute_error_ci95": [
+        0.2475692882835969,
+        0.44436337496512557
+      ],
+      "total_ratio": 1.2619854740772152,
+      "total_ratio_ci95": [
+        1.1464114329762398,
+        1.392332298663532
+      ],
+      "spearman": 0.9801191858078516,
+      "spearman_ci95": [
+        0.9724954596313474,
+        0.9846233696539033
+      ]
+    },
+    {
+      "target": "engaged_view",
+      "model": "P",
+      "level": "adgroup_day",
+      "groups": 76,
+      "actual_total": 89521.0,
+      "predicted_total": 112974.20162486639,
+      "mae": 316.39381291853607,
+      "mae_ci95": [
+        237.74426176445405,
+        627.9100370852094
+      ],
+      "relative_absolute_error": 0.26860658149270833,
+      "relative_absolute_error_ci95": [
+        0.19219738967635341,
+        0.40100375803305377
+      ],
+      "total_ratio": 1.2619854740772152,
+      "total_ratio_ci95": [
+        1.1464114329762396,
+        1.392332298663532
+      ]
+    },
+    {
+      "target": "engaged_view",
+      "model": "R",
+      "level": "creative",
+      "groups": 313,
+      "actual_total": 89521.0,
+      "predicted_total": 96909.38365636628,
+      "mae": 73.19899341596557,
+      "mae_ci95": [
+        46.091828660666756,
+        107.71017796668177
+      ],
+      "relative_absolute_error": 0.25593195941954655,
+      "relative_absolute_error_ci95": [
+        0.19325499459148032,
+        0.3421385778390096
+      ],
+      "total_ratio": 1.0825324075509242,
+      "total_ratio_ci95": [
+        0.9822140957438363,
+        1.2079860302670804
+      ],
+      "spearman": 0.9816910841804721,
+      "spearman_ci95": [
+        0.9738517723646577,
+        0.9863480699814356
+      ]
+    },
+    {
+      "target": "engaged_view",
+      "model": "R",
+      "level": "adgroup_day",
+      "groups": 76,
+      "actual_total": 89521.0,
+      "predicted_total": 96909.38365636625,
+      "mae": 242.8275141227331,
+      "mae_ci95": [
+        175.00587483001985,
+        488.71927955904584
+      ],
+      "relative_absolute_error": 0.2061515295107038,
+      "relative_absolute_error_ci95": [
+        0.14561339441835222,
+        0.306080804994163
+      ],
+      "total_ratio": 1.0825324075509237,
+      "total_ratio_ci95": [
+        0.9822140957438366,
+        1.2079860302670804
+      ]
+    },
+    {
+      "target": "engaged_view",
+      "model": "R+P",
+      "level": "creative",
+      "groups": 313,
+      "actual_total": 89521.0,
+      "predicted_total": 106720.25335914425,
+      "mae": 83.00667678021274,
+      "mae_ci95": [
+        53.5296215369527,
+        121.87451606787222
+      ],
+      "relative_absolute_error": 0.29022340939228325,
+      "relative_absolute_error_ci95": [
+        0.20679110082279667,
+        0.39443564269517123
+      ],
+      "total_ratio": 1.1921253489029864,
+      "total_ratio_ci95": [
+        1.0819202760399929,
+        1.318327696433647
+      ],
+      "spearman": 0.9810525374652074,
+      "spearman_ci95": [
+        0.9733014318522929,
+        0.985577102053217
+      ]
+    },
+    {
+      "target": "engaged_view",
+      "model": "R+P",
+      "level": "adgroup_day",
+      "groups": 76,
+      "actual_total": 89521.0,
+      "predicted_total": 106720.25335914423,
+      "mae": 281.46076572661843,
+      "mae_ci95": [
+        197.77362158579382,
+        545.9712538044396
+      ],
+      "relative_absolute_error": 0.23894972347519577,
+      "relative_absolute_error_ci95": [
+        0.16100842098928142,
+        0.35297842781469163
+      ],
+      "total_ratio": 1.1921253489029862,
+      "total_ratio_ci95": [
+        1.0819202760399926,
+        1.318327696433647
+      ]
+    },
+    {
+      "target": "likes",
+      "model": "L0",
+      "level": "creative",
+      "groups": 313,
+      "actual_total": 866.0,
+      "predicted_total": 1321.1492079807642,
+      "mae": 2.1108096834532635,
+      "mae_ci95": [
+        1.4567179588886194,
+        2.9396257205592615
+      ],
+      "relative_absolute_error": 0.7629138925183274,
+      "relative_absolute_error_ci95": [
+        0.5363777263859503,
+        1.1089532383351366
+      ],
+      "total_ratio": 1.525576452633677,
+      "total_ratio_ci95": [
+        1.2613609362647553,
+        1.8896010014892402
+      ],
+      "spearman": 0.8308500532481649,
+      "spearman_ci95": [
+        0.7860254368938372,
+        0.8657190283040778
+      ]
+    },
+    {
+      "target": "likes",
+      "model": "L0",
+      "level": "adgroup_day",
+      "groups": 76,
+      "actual_total": 866.0,
+      "predicted_total": 1321.1492079807645,
+      "mae": 6.022580059296388,
+      "mae_ci95": [
+        4.648617981840583,
+        12.277714548322098
+      ],
+      "relative_absolute_error": 0.5285405132869809,
+      "relative_absolute_error_ci95": [
+        0.33785661627769326,
+        0.9211410455031925
+      ],
+      "total_ratio": 1.5255764526336772,
+      "total_ratio_ci95": [
+        1.2613609362647553,
+        1.8896010014892402
+      ]
+    },
+    {
+      "target": "likes",
+      "model": "L1",
+      "level": "creative",
+      "groups": 313,
+      "actual_total": 866.0,
+      "predicted_total": 805.9610208354103,
+      "mae": 1.528690771069748,
+      "mae_ci95": [
+        1.023772383884718,
+        2.1911753436551162
+      ],
+      "relative_absolute_error": 0.5525175650633154,
+      "relative_absolute_error_ci95": [
+        0.45570304637577425,
+        0.6911893596103829
+      ],
+      "total_ratio": 0.9306709247522059,
+      "total_ratio_ci95": [
+        0.7694874596243582,
+        1.1527424328244804
+      ],
+      "spearman": 0.8309040042538927,
+      "spearman_ci95": [
+        0.7861230151246215,
+        0.8655921880454518
+      ]
+    },
+    {
+      "target": "likes",
+      "model": "L1",
+      "level": "adgroup_day",
+      "groups": 76,
+      "actual_total": 866.0,
+      "predicted_total": 805.9610208354102,
+      "mae": 3.9849925756470728,
+      "mae_ci95": [
+        2.79904040613242,
+        8.633040896106083
+      ],
+      "relative_absolute_error": 0.3497222121814983,
+      "relative_absolute_error_ci95": [
+        0.2623499057236834,
+        0.5168883610690245
+      ],
+      "total_ratio": 0.9306709247522057,
+      "total_ratio_ci95": [
+        0.7694874596243582,
+        1.1527424328244804
+      ]
+    },
+    {
+      "target": "likes",
+      "model": "P",
+      "level": "creative",
+      "groups": 313,
+      "actual_total": 866.0,
+      "predicted_total": 944.5372306867524,
+      "mae": 1.6800592109516177,
+      "mae_ci95": [
+        1.2003246828175098,
+        2.2231711079544154
+      ],
+      "relative_absolute_error": 0.6072269434501805,
+      "relative_absolute_error_ci95": [
+        0.4791956272746272,
+        0.7952149316389499
+      ],
+      "total_ratio": 1.0906896428253492,
+      "total_ratio_ci95": [
+        0.9193742070648635,
+        1.3189929626494261
+      ],
+      "spearman": 0.8156102513497456,
+      "spearman_ci95": [
+        0.7677580991692472,
+        0.8519552648025315
+      ]
+    },
+    {
+      "target": "likes",
+      "model": "P",
+      "level": "adgroup_day",
+      "groups": 76,
+      "actual_total": 866.0,
+      "predicted_total": 944.5372306867525,
+      "mae": 3.9598888008284168,
+      "mae_ci95": [
+        2.9483537648394997,
+        8.197512759056277
+      ],
+      "relative_absolute_error": 0.3475191095415239,
+      "relative_absolute_error_ci95": [
+        0.24422737572220565,
+        0.5643624131059708
+      ],
+      "total_ratio": 1.0906896428253494,
+      "total_ratio_ci95": [
+        0.9193742070648635,
+        1.3189929626494263
+      ]
+    },
+    {
+      "target": "likes",
+      "model": "R",
+      "level": "creative",
+      "groups": 313,
+      "actual_total": 866.0,
+      "predicted_total": 798.0760411615875,
+      "mae": 1.5554246477798646,
+      "mae_ci95": [
+        1.0368962674095026,
+        2.2205536773875454
+      ],
+      "relative_absolute_error": 0.5621800401329071,
+      "relative_absolute_error_ci95": [
+        0.4660300272206004,
+        0.696719245785543
+      ],
+      "total_ratio": 0.9215658673921333,
+      "total_ratio_ci95": [
+        0.7569197217534439,
+        1.143551892701819
+      ],
+      "spearman": 0.8325895590927433,
+      "spearman_ci95": [
+        0.7888696050089455,
+        0.8668482317148182
+      ]
+    },
+    {
+      "target": "likes",
+      "model": "R",
+      "level": "adgroup_day",
+      "groups": 76,
+      "actual_total": 866.0,
+      "predicted_total": 798.0760411615876,
+      "mae": 4.074196213937929,
+      "mae_ci95": [
+        2.8320226675828186,
+        8.780947073231777
+      ],
+      "relative_absolute_error": 0.35755070699686214,
+      "relative_absolute_error_ci95": [
+        0.26692960046523356,
+        0.519282772866671
+      ],
+      "total_ratio": 0.9215658673921334,
+      "total_ratio_ci95": [
+        0.7569197217534439,
+        1.1435518927018191
+      ]
+    },
+    {
+      "target": "likes",
+      "model": "R+P",
+      "level": "creative",
+      "groups": 313,
+      "actual_total": 866.0,
+      "predicted_total": 933.173786460149,
+      "mae": 1.6897957022824337,
+      "mae_ci95": [
+        1.1919318901656415,
+        2.2582114388889694
+      ],
+      "relative_absolute_error": 0.6107460217256371,
+      "relative_absolute_error_ci95": [
+        0.48260061368289964,
+        0.7966121507069759
+      ],
+      "total_ratio": 1.07756788274844,
+      "total_ratio_ci95": [
+        0.9003570062817703,
+        1.3132755533386673
+      ],
+      "spearman": 0.8153131853818736,
+      "spearman_ci95": [
+        0.7677142388913908,
+        0.8517087159885843
+      ]
+    },
+    {
+      "target": "likes",
+      "model": "R+P",
+      "level": "adgroup_day",
+      "groups": 76,
+      "actual_total": 866.0,
+      "predicted_total": 933.1737864601487,
+      "mae": 4.106347166611815,
+      "mae_ci95": [
+        2.971179051185659,
+        8.55481668622164
+      ],
+      "relative_absolute_error": 0.3603722686633926,
+      "relative_absolute_error_ci95": [
+        0.2540466927236537,
+        0.5772287517131481
+      ],
+      "total_ratio": 1.0775678827484396,
+      "total_ratio_ci95": [
+        0.9003570062817704,
+        1.3132755533386673
+      ]
+    },
+    {
+      "target": "video_watched_2s",
+      "model": "L0",
+      "level": "creative",
+      "groups": 313,
+      "actual_total": 166289.0,
+      "predicted_total": 337938.37548870256,
+      "mae": 559.260804525868,
+      "mae_ci95": [
+        369.62310689490323,
+        791.0496615389499
+      ],
+      "relative_absolute_error": 1.0526771573381084,
+      "relative_absolute_error_ci95": [
+        0.8303906961046593,
+        1.2758441470187079
+      ],
+      "total_ratio": 2.03223529811775,
+      "total_ratio_ci95": [
+        1.8027330635149108,
+        2.260599078773595
+      ],
+      "spearman": 0.9733696208545897,
+      "spearman_ci95": [
+        0.9634494787455113,
+        0.9792152734505798
+      ]
+    },
+    {
+      "target": "video_watched_2s",
+      "model": "L0",
+      "level": "adgroup_day",
+      "groups": 76,
+      "actual_total": 166289.0,
+      "predicted_total": 337938.37548870256,
+      "mae": 2261.252574774983,
+      "mae_ci95": [
+        1757.9743277970788,
+        3944.947013614884
+      ],
+      "relative_absolute_error": 1.0334730239697074,
+      "relative_absolute_error_ci95": [
+        0.8049095152884254,
+        1.2613736137935685
+      ],
+      "total_ratio": 2.03223529811775,
+      "total_ratio_ci95": [
+        1.8027330635149108,
+        2.2605990787735952
+      ]
+    },
+    {
+      "target": "video_watched_2s",
+      "model": "L1",
+      "level": "creative",
+      "groups": 313,
+      "actual_total": 166289.0,
+      "predicted_total": 157651.33386501845,
+      "mae": 166.45772259350645,
+      "mae_ci95": [
+        118.5541493733643,
+        225.55241927341538
+      ],
+      "relative_absolute_error": 0.3133175806683997,
+      "relative_absolute_error_ci95": [
+        0.25684854466413387,
+        0.3806198781081735
+      ],
+      "total_ratio": 0.9480562987631078,
+      "total_ratio_ci95": [
+        0.8409914134631855,
+        1.0545900849150627
+      ],
+      "spearman": 0.9733598313753489,
+      "spearman_ci95": [
+        0.963438080854697,
+        0.9792054431151671
+      ]
+    },
+    {
+      "target": "video_watched_2s",
+      "model": "L1",
+      "level": "adgroup_day",
+      "groups": 76,
+      "actual_total": 166289.0,
+      "predicted_total": 157651.33386501842,
+      "mae": 408.2098638956077,
+      "mae_ci95": [
+        338.21309500073585,
+        859.8088164599577
+      ],
+      "relative_absolute_error": 0.18656645752915818,
+      "relative_absolute_error_ci95": [
+        0.1447848509274468,
+        0.2843042011910233
+      ],
+      "total_ratio": 0.9480562987631077,
+      "total_ratio_ci95": [
+        0.8409914134631856,
+        1.0545900849150627
+      ]
+    },
+    {
+      "target": "video_watched_2s",
+      "model": "P",
+      "level": "creative",
+      "groups": 313,
+      "actual_total": 166289.0,
+      "predicted_total": 206992.37726880022,
+      "mae": 246.69193934790044,
+      "mae_ci95": [
+        152.8902874965367,
+        365.63010930883263
+      ],
+      "relative_absolute_error": 0.4643396557552985,
+      "relative_absolute_error_ci95": [
+        0.3362287715495835,
+        0.604647781415549
+      ],
+      "total_ratio": 1.2447749235896555,
+      "total_ratio_ci95": [
+        1.0640769222154856,
+        1.4314317610808687
+      ],
+      "spearman": 0.9718023002297681,
+      "spearman_ci95": [
+        0.9622491489274827,
+        0.977305565116141
+      ]
+    },
+    {
+      "target": "video_watched_2s",
+      "model": "P",
+      "level": "adgroup_day",
+      "groups": 76,
+      "actual_total": 166289.0,
+      "predicted_total": 206992.37726880025,
+      "mae": 762.3801360463542,
+      "mae_ci95": [
+        453.4465420016408,
+        1563.0583311413075
+      ],
+      "relative_absolute_error": 0.348434895510364,
+      "relative_absolute_error_ci95": [
+        0.20837087726885772,
+        0.5062245391694941
+      ],
+      "total_ratio": 1.2447749235896557,
+      "total_ratio_ci95": [
+        1.0640769222154856,
+        1.4314317610808687
+      ]
+    },
+    {
+      "target": "video_watched_2s",
+      "model": "R",
+      "level": "creative",
+      "groups": 313,
+      "actual_total": 166289.0,
+      "predicted_total": 156920.05001015018,
+      "mae": 168.1454340820323,
+      "mae_ci95": [
+        120.59427780371361,
+        227.96798555752204
+      ],
+      "relative_absolute_error": 0.3164943012927861,
+      "relative_absolute_error_ci95": [
+        0.25747055552527365,
+        0.3849576851189814
+      ],
+      "total_ratio": 0.9436586305176541,
+      "total_ratio_ci95": [
+        0.837407632757114,
+        1.050417330383176
+      ],
+      "spearman": 0.9730455339006607,
+      "spearman_ci95": [
+        0.9629614669193837,
+        0.9790922068214091
+      ]
+    },
+    {
+      "target": "video_watched_2s",
+      "model": "R",
+      "level": "adgroup_day",
+      "groups": 76,
+      "actual_total": 166289.0,
+      "predicted_total": 156920.05001015015,
+      "mae": 402.9908818529975,
+      "mae_ci95": [
+        337.14579598607025,
+        858.3422851858222
+      ],
+      "relative_absolute_error": 0.18418119671672697,
+      "relative_absolute_error_ci95": [
+        0.14208660053230993,
+        0.2858248036330151
+      ],
+      "total_ratio": 0.943658630517654,
+      "total_ratio_ci95": [
+        0.837407632757114,
+        1.050417330383176
+      ]
+    },
+    {
+      "target": "video_watched_2s",
+      "model": "R+P",
+      "level": "creative",
+      "groups": 313,
+      "actual_total": 166289.0,
+      "predicted_total": 180075.71569776835,
+      "mae": 192.0049762401636,
+      "mae_ci95": [
+        127.2639328258195,
+        274.4789134419807
+      ],
+      "relative_absolute_error": 0.3614042874944897,
+      "relative_absolute_error_ci95": [
+        0.2805770912715098,
+        0.45407278046769073
+      ],
+      "total_ratio": 1.08290816408643,
+      "total_ratio_ci95": [
+        0.9475431863235775,
+        1.2229328119713816
+      ],
+      "spearman": 0.9740966368330655,
+      "spearman_ci95": [
+        0.9644234048182659,
+        0.9797201314013305
+      ]
+    },
+    {
+      "target": "video_watched_2s",
+      "model": "R+P",
+      "level": "adgroup_day",
+      "groups": 76,
+      "actual_total": 166289.0,
+      "predicted_total": 180075.71569776832,
+      "mae": 530.2362464358779,
+      "mae_ci95": [
+        351.834622629913,
+        1112.2063156222687
+      ],
+      "relative_absolute_error": 0.24233686370792246,
+      "relative_absolute_error_ci95": [
+        0.1589419741122302,
+        0.36028485853811154
+      ],
+      "total_ratio": 1.0829081640864298,
+      "total_ratio_ci95": [
+        0.9475431863235775,
+        1.222932811971382
+      ]
+    }
+  ]
+}

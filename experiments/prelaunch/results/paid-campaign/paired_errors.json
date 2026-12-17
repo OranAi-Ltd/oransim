@@ -1,0 +1,142 @@
+{
+  "level": "creative",
+  "bootstrap_replicates": 2000,
+  "seed": 42,
+  "contrasts": [
+    {
+      "target": "engaged_view",
+      "other_model": "L0",
+      "creatives": 313,
+      "relative_absolute_error_other_minus_rollout": 0.7979271551635081,
+      "relative_absolute_error_diff_ci95": [
+        0.644894500793436,
+        0.9639369818282241
+      ],
+      "abs_total_ratio_minus_one_other_minus_rollout": 0.9699060055864104,
+      "abs_total_ratio_minus_one_diff_ci95": [
+        0.854391299565068,
+        1.0749226151277886
+      ]
+    },
+    {
+      "target": "engaged_view",
+      "other_model": "L1",
+      "creatives": 313,
+      "relative_absolute_error_other_minus_rollout": -0.00928786095827927,
+      "relative_absolute_error_diff_ci95": [
+        -0.022359400239445933,
+        0.0048006323771108755
+      ],
+      "abs_total_ratio_minus_one_other_minus_rollout": 0.00633648288800015,
+      "abs_total_ratio_minus_one_diff_ci95": [
+        -0.01152961279776013,
+        0.017917336589701467
+      ]
+    },
+    {
+      "target": "engaged_view",
+      "other_model": "P",
+      "creatives": 313,
+      "relative_absolute_error_other_minus_rollout": 0.08053542106284511,
+      "relative_absolute_error_diff_ci95": [
+        0.017945344271612675,
+        0.15216679627962992
+      ],
+      "abs_total_ratio_minus_one_other_minus_rollout": 0.179453066526291,
+      "abs_total_ratio_minus_one_diff_ci95": [
+        0.10905077881798694,
+        0.24117244546480524
+      ]
+    },
+    {
+      "target": "likes",
+      "other_model": "L0",
+      "creatives": 313,
+      "relative_absolute_error_other_minus_rollout": 0.2007338523854203,
+      "relative_absolute_error_diff_ci95": [
+        0.005344426137593955,
+        0.4579515387683292
+      ],
+      "abs_total_ratio_minus_one_other_minus_rollout": 0.44714232002581034,
+      "abs_total_ratio_minus_one_diff_ci95": [
+        -0.0027681690821914316,
+        0.7534037455470439
+      ]
+    },
+    {
+      "target": "likes",
+      "other_model": "L1",
+      "creatives": 313,
+      "relative_absolute_error_other_minus_rollout": -0.009662475069591725,
+      "relative_absolute_error_diff_ci95": [
+        -0.027130785923432345,
+        0.009987924919046442
+      ],
+      "abs_total_ratio_minus_one_other_minus_rollout": -0.00910505736007261,
+      "abs_total_ratio_minus_one_diff_ci95": [
+        -0.02331181801764451,
+        0.022429103469701308
+      ]
+    },
+    {
+      "target": "likes",
+      "other_model": "P",
+      "creatives": 313,
+      "relative_absolute_error_other_minus_rollout": 0.045046903317273346,
+      "relative_absolute_error_diff_ci95": [
+        -0.04534069858713684,
+        0.16363954024807195
+      ],
+      "abs_total_ratio_minus_one_other_minus_rollout": 0.012255510217482501,
+      "abs_total_ratio_minus_one_diff_ci95": [
+        -0.19129683479138357,
+        0.22449188902044587
+      ]
+    },
+    {
+      "target": "video_watched_2s",
+      "other_model": "L0",
+      "creatives": 313,
+      "relative_absolute_error_other_minus_rollout": 0.7361828560453223,
+      "relative_absolute_error_diff_ci95": [
+        0.5055088897429513,
+        0.9669155596816058
+      ],
+      "abs_total_ratio_minus_one_other_minus_rollout": 0.9758939286354041,
+      "abs_total_ratio_minus_one_diff_ci95": [
+        0.6478964557448225,
+        1.219169476472537
+      ]
+    },
+    {
+      "target": "video_watched_2s",
+      "other_model": "L1",
+      "creatives": 313,
+      "relative_absolute_error_other_minus_rollout": -0.0031767206243863977,
+      "relative_absolute_error_diff_ci95": [
+        -0.013492195841751129,
+        0.006805381234668972
+      ],
+      "abs_total_ratio_minus_one_other_minus_rollout": -0.004397668245453734,
+      "abs_total_ratio_minus_one_diff_ci95": [
+        -0.013051512785172581,
+        0.00899445928062462
+      ]
+    },
+    {
+      "target": "video_watched_2s",
+      "other_model": "P",
+      "creatives": 313,
+      "relative_absolute_error_other_minus_rollout": 0.1478453544625124,
+      "relative_absolute_error_diff_ci95": [
+        0.029508495572639327,
+        0.2749927525202785
+      ],
+      "abs_total_ratio_minus_one_other_minus_rollout": 0.18843355410730955,
+      "abs_total_ratio_minus_one_diff_ci95": [
+        -0.08138045617326785,
+        0.3886279712186388
+      ]
+    }
+  ]
+}

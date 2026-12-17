@@ -1,0 +1,52 @@
+{
+  "user_80_20": {
+    "train_rows": 951643,
+    "test_rows": 234416,
+    "train_users": 21828,
+    "test_users": 5457,
+    "overlap_users": 0,
+    "train_clicks": 167740,
+    "test_clicks": 41194,
+    "train_engages": 3361,
+    "test_engages": 854,
+    "train_dates": [
+      20220422,
+      20220508
+    ],
+    "test_dates": [
+      20220422,
+      20220508
+    ],
+    "fatigue_train_max": 233,
+    "test_above_training_max": 0,
+    "test_cos_zero_fraction": 0.9508523308989147,
+    "test_no_positive_tag_history_fraction": 0.6943979933110368,
+    "train_membership_sha256": "b1972bde49f094131458021201a44ea037c66d14fa56d62bbafb5d395bb4d95d",
+    "test_membership_sha256": "c53346c0c2c03cbfd9ae32f25a9c904262bc3f757f09ed361f6b73b3200d3253"
+  },
+  "last_3_days": {
+    "train_rows": 863907,
+    "test_rows": 322152,
+    "train_users": 26730,
+    "test_users": 23190,
+    "overlap_users": 22635,
+    "train_clicks": 150274,
+    "test_clicks": 58660,
+    "train_engages": 3010,
+    "test_engages": 1205,
+    "train_dates": [
+      20220422,
+      20220505
+    ],
+    "test_dates": [
+      20220506,
+      20220508
+    ],
+    "fatigue_train_max": 233,
+    "test_above_training_max": 0,
+    "test_cos_zero_fraction": 0.9499677171024857,
+    "test_no_positive_tag_history_fraction": 0.6951283866001142,
+    "train_membership_sha256": "16a19335de315a7783830949b7be72700305c98569892d30edcc508b4d27ea4d",
+    "test_membership_sha256": "6b2f830d7437f5df3ed09286f59430201d5a49bde70e7f5f8a6b34b624e0f653"
+  }
+}

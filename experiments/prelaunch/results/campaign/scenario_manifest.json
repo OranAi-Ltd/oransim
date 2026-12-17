@@ -1,0 +1,74 @@
+{
+  "baseline": "s0",
+  "scenarios": {
+    "s0": {
+      "changed_fields_from_s0": {},
+      "config": {
+        "budget_cny": 40000,
+        "creative_variant": "A",
+        "kol_tier": "mid"
+      },
+      "n_changed_fields": 0
+    },
+    "sb": {
+      "changed_fields_from_s0": {
+        "budget_cny": {
+          "from": 40000,
+          "to": 80000
+        }
+      },
+      "config": {
+        "budget_cny": 80000,
+        "creative_variant": "A",
+        "kol_tier": "mid"
+      },
+      "n_changed_fields": 1
+    },
+    "sc": {
+      "changed_fields_from_s0": {
+        "creative_variant": {
+          "from": "A",
+          "to": "B"
+        }
+      },
+      "config": {
+        "budget_cny": 40000,
+        "creative_variant": "B",
+        "kol_tier": "mid"
+      },
+      "n_changed_fields": 1
+    },
+    "scb": {
+      "changed_fields_from_s0": {
+        "budget_cny": {
+          "from": 40000,
+          "to": 80000
+        },
+        "creative_variant": {
+          "from": "A",
+          "to": "B"
+        }
+      },
+      "config": {
+        "budget_cny": 80000,
+        "creative_variant": "B",
+        "kol_tier": "mid"
+      },
+      "n_changed_fields": 2
+    },
+    "sk": {
+      "changed_fields_from_s0": {
+        "kol_tier": {
+          "from": "mid",
+          "to": "macro"
+        }
+      },
+      "config": {
+        "budget_cny": 40000,
+        "creative_variant": "A",
+        "kol_tier": "macro"
+      },
+      "n_changed_fields": 1
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "campaign_id": "synthetic-skincare-launch-aaai27",
+  "platform": "xhs",
+  "outcome_niche": "护肤",
+  "launch_time": "2026-03-16T10:00:00",
+  "outcome_scoring_age_days": 14,
+  "objective": "Select a campaign under CNY 80,000 with predicted collect count as the primary outcome and 14-day simulated response mass as the tie-breaker.",
+  "population": {
+    "sample_size": 100000,
+    "represented_population": 2000000,
+    "seed": 2027
+  },
+  "audience": {
+    "age_buckets": [0, 1, 2],
+    "gender": 0,
+    "city_tiers": [0, 1, 2],
+    "boost_strength": 2.0
+  },
+  "exposure": {
+    "platform_allocation": {
+      "xhs": 1.0
+    },
+    "hawkes_days": 14,
+    "hawkes_beta": 0.9,
+    "hawkes_branching": 0.35,
+    "tick_days": 0.25
+  },
+  "creatives": {
+    "A": {
+      "caption": "春季敏感肌修护新品：三重神经酰胺配方与28天使用说明",
+      "description": "介绍配方、适用肤质和早晚使用步骤，点击查看完整成分表。",
+      "topics": ["敏感肌", "神经酰胺", "春季护肤"],
+      "post_type": "video",
+      "duration_sec": 30,
+      "img_count": 0,
+      "visual_style": "minimal",
+      "music_mood": "calm"
+    },
+    "B": {
+      "caption": "换季泛红？30秒了解三重神经酰胺修护方案",
+      "description": "完成合成肤质测试并领取试用装，查看28天分阶段使用建议。",
+      "topics": ["换季泛红", "敏感肌", "试用装"],
+      "post_type": "video",
+      "duration_sec": 30,
+      "img_count": 0,
+      "visual_style": "bright",
+      "music_mood": "calm"
+    }
+  },
+  "kol_profiles": {
+    "mid": {
+      "fan_count": 300000,
+      "interaction_rate": 0.045,
+      "price_cny": 30000
+    },
+    "macro": {
+      "fan_count": 1200000,
+      "interaction_rate": 0.038,
+      "price_cny": 65000
+    }
+  },
+  "baseline": {
+    "creative_variant": "A",
+    "budget_cny": 40000,
+    "kol_tier": "mid"
+  },
+  "interventions": {
+    "sc": {
+      "creative_variant": "B"
+    },
+    "sb": {
+      "budget_cny": 80000
+    },
+    "sk": {
+      "kol_tier": "macro"
+    },
+    "scb": {
+      "creative_variant": "B",
+      "budget_cny": 80000
+    }
+  },
+  "decision_rule": {
+    "budget_cap_cny": 80000,
+    "primary_outcome": "coll",
+    "tie_breaker": "mean_total_response_mass_14d"
+  }
+}

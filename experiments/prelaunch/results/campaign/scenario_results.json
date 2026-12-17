@@ -1,0 +1,2246 @@
+{
+  "acceptance_checks": {
+    "all_rollout_summaries_finite": true,
+    "baseline_repeat_max_abs_delta": 0.0,
+    "combined_manifest_changed_fields": 2,
+    "empty_intervention_delta": 0.0,
+    "shared_population_hash": "75d560db04331ec4e6208d4d1776c29bfcd9006a3e2ef30e86146632dcc22537",
+    "single_factor_manifest_valid": true
+  },
+  "aggregate_rollouts": {
+    "s0": {
+      "mean_content_affinity": {
+        "ci95_high": 0.5010062411427498,
+        "ci95_low": 0.5007897287607193,
+        "mean": 0.500920981168747,
+        "std": 5.7656174306076156e-05
+      },
+      "mean_segment_response": {
+        "ci95_high": 0.7035321235656739,
+        "ci95_low": 0.7010932266712189,
+        "mean": 0.7019503970940908,
+        "std": 0.0006591764556665787
+      },
+      "nominal_impressions": {
+        "ci95_high": 833333.3333333333,
+        "ci95_low": 833333.3333333333,
+        "mean": 833333.3333333331,
+        "std": 1.1840547148967343e-10
+      },
+      "organic_response_mass_14d": {
+        "ci95_high": 791719.36875,
+        "ci95_low": 790111.6375,
+        "mean": 790667.5,
+        "std": 427.7386461466015
+      },
+      "peak_day": {
+        "ci95_high": 2.0,
+        "ci95_low": 2.0,
+        "mean": 2.0,
+        "std": 0.0
+      },
+      "reach_share": {
+        "ci95_high": 0.41666,
+        "ci95_low": 0.41666,
+        "mean": 0.41666000000000003,
+        "std": 5.646012854083702e-17
+      },
+      "represented_reach": {
+        "ci95_high": 833320.0,
+        "ci95_low": 833320.0,
+        "mean": 833320.0,
+        "std": 0.0
+      },
+      "sample_reach": {
+        "ci95_high": 41666.0,
+        "ci95_low": 41666.0,
+        "mean": 41666.0,
+        "std": 0.0
+      },
+      "total_response_mass_14d": {
+        "ci95_high": 1836845.653125,
+        "ci95_low": 1833115.4375,
+        "mean": 1834405.0,
+        "std": 992.4437076887708
+      }
+    },
+    "sb": {
+      "mean_content_affinity": {
+        "ci95_high": 0.49424907714128496,
+        "ci95_low": 0.49420085474848746,
+        "mean": 0.4942283987998962,
+        "std": 1.2281321234177279e-05
+      },
+      "mean_segment_response": {
+        "ci95_high": 0.6791193947196007,
+        "ci95_low": 0.6775586828589439,
+        "mean": 0.6782754937807719,
+        "std": 0.0004254100463739754
+      },
+      "nominal_impressions": {
+        "ci95_high": 1666666.6666666665,
+        "ci95_low": 1666666.6666666665,
+        "mean": 1666666.6666666663,
+        "std": 2.3681094297934687e-10
+      },
+      "organic_response_mass_14d": {
+        "ci95_high": 1552700.428125,
+        "ci95_low": 1550565.8125,
+        "mean": 1551561.9,
+        "std": 558.7574137439191
+      },
+      "peak_day": {
+        "ci95_high": 2.0,
+        "ci95_low": 2.0,
+        "mean": 2.0,
+        "std": 0.0
+      },
+      "reach_share": {
+        "ci95_high": 0.83333,
+        "ci95_low": 0.83333,
+        "mean": 0.83333,
+        "std": 0.0
+      },
+      "represented_reach": {
+        "ci95_high": 1666660.0,
+        "ci95_low": 1666660.0,
+        "mean": 1666660.0,
+        "std": 0.0
+      },
+      "sample_reach": {
+        "ci95_high": 83333.0,
+        "ci95_low": 83333.0,
+        "mean": 83333.0,
+        "std": 0.0
+      },
+      "total_response_mass_14d": {
+        "ci95_high": 3602375.43125,
+        "ci95_low": 3597423.18125,
+        "mean": 3599734.2666666666,
+        "std": 1296.270572166308
+      }
+    },
+    "sc": {
+      "mean_content_affinity": {
+        "ci95_high": 0.4971745818853378,
+        "ci95_low": 0.49700601771473885,
+        "mean": 0.49708184599876404,
+        "std": 4.358271561701788e-05
+      },
+      "mean_segment_response": {
+        "ci95_high": 0.702536441385746,
+        "ci95_low": 0.7000027403235436,
+        "mean": 0.7009207685788472,
+        "std": 0.0006890026943846227
+      },
+      "nominal_impressions": {
+        "ci95_high": 833333.3333333333,
+        "ci95_low": 833333.3333333333,
+        "mean": 833333.3333333331,
+        "std": 1.1840547148967343e-10
+      },
+      "organic_response_mass_14d": {
+        "ci95_high": 791121.2515625,
+        "ci95_low": 789437.6125,
+        "mean": 790052.6041666666,
+        "std": 445.90504733947125
+      },
+      "peak_day": {
+        "ci95_high": 2.0,
+        "ci95_low": 2.0,
+        "mean": 2.0,
+        "std": 0.0
+      },
+      "reach_share": {
+        "ci95_high": 0.41666,
+        "ci95_low": 0.41666,
+        "mean": 0.41666000000000003,
+        "std": 5.646012854083702e-17
+      },
+      "represented_reach": {
+        "ci95_high": 833320.0,
+        "ci95_low": 833320.0,
+        "mean": 833320.0,
+        "std": 0.0
+      },
+      "sample_reach": {
+        "ci95_high": 41666.0,
+        "ci95_low": 41666.0,
+        "mean": 41666.0,
+        "std": 0.0
+      },
+      "total_response_mass_14d": {
+        "ci95_high": 1835457.615625,
+        "ci95_low": 1831551.58125,
+        "mean": 1832978.4458333333,
+        "std": 1034.4759968316487
+      }
+    },
+    "scb": {
+      "mean_content_affinity": {
+        "ci95_high": 0.49876346364617347,
+        "ci95_low": 0.4987108469009399,
+        "mean": 0.49873507817586266,
+        "std": 1.4559108309232245e-05
+      },
+      "mean_segment_response": {
+        "ci95_high": 0.6807859897613525,
+        "ci95_low": 0.6791798785328865,
+        "mean": 0.6799495100975037,
+        "std": 0.0004205946457415762
+      },
+      "nominal_impressions": {
+        "ci95_high": 1666666.6666666665,
+        "ci95_low": 1666666.6666666665,
+        "mean": 1666666.6666666663,
+        "std": 2.3681094297934687e-10
+      },
+      "organic_response_mass_14d": {
+        "ci95_high": 1554836.48125,
+        "ci95_low": 1552698.709375,
+        "mean": 1553764.8875,
+        "std": 560.0353248075763
+      },
+      "peak_day": {
+        "ci95_high": 2.0,
+        "ci95_low": 2.0,
+        "mean": 2.0,
+        "std": 0.0
+      },
+      "reach_share": {
+        "ci95_high": 0.83333,
+        "ci95_low": 0.83333,
+        "mean": 0.83333,
+        "std": 0.0
+      },
+      "represented_reach": {
+        "ci95_high": 1666660.0,
+        "ci95_low": 1666660.0,
+        "mean": 1666660.0,
+        "std": 0.0
+      },
+      "sample_reach": {
+        "ci95_high": 83333.0,
+        "ci95_low": 83333.0,
+        "mean": 83333.0,
+        "std": 0.0
+      },
+      "total_response_mass_14d": {
+        "ci95_high": 3607332.3,
+        "ci95_low": 3602371.74375,
+        "mean": 3604845.35,
+        "std": 1299.2808846594253
+      }
+    },
+    "sk": {
+      "mean_content_affinity": {
+        "ci95_high": 0.5012408390641212,
+        "ci95_low": 0.5010124877095222,
+        "mean": 0.5011368930339813,
+        "std": 6.243495246488807e-05
+      },
+      "mean_segment_response": {
+        "ci95_high": 0.7031930848956108,
+        "ci95_low": 0.7006186172366142,
+        "mean": 0.7015352030595143,
+        "std": 0.0006810642325140585
+      },
+      "nominal_impressions": {
+        "ci95_high": 833333.3333333333,
+        "ci95_low": 833333.3333333333,
+        "mean": 833333.3333333331,
+        "std": 1.1840547148967343e-10
+      },
+      "organic_response_mass_14d": {
+        "ci95_high": 791551.1703125,
+        "ci95_low": 789849.6953125,
+        "mean": 790451.3,
+        "std": 443.32172794933336
+      },
+      "peak_day": {
+        "ci95_high": 2.0,
+        "ci95_low": 2.0,
+        "mean": 2.0,
+        "std": 0.0
+      },
+      "reach_share": {
+        "ci95_high": 0.41666,
+        "ci95_low": 0.41666,
+        "mean": 0.41666000000000003,
+        "std": 5.646012854083702e-17
+      },
+      "represented_reach": {
+        "ci95_high": 833320.0,
+        "ci95_low": 833320.0,
+        "mean": 833320.0,
+        "std": 0.0
+      },
+      "sample_reach": {
+        "ci95_high": 41666.0,
+        "ci95_low": 41666.0,
+        "mean": 41666.0,
+        "std": 0.0
+      },
+      "total_response_mass_14d": {
+        "ci95_high": 1836455.25625,
+        "ci95_low": 1832507.3,
+        "mean": 1833903.3791666667,
+        "std": 1028.5778061588524
+      }
+    }
+  },
+  "decision": {
+    "budget_cap_cny": 80000.0,
+    "primary_outcome": "coll",
+    "ranking": [
+      "sk",
+      "sb",
+      "s0",
+      "scb",
+      "sc"
+    ],
+    "selected_scenario": "sk",
+    "tie_breaker": "mean 14-day total simulated response mass"
+  },
+  "evidence_scope": {
+    "budget_in_outcome_head": false,
+    "outcome_head_fields": [
+      "read",
+      "like",
+      "coll",
+      "comm"
+    ],
+    "real_platform_accuracy_claim": false,
+    "trajectory_interpretation": "within-simulator structured response mass"
+  },
+  "population": {
+    "population_hash": "75d560db04331ec4e6208d4d1776c29bfcd9006a3e2ef30e86146632dcc22537",
+    "population_seed": 2027,
+    "represented_population": 2000000,
+    "sample_size": 100000
+  },
+  "randomness": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "shared_per_agent_latent_noise_within_seed": true,
+    "shared_population": true,
+    "shared_world_model_seed_within_seed": true
+  },
+  "scenario_predictions": {
+    "s0": {
+      "read": {
+        "point": 75051.9229129599
+      },
+      "like": {
+        "point": 3648.1489350177394
+      },
+      "coll": {
+        "point": 1648.8609372379476
+      },
+      "comm": {
+        "point": 70.29594592447448
+      }
+    },
+    "sc": {
+      "read": {
+        "point": 64982.160210816255
+      },
+      "like": {
+        "point": 2274.4692590100444
+      },
+      "coll": {
+        "point": 1332.8192124619316
+      },
+      "comm": {
+        "point": 111.36261114865941
+      }
+    },
+    "sb": {
+      "read": {
+        "point": 75051.9229129599
+      },
+      "like": {
+        "point": 3648.1489350177394
+      },
+      "coll": {
+        "point": 1648.8609372379476
+      },
+      "comm": {
+        "point": 70.29594592447448
+      }
+    },
+    "sk": {
+      "read": {
+        "point": 83840.36320234051
+      },
+      "like": {
+        "point": 4629.805594840055
+      },
+      "coll": {
+        "point": 1780.5496692720285
+      },
+      "comm": {
+        "point": 104.81943102521069
+      }
+    },
+    "scb": {
+      "read": {
+        "point": 64982.160210816255
+      },
+      "like": {
+        "point": 2274.4692590100444
+      },
+      "coll": {
+        "point": 1332.8192124619316
+      },
+      "comm": {
+        "point": 111.36261114865941
+      }
+    }
+  },
+  "seed_rollouts": {
+    "s0": [
+      {
+        "mean_content_affinity": 0.500998318195343,
+        "mean_segment_response": 0.7009471654891968,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789956.125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 0,
+        "total_response_mass_14d": 1832754.75
+      },
+      {
+        "mean_content_affinity": 0.5009099245071411,
+        "mean_segment_response": 0.7013935446739197,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790299.5,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 1,
+        "total_response_mass_14d": 1833550.75
+      },
+      {
+        "mean_content_affinity": 0.5009196996688843,
+        "mean_segment_response": 0.701614499092102,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790449.0625,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 2,
+        "total_response_mass_14d": 1833898.25
+      },
+      {
+        "mean_content_affinity": 0.500941276550293,
+        "mean_segment_response": 0.7034249901771545,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 791665.125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 3,
+        "total_response_mass_14d": 1836719.875
+      },
+      {
+        "mean_content_affinity": 0.5010008811950684,
+        "mean_segment_response": 0.702877402305603,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 791276.1875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 4,
+        "total_response_mass_14d": 1835817.375
+      },
+      {
+        "mean_content_affinity": 0.5008834004402161,
+        "mean_segment_response": 0.7024503350257874,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790956.1875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 5,
+        "total_response_mass_14d": 1835074.75
+      },
+      {
+        "mean_content_affinity": 0.500774085521698,
+        "mean_segment_response": 0.7018711566925049,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790507.8125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 6,
+        "total_response_mass_14d": 1834034.875
+      },
+      {
+        "mean_content_affinity": 0.5008978843688965,
+        "mean_segment_response": 0.7021397948265076,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790806.125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 7,
+        "total_response_mass_14d": 1834726.5
+      },
+      {
+        "mean_content_affinity": 0.5009185075759888,
+        "mean_segment_response": 0.7014505863189697,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790389.25,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 8,
+        "total_response_mass_14d": 1833759.25
+      },
+      {
+        "mean_content_affinity": 0.5009111166000366,
+        "mean_segment_response": 0.7024761438369751,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 791029.0,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 9,
+        "total_response_mass_14d": 1835243.625
+      },
+      {
+        "mean_content_affinity": 0.5008754730224609,
+        "mean_segment_response": 0.7018642425537109,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790671.5,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 10,
+        "total_response_mass_14d": 1834414.375
+      },
+      {
+        "mean_content_affinity": 0.5009496212005615,
+        "mean_segment_response": 0.7012391090393066,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790214.3125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 11,
+        "total_response_mass_14d": 1833353.5
+      },
+      {
+        "mean_content_affinity": 0.5009951591491699,
+        "mean_segment_response": 0.701802134513855,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790578.1875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 12,
+        "total_response_mass_14d": 1834197.5
+      },
+      {
+        "mean_content_affinity": 0.5008887648582458,
+        "mean_segment_response": 0.7011486291885376,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790170.625,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 13,
+        "total_response_mass_14d": 1833252.25
+      },
+      {
+        "mean_content_affinity": 0.5009551048278809,
+        "mean_segment_response": 0.7025103569030762,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 791008.125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 14,
+        "total_response_mass_14d": 1835195.125
+      },
+      {
+        "mean_content_affinity": 0.5009004473686218,
+        "mean_segment_response": 0.7023791074752808,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790984.125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 15,
+        "total_response_mass_14d": 1835139.75
+      },
+      {
+        "mean_content_affinity": 0.5008956789970398,
+        "mean_segment_response": 0.7019938826560974,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790635.6875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 16,
+        "total_response_mass_14d": 1834331.25
+      },
+      {
+        "mean_content_affinity": 0.5009167790412903,
+        "mean_segment_response": 0.7012494206428528,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790223.5,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 17,
+        "total_response_mass_14d": 1833374.75
+      },
+      {
+        "mean_content_affinity": 0.5009268522262573,
+        "mean_segment_response": 0.7016618847846985,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790557.5,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 18,
+        "total_response_mass_14d": 1834149.875
+      },
+      {
+        "mean_content_affinity": 0.5009496808052063,
+        "mean_segment_response": 0.7014369368553162,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790336.25,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 19,
+        "total_response_mass_14d": 1833636.375
+      },
+      {
+        "mean_content_affinity": 0.5009821653366089,
+        "mean_segment_response": 0.7025166749954224,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790980.875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 20,
+        "total_response_mass_14d": 1835131.875
+      },
+      {
+        "mean_content_affinity": 0.5008347630500793,
+        "mean_segment_response": 0.7019417881965637,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790675.9375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 21,
+        "total_response_mass_14d": 1834424.375
+      },
+      {
+        "mean_content_affinity": 0.5009475350379944,
+        "mean_segment_response": 0.701583743095398,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790490.0,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 22,
+        "total_response_mass_14d": 1833993.25
+      },
+      {
+        "mean_content_affinity": 0.5009092688560486,
+        "mean_segment_response": 0.7023611068725586,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790959.6875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 23,
+        "total_response_mass_14d": 1835083.5
+      },
+      {
+        "mean_content_affinity": 0.5009773373603821,
+        "mean_segment_response": 0.7018441557884216,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790534.125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 24,
+        "total_response_mass_14d": 1834095.625
+      },
+      {
+        "mean_content_affinity": 0.500856339931488,
+        "mean_segment_response": 0.7016827464103699,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790474.875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 25,
+        "total_response_mass_14d": 1833958.0
+      },
+      {
+        "mean_content_affinity": 0.5007956624031067,
+        "mean_segment_response": 0.7014110088348389,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790403.125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 26,
+        "total_response_mass_14d": 1833791.375
+      },
+      {
+        "mean_content_affinity": 0.5010203719139099,
+        "mean_segment_response": 0.7013825178146362,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790279.875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 27,
+        "total_response_mass_14d": 1833505.75
+      },
+      {
+        "mean_content_affinity": 0.5009280443191528,
+        "mean_segment_response": 0.7038145661354065,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 791862.375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 28,
+        "total_response_mass_14d": 1837177.25
+      },
+      {
+        "mean_content_affinity": 0.5009692907333374,
+        "mean_segment_response": 0.702042281627655,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790649.9375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 29,
+        "total_response_mass_14d": 1834364.25
+      }
+    ],
+    "sb": [
+      {
+        "mean_content_affinity": 0.49422815442085266,
+        "mean_segment_response": 0.6776162981987,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1550621.5,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 0,
+        "total_response_mass_14d": 3597552.5
+      },
+      {
+        "mean_content_affinity": 0.494249552488327,
+        "mean_segment_response": 0.6784874200820923,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551853.125,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 1,
+        "total_response_mass_14d": 3600410.25
+      },
+      {
+        "mean_content_affinity": 0.4942350685596466,
+        "mean_segment_response": 0.6784988641738892,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551793.0,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 2,
+        "total_response_mass_14d": 3600270.25
+      },
+      {
+        "mean_content_affinity": 0.4942365884780884,
+        "mean_segment_response": 0.6784768104553223,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551853.5,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 3,
+        "total_response_mass_14d": 3600410.5
+      },
+      {
+        "mean_content_affinity": 0.49421700835227966,
+        "mean_segment_response": 0.6790327429771423,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1552487.25,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 4,
+        "total_response_mass_14d": 3601880.5
+      },
+      {
+        "mean_content_affinity": 0.4941962957382202,
+        "mean_segment_response": 0.6784021854400635,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551598.125,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 5,
+        "total_response_mass_14d": 3599818.0
+      },
+      {
+        "mean_content_affinity": 0.4942309856414795,
+        "mean_segment_response": 0.6786207556724548,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551933.875,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 6,
+        "total_response_mass_14d": 3600597.25
+      },
+      {
+        "mean_content_affinity": 0.49422985315322876,
+        "mean_segment_response": 0.6782428622245789,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551659.5,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 7,
+        "total_response_mass_14d": 3599960.5
+      },
+      {
+        "mean_content_affinity": 0.4942259192466736,
+        "mean_segment_response": 0.6780768036842346,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551366.875,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 8,
+        "total_response_mass_14d": 3599282.0
+      },
+      {
+        "mean_content_affinity": 0.49423453211784363,
+        "mean_segment_response": 0.678350031375885,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551664.25,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 9,
+        "total_response_mass_14d": 3599972.25
+      },
+      {
+        "mean_content_affinity": 0.4942418038845062,
+        "mean_segment_response": 0.6781274676322937,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551333.75,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 10,
+        "total_response_mass_14d": 3599204.75
+      },
+      {
+        "mean_content_affinity": 0.4942112863063812,
+        "mean_segment_response": 0.6774188876152039,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1550419.0,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 11,
+        "total_response_mass_14d": 3597082.25
+      },
+      {
+        "mean_content_affinity": 0.4942328929901123,
+        "mean_segment_response": 0.6784562468528748,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551829.0,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 12,
+        "total_response_mass_14d": 3600353.75
+      },
+      {
+        "mean_content_affinity": 0.49424758553504944,
+        "mean_segment_response": 0.6778033971786499,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551010.75,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 13,
+        "total_response_mass_14d": 3598456.25
+      },
+      {
+        "mean_content_affinity": 0.4942322373390198,
+        "mean_segment_response": 0.6779958009719849,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551096.75,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 14,
+        "total_response_mass_14d": 3598655.0
+      },
+      {
+        "mean_content_affinity": 0.494202584028244,
+        "mean_segment_response": 0.6778692007064819,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551097.375,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 15,
+        "total_response_mass_14d": 3598656.5
+      },
+      {
+        "mean_content_affinity": 0.4942181408405304,
+        "mean_segment_response": 0.6783126592636108,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551594.375,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 16,
+        "total_response_mass_14d": 3599810.0
+      },
+      {
+        "mean_content_affinity": 0.49422773718833923,
+        "mean_segment_response": 0.6781510710716248,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551322.375,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 17,
+        "total_response_mass_14d": 3599178.75
+      },
+      {
+        "mean_content_affinity": 0.4942488968372345,
+        "mean_segment_response": 0.678577184677124,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1552066.5,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 18,
+        "total_response_mass_14d": 3600904.75
+      },
+      {
+        "mean_content_affinity": 0.4942191243171692,
+        "mean_segment_response": 0.6776117086410522,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1550637.625,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 19,
+        "total_response_mass_14d": 3597590.0
+      },
+      {
+        "mean_content_affinity": 0.49422216415405273,
+        "mean_segment_response": 0.6783168911933899,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551588.625,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 20,
+        "total_response_mass_14d": 3599796.25
+      },
+      {
+        "mean_content_affinity": 0.4942368268966675,
+        "mean_segment_response": 0.6783885359764099,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551762.0,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 21,
+        "total_response_mass_14d": 3600199.0
+      },
+      {
+        "mean_content_affinity": 0.4942311644554138,
+        "mean_segment_response": 0.6777400374412537,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1550902.25,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 22,
+        "total_response_mass_14d": 3598204.0
+      },
+      {
+        "mean_content_affinity": 0.49423155188560486,
+        "mean_segment_response": 0.679050862789154,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1552629.375,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 23,
+        "total_response_mass_14d": 3602210.5
+      },
+      {
+        "mean_content_affinity": 0.4942183196544647,
+        "mean_segment_response": 0.6782664060592651,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551499.375,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 24,
+        "total_response_mass_14d": 3599588.75
+      },
+      {
+        "mean_content_affinity": 0.49422526359558105,
+        "mean_segment_response": 0.6784314513206482,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551803.125,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 25,
+        "total_response_mass_14d": 3600294.0
+      },
+      {
+        "mean_content_affinity": 0.4942215085029602,
+        "mean_segment_response": 0.6780384182929993,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551401.25,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 26,
+        "total_response_mass_14d": 3599362.0
+      },
+      {
+        "mean_content_affinity": 0.4942285418510437,
+        "mean_segment_response": 0.6780940294265747,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551350.75,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 27,
+        "total_response_mass_14d": 3599244.5
+      },
+      {
+        "mean_content_affinity": 0.4942292869091034,
+        "mean_segment_response": 0.67930006980896,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1552887.75,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 28,
+        "total_response_mass_14d": 3602810.25
+      },
+      {
+        "mean_content_affinity": 0.4942410886287689,
+        "mean_segment_response": 0.6785097122192383,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1551794.0,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 29,
+        "total_response_mass_14d": 3600272.75
+      }
+    ],
+    "sc": [
+      {
+        "mean_content_affinity": 0.4969799816608429,
+        "mean_segment_response": 0.6997917294502258,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789259.625,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 0,
+        "total_response_mass_14d": 1831138.875
+      },
+      {
+        "mean_content_affinity": 0.49712905287742615,
+        "mean_segment_response": 0.7002460956573486,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789605.5625,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 1,
+        "total_response_mass_14d": 1831941.25
+      },
+      {
+        "mean_content_affinity": 0.49708986282348633,
+        "mean_segment_response": 0.7005961537361145,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789846.25,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 2,
+        "total_response_mass_14d": 1832499.5
+      },
+      {
+        "mean_content_affinity": 0.4970785677433014,
+        "mean_segment_response": 0.7024217844009399,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 791057.125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 3,
+        "total_response_mass_14d": 1835308.875
+      },
+      {
+        "mean_content_affinity": 0.49707815051078796,
+        "mean_segment_response": 0.7016390562057495,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790541.0,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 4,
+        "total_response_mass_14d": 1834111.5
+      },
+      {
+        "mean_content_affinity": 0.4971035420894623,
+        "mean_segment_response": 0.7015138268470764,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790401.9375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 5,
+        "total_response_mass_14d": 1833789.0
+      },
+      {
+        "mean_content_affinity": 0.49701589345932007,
+        "mean_segment_response": 0.7008076310157776,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789885.6875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 6,
+        "total_response_mass_14d": 1832591.75
+      },
+      {
+        "mean_content_affinity": 0.49702581763267517,
+        "mean_segment_response": 0.7009691596031189,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790098.4375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 7,
+        "total_response_mass_14d": 1833084.75
+      },
+      {
+        "mean_content_affinity": 0.49708986282348633,
+        "mean_segment_response": 0.7003852725028992,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789750.375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 8,
+        "total_response_mass_14d": 1832277.375
+      },
+      {
+        "mean_content_affinity": 0.49708619713783264,
+        "mean_segment_response": 0.7016710042953491,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790573.25,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 9,
+        "total_response_mass_14d": 1834186.375
+      },
+      {
+        "mean_content_affinity": 0.49702590703964233,
+        "mean_segment_response": 0.7008306384086609,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790061.625,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 10,
+        "total_response_mass_14d": 1832999.5
+      },
+      {
+        "mean_content_affinity": 0.49708113074302673,
+        "mean_segment_response": 0.7002339363098145,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789625.0,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 11,
+        "total_response_mass_14d": 1831986.375
+      },
+      {
+        "mean_content_affinity": 0.4971013069152832,
+        "mean_segment_response": 0.7008118033409119,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789963.25,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 12,
+        "total_response_mass_14d": 1832771.375
+      },
+      {
+        "mean_content_affinity": 0.4970517158508301,
+        "mean_segment_response": 0.7002090215682983,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789635.25,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 13,
+        "total_response_mass_14d": 1832010.0
+      },
+      {
+        "mean_content_affinity": 0.4970739185810089,
+        "mean_segment_response": 0.7012549638748169,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790220.0,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 14,
+        "total_response_mass_14d": 1833366.75
+      },
+      {
+        "mean_content_affinity": 0.4971291422843933,
+        "mean_segment_response": 0.7012753486633301,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790297.625,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 15,
+        "total_response_mass_14d": 1833546.875
+      },
+      {
+        "mean_content_affinity": 0.49710842967033386,
+        "mean_segment_response": 0.7011799216270447,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790171.5,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 16,
+        "total_response_mass_14d": 1833254.25
+      },
+      {
+        "mean_content_affinity": 0.49705907702445984,
+        "mean_segment_response": 0.7000827789306641,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789505.125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 17,
+        "total_response_mass_14d": 1831708.125
+      },
+      {
+        "mean_content_affinity": 0.49721062183380127,
+        "mean_segment_response": 0.7008071541786194,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790028.5,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 18,
+        "total_response_mass_14d": 1832923.0
+      },
+      {
+        "mean_content_affinity": 0.4970815181732178,
+        "mean_segment_response": 0.7003273963928223,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789629.0625,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 19,
+        "total_response_mass_14d": 1831995.75
+      },
+      {
+        "mean_content_affinity": 0.497085839509964,
+        "mean_segment_response": 0.7015812993049622,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790434.6875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 20,
+        "total_response_mass_14d": 1833865.0
+      },
+      {
+        "mean_content_affinity": 0.497090607881546,
+        "mean_segment_response": 0.7005855441093445,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789859.375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 21,
+        "total_response_mass_14d": 1832530.0
+      },
+      {
+        "mean_content_affinity": 0.49708226323127747,
+        "mean_segment_response": 0.700326681137085,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789718.4375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 22,
+        "total_response_mass_14d": 1832203.25
+      },
+      {
+        "mean_content_affinity": 0.49708038568496704,
+        "mean_segment_response": 0.701442539691925,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790400.3125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 23,
+        "total_response_mass_14d": 1833785.0
+      },
+      {
+        "mean_content_affinity": 0.4970533847808838,
+        "mean_segment_response": 0.7008936405181885,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789980.25,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 24,
+        "total_response_mass_14d": 1832810.75
+      },
+      {
+        "mean_content_affinity": 0.49704036116600037,
+        "mean_segment_response": 0.7008721232414246,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790023.375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 25,
+        "total_response_mass_14d": 1832910.25
+      },
+      {
+        "mean_content_affinity": 0.49706408381462097,
+        "mean_segment_response": 0.7003530263900757,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789772.625,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 26,
+        "total_response_mass_14d": 1832329.0
+      },
+      {
+        "mean_content_affinity": 0.4971037805080414,
+        "mean_segment_response": 0.7003989815711975,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789706.375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 27,
+        "total_response_mass_14d": 1832175.125
+      },
+      {
+        "mean_content_affinity": 0.497094064950943,
+        "mean_segment_response": 0.7028387188911438,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 791290.3125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 28,
+        "total_response_mass_14d": 1835849.75
+      },
+      {
+        "mean_content_affinity": 0.4971609115600586,
+        "mean_segment_response": 0.7012758255004883,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790236.1875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 29,
+        "total_response_mass_14d": 1833404.0
+      }
+    ],
+    "scb": [
+      {
+        "mean_content_affinity": 0.4987356960773468,
+        "mean_segment_response": 0.6793460845947266,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1552888.0,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 0,
+        "total_response_mass_14d": 3602811.0
+      },
+      {
+        "mean_content_affinity": 0.49873825907707214,
+        "mean_segment_response": 0.6801465749740601,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1554039.0,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 1,
+        "total_response_mass_14d": 3605481.0
+      },
+      {
+        "mean_content_affinity": 0.4987746775150299,
+        "mean_segment_response": 0.6801766157150269,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1554024.875,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 2,
+        "total_response_mass_14d": 3605448.75
+      },
+      {
+        "mean_content_affinity": 0.49873578548431396,
+        "mean_segment_response": 0.6801648736000061,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1554075.5,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 3,
+        "total_response_mass_14d": 3605566.0
+      },
+      {
+        "mean_content_affinity": 0.49873656034469604,
+        "mean_segment_response": 0.6807049512863159,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1554716.375,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 4,
+        "total_response_mass_14d": 3607054.0
+      },
+      {
+        "mean_content_affinity": 0.49875763058662415,
+        "mean_segment_response": 0.6800450086593628,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553754.875,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 5,
+        "total_response_mass_14d": 3604822.0
+      },
+      {
+        "mean_content_affinity": 0.4987592101097107,
+        "mean_segment_response": 0.6803273558616638,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1554198.75,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 6,
+        "total_response_mass_14d": 3605851.25
+      },
+      {
+        "mean_content_affinity": 0.4987471103668213,
+        "mean_segment_response": 0.6798748970031738,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553821.125,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 7,
+        "total_response_mass_14d": 3604975.5
+      },
+      {
+        "mean_content_affinity": 0.498737096786499,
+        "mean_segment_response": 0.6798449158668518,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553703.625,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 8,
+        "total_response_mass_14d": 3604703.0
+      },
+      {
+        "mean_content_affinity": 0.49874168634414673,
+        "mean_segment_response": 0.680062472820282,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553928.5,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 9,
+        "total_response_mass_14d": 3605223.75
+      },
+      {
+        "mean_content_affinity": 0.4987316429615021,
+        "mean_segment_response": 0.6798369288444519,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553583.5,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 10,
+        "total_response_mass_14d": 3604423.75
+      },
+      {
+        "mean_content_affinity": 0.498739629983902,
+        "mean_segment_response": 0.6791155338287354,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1552638.625,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 11,
+        "total_response_mass_14d": 3602232.0
+      },
+      {
+        "mean_content_affinity": 0.49873876571655273,
+        "mean_segment_response": 0.6801141500473022,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553971.75,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 12,
+        "total_response_mass_14d": 3605325.25
+      },
+      {
+        "mean_content_affinity": 0.4987435042858124,
+        "mean_segment_response": 0.6794590950012207,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553189.375,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 13,
+        "total_response_mass_14d": 3603510.25
+      },
+      {
+        "mean_content_affinity": 0.4987246096134186,
+        "mean_segment_response": 0.6796746850013733,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553293.625,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 14,
+        "total_response_mass_14d": 3603752.0
+      },
+      {
+        "mean_content_affinity": 0.49872228503227234,
+        "mean_segment_response": 0.679600715637207,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553378.125,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 15,
+        "total_response_mass_14d": 3603948.5
+      },
+      {
+        "mean_content_affinity": 0.49873119592666626,
+        "mean_segment_response": 0.6799339056015015,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553718.25,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 16,
+        "total_response_mass_14d": 3604737.25
+      },
+      {
+        "mean_content_affinity": 0.49872514605522156,
+        "mean_segment_response": 0.6797748804092407,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553451.125,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 17,
+        "total_response_mass_14d": 3604117.75
+      },
+      {
+        "mean_content_affinity": 0.4987335801124573,
+        "mean_segment_response": 0.6801939606666565,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1554174.375,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 18,
+        "total_response_mass_14d": 3605795.25
+      },
+      {
+        "mean_content_affinity": 0.49874675273895264,
+        "mean_segment_response": 0.6792042851448059,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1552721.5,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 19,
+        "total_response_mass_14d": 3602424.75
+      },
+      {
+        "mean_content_affinity": 0.498735636472702,
+        "mean_segment_response": 0.6799731850624084,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553752.5,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 20,
+        "total_response_mass_14d": 3604817.25
+      },
+      {
+        "mean_content_affinity": 0.4987133741378784,
+        "mean_segment_response": 0.6800732016563416,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553973.875,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 21,
+        "total_response_mass_14d": 3605330.0
+      },
+      {
+        "mean_content_affinity": 0.4987146854400635,
+        "mean_segment_response": 0.6794202923774719,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553100.25,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 22,
+        "total_response_mass_14d": 3603304.5
+      },
+      {
+        "mean_content_affinity": 0.4987127482891083,
+        "mean_segment_response": 0.6806543469429016,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1554708.875,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 23,
+        "total_response_mass_14d": 3607035.5
+      },
+      {
+        "mean_content_affinity": 0.49870583415031433,
+        "mean_segment_response": 0.6798943877220154,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553651.5,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 24,
+        "total_response_mass_14d": 3604582.75
+      },
+      {
+        "mean_content_affinity": 0.49872368574142456,
+        "mean_segment_response": 0.680159866809845,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1554112.375,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 25,
+        "total_response_mass_14d": 3605651.25
+      },
+      {
+        "mean_content_affinity": 0.49873897433280945,
+        "mean_segment_response": 0.6798008680343628,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553731.125,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 26,
+        "total_response_mass_14d": 3604767.0
+      },
+      {
+        "mean_content_affinity": 0.4987415075302124,
+        "mean_segment_response": 0.6797375082969666,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553504.5,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 27,
+        "total_response_mass_14d": 3604241.0
+      },
+      {
+        "mean_content_affinity": 0.4987425208091736,
+        "mean_segment_response": 0.6809996366500854,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1555153.125,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 28,
+        "total_response_mass_14d": 3608066.0
+      },
+      {
+        "mean_content_affinity": 0.49872255325317383,
+        "mean_segment_response": 0.6801701188087463,
+        "nominal_impressions": 1666666.6666666665,
+        "organic_response_mass_14d": 1553987.625,
+        "peak_day": 2.0,
+        "reach_share": 0.83333,
+        "represented_reach": 1666660.0,
+        "sample_reach": 83333,
+        "seed": 29,
+        "total_response_mass_14d": 3605362.25
+      }
+    ],
+    "sk": [
+      {
+        "mean_content_affinity": 0.5012296438217163,
+        "mean_segment_response": 0.7003742456436157,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789634.6875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 0,
+        "total_response_mass_14d": 1832008.5
+      },
+      {
+        "mean_content_affinity": 0.5010738968849182,
+        "mean_segment_response": 0.7008702158927917,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789999.4375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 1,
+        "total_response_mass_14d": 1832854.75
+      },
+      {
+        "mean_content_affinity": 0.5011834502220154,
+        "mean_segment_response": 0.7013478875160217,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790329.375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 2,
+        "total_response_mass_14d": 1833620.75
+      },
+      {
+        "mean_content_affinity": 0.5011458396911621,
+        "mean_segment_response": 0.7031098008155823,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 791514.0625,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 3,
+        "total_response_mass_14d": 1836369.25
+      },
+      {
+        "mean_content_affinity": 0.5012355446815491,
+        "mean_segment_response": 0.7024844884872437,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 791074.4375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 4,
+        "total_response_mass_14d": 1835349.25
+      },
+      {
+        "mean_content_affinity": 0.501168429851532,
+        "mean_segment_response": 0.7020901441574097,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790781.875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 5,
+        "total_response_mass_14d": 1834670.25
+      },
+      {
+        "mean_content_affinity": 0.5010164380073547,
+        "mean_segment_response": 0.7014436721801758,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790300.375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 6,
+        "total_response_mass_14d": 1833553.25
+      },
+      {
+        "mean_content_affinity": 0.5010654330253601,
+        "mean_segment_response": 0.7017791867256165,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790625.875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 7,
+        "total_response_mass_14d": 1834308.125
+      },
+      {
+        "mean_content_affinity": 0.5011110305786133,
+        "mean_segment_response": 0.701032817363739,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790171.9375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 8,
+        "total_response_mass_14d": 1833255.625
+      },
+      {
+        "mean_content_affinity": 0.5011022686958313,
+        "mean_segment_response": 0.7021560072898865,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790884.3125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 9,
+        "total_response_mass_14d": 1834908.0
+      },
+      {
+        "mean_content_affinity": 0.5010818243026733,
+        "mean_segment_response": 0.7015047669410706,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790491.5625,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 10,
+        "total_response_mass_14d": 1833996.5
+      },
+      {
+        "mean_content_affinity": 0.5011909008026123,
+        "mean_segment_response": 0.7007113099098206,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 789931.25,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 11,
+        "total_response_mass_14d": 1832696.5
+      },
+      {
+        "mean_content_affinity": 0.5011784434318542,
+        "mean_segment_response": 0.7015218734741211,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790446.9375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 12,
+        "total_response_mass_14d": 1833893.25
+      },
+      {
+        "mean_content_affinity": 0.5011242032051086,
+        "mean_segment_response": 0.7008090615272522,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790011.625,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 13,
+        "total_response_mass_14d": 1832883.5
+      },
+      {
+        "mean_content_affinity": 0.5011758208274841,
+        "mean_segment_response": 0.7019786238670349,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790712.5625,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 14,
+        "total_response_mass_14d": 1834509.75
+      },
+      {
+        "mean_content_affinity": 0.5011487007141113,
+        "mean_segment_response": 0.7019490003585815,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790757.0,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 15,
+        "total_response_mass_14d": 1834613.125
+      },
+      {
+        "mean_content_affinity": 0.5011088848114014,
+        "mean_segment_response": 0.7015241384506226,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790387.5,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 16,
+        "total_response_mass_14d": 1833755.25
+      },
+      {
+        "mean_content_affinity": 0.5011677742004395,
+        "mean_segment_response": 0.7009332776069641,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790068.4375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 17,
+        "total_response_mass_14d": 1833015.0
+      },
+      {
+        "mean_content_affinity": 0.5011111497879028,
+        "mean_segment_response": 0.7012327313423157,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790337.375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 18,
+        "total_response_mass_14d": 1833639.25
+      },
+      {
+        "mean_content_affinity": 0.5011724233627319,
+        "mean_segment_response": 0.7010003924369812,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790101.625,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 19,
+        "total_response_mass_14d": 1833092.0
+      },
+      {
+        "mean_content_affinity": 0.5012547969818115,
+        "mean_segment_response": 0.702091634273529,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790754.9375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 20,
+        "total_response_mass_14d": 1834607.5
+      },
+      {
+        "mean_content_affinity": 0.5010668039321899,
+        "mean_segment_response": 0.7015808820724487,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790498.5,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 21,
+        "total_response_mass_14d": 1834013.0
+      },
+      {
+        "mean_content_affinity": 0.5011118054389954,
+        "mean_segment_response": 0.7009994387626648,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790156.1875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 22,
+        "total_response_mass_14d": 1833218.625
+      },
+      {
+        "mean_content_affinity": 0.5011022090911865,
+        "mean_segment_response": 0.7018616199493408,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790683.125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 23,
+        "total_response_mass_14d": 1834441.25
+      },
+      {
+        "mean_content_affinity": 0.5011992454528809,
+        "mean_segment_response": 0.7013214230537415,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790249.875,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 24,
+        "total_response_mass_14d": 1833436.125
+      },
+      {
+        "mean_content_affinity": 0.5010972023010254,
+        "mean_segment_response": 0.7012658715248108,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790256.9375,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 25,
+        "total_response_mass_14d": 1833452.375
+      },
+      {
+        "mean_content_affinity": 0.5010020732879639,
+        "mean_segment_response": 0.7010072469711304,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790189.0,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 26,
+        "total_response_mass_14d": 1833294.75
+      },
+      {
+        "mean_content_affinity": 0.5012231469154358,
+        "mean_segment_response": 0.7010093331336975,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790080.125,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 27,
+        "total_response_mass_14d": 1833042.375
+      },
+      {
+        "mean_content_affinity": 0.501106321811676,
+        "mean_segment_response": 0.703412652015686,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 791649.0,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 28,
+        "total_response_mass_14d": 1836682.0
+      },
+      {
+        "mean_content_affinity": 0.5011510848999023,
+        "mean_segment_response": 0.7016523480415344,
+        "nominal_impressions": 833333.3333333333,
+        "organic_response_mass_14d": 790459.0625,
+        "peak_day": 2.0,
+        "reach_share": 0.41666,
+        "represented_reach": 833320.0,
+        "sample_reach": 41666,
+        "seed": 29,
+        "total_response_mass_14d": 1833921.5
+      }
+    ]
+  },
+  "spec_sha256": "c6775538b5271c1ad42d875c8cabc887ba1d50fd53936bf5c381b7436f8afa2e",
+  "study": "controlled_synthetic_campaign_selection",
+  "note_predictions_sha256": "ac86d805315f5b9bc4fe40a391677c0f589b6e54517d07b27be3747faebab1b8"
+}

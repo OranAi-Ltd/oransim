@@ -1,0 +1,148 @@
+{
+  "topic": "kuairand-response",
+  "seed": 42,
+  "inputs": {
+    "history": "log_standard_4_08_to_4_21_pure.csv",
+    "random": "log_random_4_22_to_5_08_pure.csv",
+    "users": "user_features_pure.csv",
+    "videos": "video_features_basic_pure.csv"
+  },
+  "excluded": {
+    "log_standard_4_22_to_5_08_pure.csv": "Random-window conventional logs never used.",
+    "video_features_statistic_pure.csv": "Monthly aggregates include the evaluation window."
+  },
+  "source_documentation": "https://kuairand.com/",
+  "features": {
+    "positive_history": "Any is_like/is_comment/is_forward/is_follow=1 in historical log, irrespective of is_click; one count per distinct tag per positive exposure; repeated positive exposures counted repeatedly. No random-window labels.",
+    "content_match": "Binary video-tag vector and user tag-count vector; cosine then (cos+1)/2. Missing video tags or zero user norm: cos=0, m=0.5. All tag IDs treated as unordered categories.",
+    "activity_mapping": {
+      "single_low_active": 0.0,
+      "low_active": 0.25,
+      "middle_active": 0.5,
+      "high_active": 0.75,
+      "full_active": 1.0,
+      "day_new": 0.5,
+      "2_14_day_new": 0.5,
+      "30day_retention": 0.5,
+      "UNKNOWN": 0.5
+    },
+    "activity_mapping_note": "Unknown, new, and returning categories receive the midpoint.",
+    "creator_match": "1 if a pre-window exposure from this user to this author exists, 0 otherwise; any historical exposure counts as seen. Missing/negative author IDs never match.",
+    "fatigue": "Random exposure count for same user in [t-24h,t), excluding all simultaneous timestamps; log1p(n)/log1p(n_max), n_max from training exposures in each split; test counts beyond training max clipped to 1. Only the exposure history, no outcome labels, is updated within random window.",
+    "constants": {
+      "targeting_weight": 1.0,
+      "openness": 0.5,
+      "neuroticism": 0.5,
+      "celebrity": 0.0,
+      "kappa": 0.0
+    },
+    "click": [
+      "content_match",
+      "activity",
+      "targeting_weight",
+      "creator_match",
+      "fatigue",
+      "openness",
+      "celebrity"
+    ],
+    "engage_conditional": [
+      "content_match",
+      "activity",
+      "targeting_weight",
+      "creator_match",
+      "neuroticism",
+      "openness"
+    ],
+    "M2_numeric": [
+      "user_log_follow_user_num",
+      "user_log_fans_user_num",
+      "user_log_friend_user_num",
+      "user_log_register_days",
+      "video_log_video_duration",
+      "video_log_server_width",
+      "video_log_server_height",
+      "user_history_log_exposures",
+      "user_history_click_rate",
+      "user_history_engage_rate",
+      "video_history_log_exposures",
+      "video_history_click_rate",
+      "video_history_engage_rate"
+    ],
+    "M2_categorical": [
+      "video_type",
+      "upload_type",
+      "music_type"
+    ],
+    "M2_preprocessing": "Historical rates=(positives+0.5)/(exposures+1), engagement=click AND any interaction. Log1p nonnegative counts; negative or missing numeric values median-imputed from each head training rows, plus missingness indicators. Categories one-hot encoded from each head training rows, unknown test categories all zero. Exclude raw user/video/author/music IDs, encrypted user categories, range duplicates and current exposure outcomes."
+  },
+  "targets": {
+    "click": "is_click",
+    "engage": "(is_click==1) AND any(is_like,is_comment,is_forward,is_follow)==1",
+    "engage_conditional": "any interaction, only is_click==1 rows",
+    "semantics": "is_click means UI-dependent click/valid_play; interaction records with is_click=0 are counted in audit but are negative for the requested click-gated engagement target."
+  },
+  "splits": {
+    "user_80_20": "sklearn.model_selection.train_test_split(sorted unique random-log users, test_size=0.2, random_state=42); both heads share partition.",
+    "last_3_days": "date>=20220506 test, date<=20220505 training; fixed final three calendar days May 6-8. Same users may recur."
+  },
+  "models": {
+    "M0": {
+      "click_slopes": [
+        1.8,
+        1.2,
+        0.9,
+        0.4,
+        -0.7,
+        0.25,
+        0.3
+      ],
+      "engage_slopes": [
+        1.4,
+        0.9,
+        0.6,
+        0.5,
+        -0.3,
+        0.4
+      ],
+      "click_intercept": -1.2,
+      "engage_intercept": -1.5,
+      "noise_scales": [
+        0.7,
+        0.5
+      ],
+      "integration": "40-point Gauss-Hermite, common epsilon in both sigmoids: p_c=E[sigma(z_c+.7e)], p_e=E[sigma(z_c+.7e)*sigma(z_e+.5e)], q=p_e/p_c. No test-label conditioning, no random epsilon draws."
+    },
+    "M0_prime": "Same slopes/noise/constant values as M0. Fit click intercept by training Bernoulli log loss of p_c; fix it, fit engagement intercept by clicked-training log loss of q=joint/click. scipy bounded scalar minimization [-30,30], xatol=1e-8, maxiter=200; no penalty.",
+    "M1": "Click logistic on all training rows; conditional engagement logistic on clicked training rows; joint prediction p_c*q. Center/scale nonconstant continuous and binary features by population SD from that head training rows. Drop constants; they are not identifiable coefficients. LogisticRegression L2, C=1.0, solver=lbfgs, max_iter=1000, tol=1e-8, no class weighting, seed=42.",
+    "M2": "Same two-stage logistic settings as M1 plus declared user/video features and pre-window aggregates. Additional numeric features standardized from head training rows after imputation; one-hot categorical columns unscaled. Reachable reference within this model family, not a mathematical upper bound."
+  },
+  "metrics": {
+    "main": [
+      "log_loss",
+      "roc_auc",
+      "ece_10_equal_width",
+      "prediction_mean",
+      "actual_mean",
+      "prediction_over_actual"
+    ],
+    "clipping": "Probabilities clipped only for log loss to [1e-15,1-1e-15].",
+    "ece": "10 equal-width bins on [0,1]; [0,.1),...,[.9,1]. Sum bin_fraction * abs(bin_mean_p-bin_mean_y); empty bins contribute zero.",
+    "conditional": "Same metrics on clicked test subset as supplementary diagnostics.",
+    "cold_start": "Compare zero and nonzero tag overlap. Report users with no positive tag history separately.",
+    "uncertainty": "No confidence intervals or significance tests requested; repeated exposure rows are not independent individuals."
+  },
+  "coefficients": "For each head compare M1 standardized beta with manual raw beta * training SD, both sign and absolute-magnitude ranking (also raw hand-specified ranking). Constants marked not identifiable, never interpreted as zero effect. M1 intercept absorbs constant covariates. Shared latent-noise marginalization and feature proxy mismatch prevent equality interpretation.",
+  "limitations": [
+    "Kuaishou, not RedNote; no campaign-level or Hawkes propagation validation.",
+    "Pure history covers candidate video pool only; content and fatigue proxies are incomplete.",
+    "User feature snapshot timing is unknown; video basic metadata treated as fixed content descriptors.",
+    "Targeting/personality/celebrity coefficients remain design values with no KuaiRand correspondence.",
+    "Random item exposure does not randomize activity, familiarity or fatigue. Fitted slopes are associations, not causal effects."
+  ],
+  "input_sha256": {
+    "history": "5bb6eb0b3d9f47e5436cb5dc82ee1899b845ebf9750a5560b801e929e18bd41c",
+    "random": "60b80994da969cd53da4d50c37ba3dafd6fb185df804c92c8410df34845a9d2c",
+    "users": "dc729a656301b4c6d07f713fe41d05ec9bfaab670b90e531c70037caf033c011",
+    "videos": "a6f7ee02684c5777422306cdc416e170302288aa89aca9dfea995edbd625bcc2"
+  }
+}
